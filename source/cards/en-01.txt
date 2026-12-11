@@ -1,0 +1,571 @@
+#0 underpin
+f: underpins, underpinned, underpinned (regular, double n)
+m: to support an idea, plan or argument from below, so it stands firmly.
+t: untermauern, stützen
+c: underpin a strategy — einer Strategie zugrunde liegen | be underpinned by data — durch Daten gestützt sein | underpin growth — Wachstum stützen
+e: Our pricing is underpinned by six months of customer research.
+x: Unsere Preisgestaltung ist durch sechs Monate Kundenforschung untermauert.
+a: underpinned
+u: Formal, common in reports. Close to "support", but it suggests a deep foundation rather than help added from outside.
+p: Every bold claim should be underpinned by evidence. | Decision-makers trust numbers more than enthusiasm. | A pitch backed by three pilot results wins over one backed by a slogan. | Underpin first, then persuade.
+
+#1 substantiate
+f: substantiates, substantiated, substantiated (regular)
+m: to provide evidence that a claim or statement is true.
+t: belegen, erhärten
+c: substantiate a claim — eine Behauptung belegen | fail to substantiate — nicht belegen können | fully substantiated — vollständig belegt
+e: Can you substantiate that figure with the original invoices?
+x: Können Sie diese Zahl mit den Originalrechnungen belegen?
+a: substantiate
+u: Formal, legal and business. Stronger than "back up": it means proving with facts, often when challenged.
+p: If you accuse a supplier, substantiate it. | Unproven complaints damage relationships. | A dated photo of the damaged pallet settled the dispute in one email. | Substantiated claims get results.
+
+#2 corroborate
+f: corroborates, corroborated, corroborated (regular)
+m: to confirm something with new, independent information.
+t: bestätigen, erhärten
+c: corroborate a story — eine Aussage bestätigen | corroborating evidence — erhärtende Beweise | independently corroborated — unabhängig bestätigt
+e: Two other customers corroborated her account of the faulty update.
+x: Zwei andere Kunden bestätigten ihre Schilderung des fehlerhaften Updates.
+a: corroborated
+u: Formal. Unlike "confirm", it implies a second, separate source agrees with the first.
+p: Before acting on one report, corroborate it. | A single source can be wrong or biased. | One angry review is noise; ten saying the same thing is a pattern. | Corroboration turns a hint into a fact.
+
+#3 validate
+f: validates, validated, validated (regular)
+m: to check or prove that something is correct, useful or acceptable.
+t: bestätigen, validieren
+c: validate an idea — eine Idee prüfen | validate data — Daten validieren | feel validated — sich bestätigt fühlen
+e: We built a quick prototype to validate the idea before investing.
+x: Wir bauten einen schnellen Prototyp, um die Idee vor der Investition zu prüfen.
+a: validate
+u: Neutral, tech and business. Also used for feelings: "validate someone's concerns" means taking them seriously.
+p: Validate an idea before you scale it. | Building the wrong thing well is still expensive. | A landing page with a sign-up button showed demand in two weeks for almost no cost. | Validate cheaply, then invest.
+
+#4 refute
+f: refutes, refuted, refuted (regular)
+m: to prove that a statement or theory is wrong.
+t: widerlegen
+c: refute a claim — eine Behauptung widerlegen | flatly refute — entschieden zurückweisen | refute the allegation — den Vorwurf widerlegen
+e: The audit refuted the claim that the team had overspent.
+x: Die Prüfung widerlegte die Behauptung, das Team habe zu viel ausgegeben.
+a: refuted
+u: Formal. Strictly means "prove wrong"; in news it is often used loosely for "deny", which is weaker.
+p: Rumours are best refuted with facts. | Denial alone sounds defensive. | Sharing the actual budget sheet ended the gossip faster than any statement. | Show, and the rumour is refuted.
+
+#5 rebut
+f: rebuts, rebutted, rebutted (regular, double t)
+m: to argue against a claim and show it is false or weak.
+t: entkräften, widerlegen
+c: rebut an argument — ein Argument entkräften | rebut criticism — Kritik zurückweisen | a point-by-point rebuttal — eine Widerlegung Punkt für Punkt
+e: She calmly rebutted each objection with data from the pilot.
+x: Sie entkräftete jeden Einwand ruhig mit Daten aus dem Pilotprojekt.
+a: rebutted
+u: Formal, debates and law. "Rebut" is the act of answering back; "refute" is succeeding in proving it wrong.
+p: Rebut objections early in a pitch. | Unanswered doubts grow in people's minds. | Saying "You may worry about cost; here's the payback period" disarms the room. | A clear rebuttal builds confidence.
+
+#6 undermine
+f: undermines, undermined, undermined (regular)
+m: to slowly weaken something, often secretly or without meaning to.
+t: untergraben
+c: undermine trust — Vertrauen untergraben | undermine authority — Autorität untergraben | seriously undermine — ernsthaft schwächen
+e: Constant last-minute changes undermine the team's confidence.
+x: Ständige Änderungen in letzter Minute untergraben das Selbstvertrauen des Teams.
+a: undermine
+u: Neutral to formal. Suggests gradual damage from below; "weaken" is more general.
+p: Contradicting a colleague in public undermines them. | People stop trusting their decisions. | A quiet word after the meeting fixes the error without the damage. | Correct privately, not publicly.
+
+#7 erode
+f: erodes, eroded, eroded (regular)
+m: to wear away slowly, little by little, like water on rock.
+t: aushöhlen, schwinden lassen
+c: erode trust — Vertrauen aushöhlen | erode margins — Margen schmälern | gradually erode — allmählich schwinden
+e: Hidden fees slowly erode customer loyalty.
+x: Versteckte Gebühren höhlen die Kundentreue langsam aus.
+a: erode
+u: Neutral to formal. Like "undermine", but stresses slow, natural wearing away rather than an action.
+p: Small broken promises erode trust. | Each one seems harmless on its own. | A supplier who is "just a day late" every month soon loses the contract. | Protect trust in small things.
+
+#8 bolster
+f: bolsters, bolstered, bolstered (regular)
+m: to make something stronger or more confident by giving support.
+t: stärken, stützen
+c: bolster confidence — Vertrauen stärken | bolster a case — ein Argument untermauern | bolster sales — den Absatz ankurbeln
+e: The positive reviews bolstered our case for a bigger budget.
+x: Die positiven Bewertungen stärkten unser Argument für ein größeres Budget.
+a: bolstered
+u: Neutral, common in news and business. Suggests adding support to something that already exists.
+p: Bolster a proposal with voices from customers. | Leaders listen to the people who pay. | Two short quotes from clients turned a "maybe" into a "yes". | Customer voices bolster any case.
+
+#9 consolidate
+f: consolidates, consolidated, consolidated (regular)
+m: to make something stronger and more stable, or to combine several things into one.
+t: festigen; zusammenlegen
+c: consolidate a position — eine Position festigen | consolidate accounts — Konten zusammenlegen | consolidate gains — Gewinne sichern
+e: After a fast year, we want to consolidate before expanding again.
+x: Nach einem schnellen Jahr wollen wir uns festigen, bevor wir weiter wachsen.
+a: consolidate
+u: Formal, business and finance. Two senses: strengthen what you have, or merge several units.
+p: Growth should be followed by consolidation. | Systems and people need time to catch up. | The firm that paused to fix its processes outgrew the one that kept rushing. | Consolidate, then grow.
+
+#10 leverage
+f: leverages, leveraged, leveraged (regular)
+m: to use something you already have to gain the greatest possible advantage.
+t: nutzen, als Hebel einsetzen
+c: leverage experience — Erfahrung nutzen | leverage a network — ein Netzwerk nutzen | leverage data — Daten nutzen
+e: We can leverage our existing clients to enter the Swiss market.
+x: Wir können unsere bestehenden Kunden nutzen, um in den Schweizer Markt einzusteigen.
+a: leverage
+u: Business jargon; very common but overused. Often "use" is clearer. As a noun it means bargaining power.
+p: Leverage what you already have before buying more. | Existing assets are cheaper than new ones. | One loyal client introduced us to three others at no cost. | Start with your strongest lever.
+
+#11 harness
+f: harnesses, harnessed, harnessed (regular)
+m: to control and use a natural force or ability for a useful purpose.
+t: nutzbar machen
+c: harness the power of — die Kraft von nutzen | harness energy — Energie nutzbar machen | harness talent — Talent einsetzen
+e: The challenge is to harness the team's creativity without losing focus.
+x: Die Herausforderung ist, die Kreativität des Teams zu nutzen, ohne den Fokus zu verlieren.
+a: harness
+u: Neutral to formal, slightly figurative (from a horse's harness). Suggests taming a strong force.
+p: Harness frustration and it becomes fuel. | Complaints show what people care about. | The angriest customer helped us design the better checkout. | Harnessed energy builds things.
+
+#12 capitalize on
+f: capitalizes on, capitalized on, capitalized on (not separable: capitalize on something)
+m: to use a situation or chance to gain an advantage from it.
+t: Kapital schlagen aus, nutzen
+c: capitalize on an opportunity — eine Chance nutzen | capitalize on success — aus Erfolg Kapital schlagen | quick to capitalize on — schnell nutzen
+e: We should capitalize on the trade fair buzz while clients still remember us.
+x: Wir sollten den Schwung von der Messe nutzen, solange die Kunden sich noch an uns erinnern.
+a: capitalize on
+u: Neutral, business. More active than "benefit from": you deliberately make use of it. UK spelling: capitalise.
+p: Capitalize on momentum quickly. | Attention fades within days. | Follow-up calls in the week after the fair closed twice as many deals. | Act while the iron is hot.
+
+#13 exploit
+f: exploits, exploited, exploited (regular)
+m: to use something fully for advantage; also, to use someone unfairly.
+t: ausnutzen, ausschöpfen
+c: exploit an opportunity — eine Gelegenheit nutzen | exploit a weakness — eine Schwäche ausnutzen | exploit workers — Arbeiter ausbeuten
+e: Hackers exploited a weakness in the old login system.
+x: Hacker nutzten eine Schwachstelle im alten Login-System aus.
+a: exploited
+u: Neutral for resources and chances, negative for people. Be careful: "exploit staff" sounds abusive.
+p: Attackers will exploit any gap you leave. | Security is only as strong as the weakest point. | One forgotten test account let intruders into the whole system. | Close gaps before they're exploited.
+
+#14 utilize
+f: utilizes, utilized, utilized (regular)
+m: to use something, especially to make practical, effective use of it.
+t: verwenden, nutzen
+c: fully utilize — voll ausschöpfen | utilize resources — Ressourcen nutzen | underutilized — zu wenig genutzt
+e: Only half of the software licences are actually utilized.
+x: Nur die Hälfte der Softwarelizenzen wird tatsächlich genutzt.
+a: utilized
+u: Formal; often plain "use" is better. Fits when stressing efficient use of capacity or resources.
+p: Check what you already utilize before buying more. | Unused resources are hidden costs. | Cancelling twenty idle licences paid for a new hire's laptop. | Utilize fully, then expand.
+
+#15 deploy
+f: deploys, deployed, deployed (regular)
+m: to put people, tools or software into use where they are needed.
+t: einsetzen, bereitstellen
+c: deploy staff — Personal einsetzen | deploy software — Software ausrollen | deploy resources — Ressourcen einsetzen
+e: We'll deploy the update on Sunday night when traffic is low.
+x: Wir spielen das Update am Sonntagabend ein, wenn wenig Betrieb ist.
+a: deploy
+u: Neutral, originally military; now very common in tech ("deploy code") and management.
+p: Deploy your best people on your biggest risk. | Where things can fail, skill matters most. | Our senior engineer on the migration saved weeks of fixes. | Deploy strength where it counts.
+
+#16 allocate
+f: allocates, allocated, allocated (regular)
+m: to give a share of money, time or resources for a specific purpose.
+t: zuweisen, zuteilen
+c: allocate funds — Mittel bereitstellen | allocate time — Zeit einplanen | allocate tasks — Aufgaben verteilen
+e: We've allocated two days in the schedule for testing.
+x: Wir haben im Zeitplan zwei Tage für Tests eingeplant.
+a: allocated
+u: Formal, budgets and planning. More precise than "give": it means a planned division.
+p: Allocate time for problems you can't see yet. | Every project hits surprises. | The team that planned a buffer week was the only one that delivered on time. | Allocate for the unknown.
+
+#17 earmark
+f: earmarks, earmarked, earmarked (regular)
+m: to set aside money or resources for one particular purpose.
+t: vorsehen, zweckbinden
+c: earmark funds for — Mittel vorsehen für | earmarked budget — zweckgebundenes Budget | earmark for closure — zur Schließung vorsehen
+e: Twenty thousand euros are earmarked for staff training next year.
+x: Zwanzigtausend Euro sind nächstes Jahr für Mitarbeiterschulungen vorgesehen.
+a: earmarked
+u: Neutral, budgets. Stronger than "allocate": the money is reserved and shouldn't be used elsewhere. Mostly passive.
+p: Earmark money for maintenance. | Otherwise it gets spent on more exciting things. | The office that reserved a repair fund wasn't caught out when the heating failed. | Earmarked money protects the future.
+
+#18 entrust
+f: entrusts, entrusted, entrusted (regular)
+m: to give someone responsibility for something important because you trust them.
+t: anvertrauen
+c: entrust someone with — jemandem etwas anvertrauen | entrust a task to — eine Aufgabe übertragen | be entrusted with — betraut werden mit
+e: She was entrusted with the company's biggest account after only a year.
+x: Nach nur einem Jahr wurde ihr der größte Kunde der Firma anvertraut.
+a: entrusted
+u: Formal. Two patterns: "entrust someone with something" or "entrust something to someone".
+p: Entrust people with real responsibility. | Trust makes people rise to it. | The junior analyst who ran the client meeting prepared harder than anyone. | Entrust, and people grow.
+
+#19 mandate
+f: mandates, mandated, mandated (regular)
+m: to officially require something by law or rule; also, to give someone authority to act.
+t: vorschreiben; beauftragen
+c: mandated by law — gesetzlich vorgeschrieben | mandate training — Schulungen vorschreiben | a clear mandate — ein klarer Auftrag
+e: The new regulation mandates annual security training for all staff.
+x: Die neue Vorschrift schreibt jährliche Sicherheitsschulungen für alle Mitarbeiter vor.
+a: mandates
+u: Formal, law and policy. As a noun, "a mandate" is the authority given, e.g. by voters or a board.
+p: Some rules must be mandated, not suggested. | Optional safety steps get skipped under pressure. | Only after two-factor login became mandatory did phishing attacks stop working. | Mandate what truly matters.
+
+#20 stipulate
+f: stipulates, stipulated, stipulated (regular)
+m: to state clearly that something must be done, especially in a contract.
+t: festlegen, vorschreiben
+c: the contract stipulates — der Vertrag legt fest | stipulate that — festlegen, dass | as stipulated — wie vereinbart
+e: The contract stipulates payment within thirty days of delivery.
+x: Der Vertrag legt die Zahlung innerhalb von dreißig Tagen nach Lieferung fest.
+a: stipulates
+u: Formal, legal. Usually the subject is a document (contract, rule, law), not a person.
+p: Stipulate key terms in writing. | Memories of verbal deals differ. | A clause on delivery dates saved us when the supplier was three weeks late. | Stipulated terms prevent disputes.
+
+#21 prescribe
+f: prescribes, prescribed, prescribed (regular)
+m: to say officially what must be done; also, for a doctor to order medicine.
+t: vorschreiben; verschreiben
+c: prescribe a method — eine Methode vorschreiben | prescribed format — vorgeschriebenes Format | prescribe medication — Medikamente verschreiben
+e: The guidelines prescribe a fixed format for all expense claims.
+x: Die Richtlinien schreiben ein festes Format für alle Spesenabrechnungen vor.
+a: prescribe
+u: Formal. "Prescribe" tells how something must be done; "stipulate" is more about conditions in agreements.
+p: Prescribe the goal, not every step. | Skilled people find better routes. | The team told only the deadline found a faster process than the manual. | Prescribe less, trust more.
+
+#22 comply with
+f: complies with, complied with, complied with (not separable)
+m: to act according to a rule, law or request.
+t: einhalten, befolgen
+c: comply with regulations — Vorschriften einhalten | fail to comply — nicht einhalten | fully comply — vollständig einhalten
+e: All our products comply with EU safety standards.
+x: Alle unsere Produkte entsprechen den EU-Sicherheitsstandards.
+a: comply with
+u: Formal, legal and corporate. Noun: compliance. More official than "follow".
+p: Complying with rules is cheaper than fighting fines. | Penalties often cost more than the effort. | A day of data-privacy checks avoided a fine worth a year's profit. | Comply early, sleep well.
+
+#23 adhere to
+f: adheres to, adhered to, adhered to (not separable)
+m: to follow a rule, plan or belief closely and consistently.
+t: sich halten an, einhalten
+c: adhere to guidelines — sich an Richtlinien halten | strictly adhere to — strikt einhalten | adhere to a schedule — einen Zeitplan einhalten
+e: Please adhere to the agreed timeline so the launch isn't delayed.
+x: Bitte halten Sie sich an den vereinbarten Zeitplan, damit sich der Start nicht verzögert.
+a: adhere to
+u: Formal. Similar to "comply with", but suggests steady loyalty to a plan or principle, not just legal duty.
+p: Teams that adhere to a shared rhythm move faster. | Everyone knows what happens when. | A fixed Monday review kept twelve people aligned without extra meetings. | Adhere to the rhythm.
+
+#24 abide by
+f: abides by, abided by (also abode), abided by (not separable)
+m: to accept and act according to a rule, decision or agreement.
+t: sich halten an, befolgen
+c: abide by the rules — sich an die Regeln halten | abide by a decision — eine Entscheidung akzeptieren | agree to abide by — sich verpflichten einzuhalten
+e: Both parties agreed to abide by the arbitrator's decision.
+x: Beide Parteien erklärten sich bereit, die Entscheidung des Schlichters zu akzeptieren.
+a: abide by
+u: Formal. Often about accepting a decision even if you dislike it; "adhere to" is about following a plan.
+p: Leaders must abide by their own rules. | Double standards destroy respect. | The CEO who flew economy like everyone else never had to defend the travel policy. | Abide by what you ask of others.
+
+#25 breach
+f: breaches, breached, breached (regular)
+m: to break a law, rule or agreement; to break through a barrier.
+t: verletzen, brechen
+c: breach a contract — einen Vertrag brechen | a data breach — ein Datenleck | breach of trust — Vertrauensbruch
+e: The supplier breached the contract by delivering two weeks late.
+x: Der Lieferant hat den Vertrag gebrochen, indem er zwei Wochen zu spät lieferte.
+a: breached
+u: Formal, legal and security. Very common as a noun: "a breach of contract", "a data breach".
+p: A small breach can end a big relationship. | Trust depends on reliability. | One leaked client list ended a ten-year partnership. | Guard against every breach.
+
+#26 infringe
+f: infringes, infringed, infringed (regular)
+m: to break a law or limit someone's legal rights.
+t: verletzen (Recht)
+c: infringe copyright — das Urheberrecht verletzen | infringe on privacy — die Privatsphäre verletzen | infringe a patent — ein Patent verletzen
+e: Using that photo without a licence would infringe the photographer's copyright.
+x: Das Foto ohne Lizenz zu nutzen, würde das Urheberrecht des Fotografen verletzen.
+a: infringe
+u: Formal, legal, especially rights and intellectual property. "Infringe on/upon" is used for rights and freedoms.
+p: Check rights before you publish anything. | Infringing by mistake still costs money. | One image from a search engine led to a 2,000-euro invoice. | Licence first, publish second.
+
+#27 circumvent
+f: circumvents, circumvented, circumvented (regular)
+m: to find a way around a rule or obstacle, often cleverly or dishonestly.
+t: umgehen
+c: circumvent the rules — die Regeln umgehen | circumvent a problem — ein Problem umgehen | attempt to circumvent — zu umgehen versuchen
+e: Staff were using personal email to circumvent the file-size limit.
+x: Mitarbeiter nutzten private E-Mail, um die Größenbeschränkung für Dateien zu umgehen.
+a: circumvent
+u: Formal. Often negative (avoiding rules), but can be neutral for problems. "Get around" is the everyday version.
+p: When people circumvent a rule, check the rule. | Workarounds show where a process fails. | Once we raised the file limit, private email use dropped to zero. | Fix the cause, not the workaround.
+
+#28 evade
+f: evades, evaded, evaded (regular)
+m: to escape or avoid something, often dishonestly, like a question or a duty.
+t: ausweichen, hinterziehen
+c: evade a question — einer Frage ausweichen | evade taxes — Steuern hinterziehen | evade responsibility — sich der Verantwortung entziehen
+e: He evaded every question about the missing budget.
+x: Er wich jeder Frage zum fehlenden Budget aus.
+a: evaded
+u: Formal, usually negative. Tax evasion is illegal; tax avoidance is legal. "Dodge" is informal.
+p: Evading a hard question makes it louder. | People assume the worst. | "I don't know yet, I'll have it by Friday" earned more respect than a vague answer. | Answer, don't evade.
+
+#29 sidestep
+f: sidesteps, sidestepped, sidestepped (regular, double p)
+m: to avoid dealing with a problem or question, often by stepping around it.
+t: umgehen, ausweichen
+c: sidestep an issue — einem Thema ausweichen | sidestep a question — eine Frage umgehen | neatly sidestep — geschickt umgehen
+e: The manager sidestepped the question of bonuses and moved to the next slide.
+x: Der Manager umging die Frage nach Boni und ging zur nächsten Folie über.
+a: sidestepped
+u: Neutral, slightly informal and figurative. Softer than "evade"; can suggest skill rather than dishonesty.
+p: You can sidestep a topic once, not twice. | People notice the pattern. | After the third skipped question, the team stopped trusting the updates. | Face it the second time.
+
+#30 avert
+f: averts, averted, averted (regular)
+m: to prevent something bad from happening.
+t: abwenden, verhindern
+c: avert a crisis — eine Krise abwenden | avert disaster — eine Katastrophe verhindern | narrowly averted — knapp abgewendet
+e: A quick call to the client averted a serious misunderstanding.
+x: Ein kurzer Anruf beim Kunden verhinderte ein ernstes Missverständnis.
+a: averted
+u: Formal. Usually with crisis, disaster, strike. Also "avert your eyes" = look away.
+p: Most crises can be averted with early talk. | Small problems are cheap to fix. | A two-minute call about a typo in the price saved a week of complaints. | Speak early, avert trouble.
+
+#31 forestall
+f: forestalls, forestalled, forestalled (regular)
+m: to prevent something by acting before it can happen.
+t: zuvorkommen, verhindern
+c: forestall criticism — Kritik vorbeugen | forestall a problem — einem Problem zuvorkommen | forestall objections — Einwänden zuvorkommen
+e: She forestalled any objections by addressing the costs first.
+x: Sie kam allen Einwänden zuvor, indem sie zuerst die Kosten ansprach.
+a: forestalled
+u: Formal, a little literary. Stresses timing: you act first. "Avert" stresses avoiding the harm itself.
+p: Forestall objections by naming them yourself. | It shows you've thought it through. | "You may ask about cost; here's why it pays off" ends the debate before it starts. | Name it, forestall it.
+
+#32 preempt
+f: preempts, preempted, preempted (regular; also pre-empt)
+m: to act before something happens, so it can't happen or loses its effect.
+t: vorwegnehmen, zuvorkommen
+c: preempt a question — einer Frage zuvorkommen | preempt the competition — der Konkurrenz zuvorkommen | preemptive action — vorbeugende Maßnahmen
+e: To preempt complaints, we emailed all customers about the delay.
+x: Um Beschwerden zuvorzukommen, haben wir alle Kunden über die Verzögerung informiert.
+a: preempt
+u: Formal. Very close to "forestall", more common in business and tech; adjective "preemptive".
+p: Preempt bad news by delivering it yourself. | Customers forgive honesty more than surprises. | The airline that texted about the delay before boarding got fewer angry calls. | Preempting builds trust.
+
+#33 foresee
+f: foresees, foresaw, foreseen (irregular)
+m: to know or expect that something will happen before it does.
+t: vorhersehen
+c: foresee problems — Probleme vorhersehen | in the foreseeable future — in absehbarer Zeit | nobody could have foreseen — niemand hätte vorhersehen können
+e: Nobody foresaw how quickly demand would grow after the article.
+x: Niemand hatte vorhergesehen, wie schnell die Nachfrage nach dem Artikel steigen würde.
+a: foresaw
+u: Neutral. "Foreseeable" is common: "in the foreseeable future", "foreseeable risk".
+p: You can't foresee everything, but you can prepare. | Flexibility beats prediction. | A spare server we never planned to use saved launch day. | Prepare for what you can't foresee.
+
+#34 envisage
+f: envisages, envisaged, envisaged (regular; mainly UK)
+m: to imagine or plan how something will be in the future.
+t: sich vorstellen, vorsehen
+c: envisage a future — sich eine Zukunft vorstellen | the plan envisages — der Plan sieht vor | it is envisaged that — es ist vorgesehen, dass
+e: The plan envisages two new offices by the end of next year.
+x: Der Plan sieht bis Ende nächsten Jahres zwei neue Büros vor.
+a: envisages
+u: Formal, mainly British. Often with plans as subject ("the plan envisages"). US English prefers "envision".
+p: Envisage the end result before you start. | A clear picture guides choices. | The founder who described the customer's perfect day designed a simpler product. | Envisage it, then build it.
+
+#35 envision
+f: envisions, envisioned, envisioned (regular; mainly US)
+m: to imagine a future possibility, often a hopeful one.
+t: sich vorstellen, visionieren
+c: envision a future — sich eine Zukunft vorstellen | envision success — Erfolg vor sich sehen | as we envisioned — wie wir es uns vorgestellt haben
+e: I envision a workplace where meetings are the exception, not the rule.
+x: Ich stelle mir einen Arbeitsplatz vor, an dem Meetings die Ausnahme sind, nicht die Regel.
+a: envision
+u: Neutral, mainly American. Slightly more visionary and personal than "envisage".
+p: Leaders should envision where the team is going. | People follow a picture, not a list. | "In a year, no one works weekends" motivated more than any KPI. | Envision it out loud.
+
+#36 conceive
+f: conceives, conceived, conceived (regular)
+m: to form an idea or plan in your mind; to imagine.
+t: ersinnen; sich vorstellen
+c: conceive a plan — einen Plan ersinnen | hard to conceive — schwer vorstellbar | originally conceived as — ursprünglich gedacht als
+e: The app was originally conceived as a tool for internal use only.
+x: Die App war ursprünglich nur als internes Werkzeug gedacht.
+a: conceived
+u: Formal. Also means becoming pregnant; context makes it clear. "Inconceivable" = impossible to imagine.
+p: Many great products were conceived for another purpose. | Users find uses designers never expected. | Our internal chat tool became our best-selling product. | Watch how your ideas are used.
+
+#37 devise
+f: devises, devised, devised (regular)
+m: to invent a plan, method or system by careful thinking.
+t: ausarbeiten, ersinnen
+c: devise a strategy — eine Strategie entwickeln | devise a method — eine Methode ersinnen | specially devised — eigens entwickelt
+e: We devised a simple checklist to stop errors in the invoices.
+x: Wir entwickelten eine einfache Checkliste, um Fehler in den Rechnungen zu vermeiden.
+a: devised
+u: Neutral to formal. Stresses cleverness and planning; "come up with" is the informal equivalent.
+p: Devise simple solutions first. | Complex fixes break more easily. | A five-point checklist cut invoice errors by ninety percent. | Simple beats clever.
+
+#38 formulate
+f: formulates, formulated, formulated (regular)
+m: to put an idea or plan into words carefully and precisely; to develop a plan.
+t: formulieren; ausarbeiten
+c: formulate a strategy — eine Strategie ausarbeiten | carefully formulated — sorgfältig formuliert | formulate a question — eine Frage formulieren
+e: Take a moment to formulate your question before the call.
+x: Nimm dir einen Moment, um deine Frage vor dem Anruf zu formulieren.
+a: formulate
+u: Formal. Covers both wording ("formulate a sentence") and planning ("formulate a policy").
+p: A well-formulated question gets a useful answer. | Vague questions get vague replies. | "Can we ship by the 10th?" got a yes; "Is it possible soon?" got a shrug. | Formulate precisely.
+
+#39 articulate
+f: articulates, articulated, articulated (regular)
+m: to express thoughts or feelings clearly in words.
+t: klar ausdrücken, artikulieren
+c: articulate a vision — eine Vision klar formulieren | articulate concerns — Bedenken äußern | clearly articulated — klar ausgedrückt
+e: She articulated what everyone in the room was thinking but couldn't say.
+x: Sie sprach klar aus, was alle im Raum dachten, aber nicht sagen konnten.
+a: articulated
+u: Neutral to formal. As an adjective, "articulate" means good at speaking. Stresses clarity, not just speaking.
+p: Leaders must articulate the why. | People commit to reasons, not orders. | "We're cutting meetings so you get two free afternoons" won instant support. | Articulate the reason.
+
+#40 convey
+f: conveys, conveyed, conveyed (regular)
+m: to communicate a message, feeling or idea so that others understand it.
+t: vermitteln, übermitteln
+c: convey a message — eine Botschaft vermitteln | convey meaning — Bedeutung vermitteln | hard to convey — schwer zu vermitteln
+e: A short story often conveys a point better than a chart.
+x: Eine kurze Geschichte vermittelt einen Punkt oft besser als ein Diagramm.
+a: conveys
+u: Neutral to formal. Focuses on the message arriving; "express" focuses on the speaker.
+p: Stories convey ideas better than data alone. | People remember people. | The story of one customer's lost order convinced the board to fund support. | Convey with a story.
+
+#41 elucidate
+f: elucidates, elucidated, elucidated (regular)
+m: to make something clear by explaining it in more detail.
+t: erläutern, aufklären
+c: elucidate a point — einen Punkt erläutern | further elucidate — näher erläutern | elucidate the reasons — die Gründe erklären
+e: Could you elucidate how the new bonus scheme works?
+x: Könnten Sie erläutern, wie das neue Bonussystem funktioniert?
+a: elucidate
+u: Very formal, academic. Usually "explain" or "clarify" sounds more natural in conversation.
+p: When people look confused, elucidate with an example. | Repeating the same words rarely helps. | Showing one real payslip explained the bonus better than three slides. | Elucidate with examples.
+
+#42 illuminate
+f: illuminates, illuminated, illuminated (regular)
+m: to help explain something and make it easier to understand; literally, to light up.
+t: erhellen, beleuchten
+c: illuminate a problem — ein Problem beleuchten | illuminating discussion — aufschlussreiche Diskussion | illuminate the issue — die Frage erhellen
+e: The interviews illuminated why customers were leaving.
+x: Die Interviews machten deutlich, warum Kunden abwanderten.
+a: illuminated
+u: Formal, figurative. Adjective "illuminating" = very informative. Similar to "shed light on".
+p: Talking to users illuminates what data hides. | Numbers show what, not why. | Five calls revealed that the button was simply too small to see. | Ask, and it's illuminated.
+
+#43 expound
+f: expounds, expounded, expounded (regular)
+m: to explain a theory or idea in detail and at length.
+t: darlegen, ausführlich erklären
+c: expound on a theory — eine Theorie ausführlich erklären | expound one's views — seine Ansichten darlegen | expound at length — lange ausführen
+e: He expounded on his theory of leadership for nearly an hour.
+x: Er legte seine Führungstheorie fast eine Stunde lang dar.
+a: expounded
+u: Formal, sometimes ironic: it can suggest someone talking too long. Often "expound on/upon".
+p: Don't expound when a sentence will do. | Attention runs out quickly. | The manager who explained his idea in two lines got a yes; the one who lectured got questions. | Short beats expounded.
+
+#44 elaborate
+f: elaborates, elaborated, elaborated (regular)
+m: to add more details or explanation to what you have said.
+t: näher ausführen
+c: elaborate on — näher eingehen auf | could you elaborate? — könnten Sie das ausführen? | refuse to elaborate — keine Details nennen
+e: Could you elaborate on what you mean by "better support"?
+x: Könnten Sie näher ausführen, was Sie mit „besserem Support“ meinen?
+a: elaborate
+u: Neutral, very useful in meetings. Verb pronounced -ate; the adjective "elaborate" means complex.
+p: Ask people to elaborate on vague feedback. | Vague feedback can't be acted on. | "Better support" turned out to mean "answer emails within a day". | Elaborate until it's actionable.
+
+#45 delineate
+f: delineates, delineated, delineated (regular)
+m: to describe or mark the exact limits or details of something.
+t: umreißen, abgrenzen
+c: delineate responsibilities — Zuständigkeiten abgrenzen | clearly delineated — klar abgegrenzt | delineate the scope — den Umfang abgrenzen
+e: The contract clearly delineates who is responsible for maintenance.
+x: Der Vertrag legt klar fest, wer für die Wartung zuständig ist.
+a: delineates
+u: Formal. Stresses clear boundaries; "outline" is less precise.
+p: Delineate roles at the start of a project. | Overlaps cause conflict, gaps cause failure. | Two people answered the same client while nobody did the invoice. | Clear lines, smooth work.
+
+#46 encapsulate
+f: encapsulates, encapsulated, encapsulated (regular)
+m: to express the most important parts of something in a short form.
+t: auf den Punkt bringen, zusammenfassen
+c: encapsulate an idea — eine Idee auf den Punkt bringen | perfectly encapsulate — perfekt zusammenfassen | encapsulate the spirit — den Geist einfangen
+e: Her one-line summary encapsulated the whole strategy.
+x: Ihre einzeilige Zusammenfassung brachte die ganze Strategie auf den Punkt.
+a: encapsulated
+u: Formal. Stronger than "summarize": it captures the essence perfectly, often in one phrase.
+p: Encapsulate your message in one sentence. | If you can't, it isn't clear yet. | "We help small shops sell online in one day" did more than a ten-page deck. | One line encapsulates it.
+
+#47 distil
+f: distils, distilled, distilled (regular; US spelling distill)
+m: to reduce information to its most important parts.
+t: auf das Wesentliche bringen, herausfiltern
+c: distil the essence — das Wesentliche herausfiltern | distil into — verdichten zu | distilled wisdom — gebündelte Weisheit
+e: We distilled forty pages of feedback into five clear priorities.
+x: Wir haben vierzig Seiten Feedback auf fünf klare Prioritäten verdichtet.
+a: distilled
+u: Neutral to formal, figurative (from distilling liquids). Stresses the process of reducing; "encapsulate" stresses the result.
+p: Distil before you present. | Raw data overwhelms people. | Five priorities on one slide got decisions; forty pages got postponed. | Distilled ideas move faster.
+
+#48 condense
+f: condenses, condensed, condensed (regular)
+m: to make something shorter by removing less important parts.
+t: verdichten, kürzen
+c: condense a report — einen Bericht kürzen | in condensed form — in gekürzter Form | condense into — zusammenfassen in
+e: Can you condense the report to two pages for the board?
+x: Kannst du den Bericht für den Vorstand auf zwei Seiten kürzen?
+a: condense
+u: Neutral. Focuses on length; "distil" focuses on the essence.
+p: Condense for busy readers. | Executives read the first page, if that. | The two-page version got read; the twenty-page one got filed. | Condense to be read.
+
+#49 recap
+f: recaps, recapped, recapped (regular, double p); informal
+m: to repeat the main points briefly, often at the end.
+t: kurz zusammenfassen
+c: to recap — zusammengefasst | a quick recap — eine kurze Zusammenfassung | recap the main points — die Hauptpunkte wiederholen
+e: Let me quickly recap what we agreed before we close the call.
+x: Lass mich kurz zusammenfassen, was wir vereinbart haben, bevor wir den Anruf beenden.
+a: recap
+u: Informal to neutral, short for "recapitulate". Very common in meetings; also a noun ("a quick recap").
+p: Recap decisions at the end of every meeting. | People leave with different memories. | A thirty-second recap prevented three conflicting emails afterwards. | Always recap.
+
+#50 reiterate
+f: reiterates, reiterated, reiterated (regular)
+m: to say something again, usually to emphasize it.
+t: wiederholen, bekräftigen
+c: reiterate a point — einen Punkt wiederholen | let me reiterate — ich möchte nochmals betonen | reiterate support — Unterstützung bekräftigen
+e: I want to reiterate that no one will lose their job because of this change.
+x: Ich möchte nochmals betonen, dass niemand wegen dieser Änderung seinen Job verliert.
+a: reiterate
+u: Formal. Stronger than "repeat": it emphasizes. Common in official statements.
+p: Reiterate the key message more than you think. | People need to hear things several times. | The third mention of "no job cuts" finally calmed the team. | Reiterate what matters.
+
+#51 reaffirm
+f: reaffirms, reaffirmed, reaffirmed (regular)
+m: to state again firmly that something is true or that you still support it.
+t: bekräftigen
+c: reaffirm a commitment — eine Zusage bekräftigen | reaffirm support — Unterstützung bekräftigen | reaffirm one's position — seine Position bekräftigen
+e: The CEO reaffirmed her commitment to remote work.
+x: Die Geschäftsführerin bekräftigte ihr Bekenntnis zum Homeoffice.
+a: reaffirmed
+u: Formal, official statements. Like "reiterate", but about support or belief rather than any statement.
+p: In uncertain times, reaffirm your values. | People look for stability. | During the merger, a weekly note on "what won't change" kept staff from leaving. | Reaffirm to reassure.

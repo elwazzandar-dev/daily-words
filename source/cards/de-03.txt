@@ -1,0 +1,604 @@
+#559 stichhaltig
+f: stichhaltiger, am stichhaltigsten
+m: so gut begründet, dass ein Argument jeder Prüfung standhält.
+t: sound, valid, conclusive
+c: ein stichhaltiges Argument — a sound argument | stichhaltige Beweise — conclusive evidence | nicht stichhaltig — not valid
+e: Haben Sie einen stichhaltigen Grund für die Verschiebung?
+x: Do you have a valid reason for the postponement?
+a: stichhaltigen
+u: Gehoben, für Argumente und Beweise. Stärker als „gut“: hält auch Kritik stand.
+p: Nur stichhaltige Argumente überzeugen Skeptiker. | Skeptiker suchen gezielt nach Schwächen. | „Andere machen das auch“ fällt durch, „Es spart 20 Stunden im Monat“ nicht. | Stichhaltig schlägt laut.
+
+#560 schlüssig
+f: schlüssiger, am schlüssigsten
+m: logisch aufgebaut, sodass ein Gedanke folgerichtig aus dem anderen kommt.
+t: conclusive, coherent, logical
+c: ein schlüssiges Konzept — a coherent concept | in sich schlüssig — internally consistent | schlüssig begründen — justify convincingly
+e: Ihre Argumentation ist schlüssig, aber die Zahlen fehlen noch.
+x: Your reasoning is coherent, but the figures are still missing.
+a: schlüssig
+u: Gehoben. „Schlüssig“ betont den logischen Aufbau; „stichhaltig“ die Beweiskraft.
+p: Ein Konzept muss schlüssig sein, bevor es schön ist. | Ein Logikbruch fällt jedem Entscheider auf. | Wer Kosten senken will und zugleich drei neue Stellen fordert, muss das erklären. | Erst schlüssig, dann überzeugend.
+
+#561 stringent
+f: stringenter, am stringentesten
+m: streng logisch und konsequent, ohne Abschweifungen oder Lücken.
+t: rigorous, stringent, tight
+c: stringent argumentieren — argue rigorously | eine stringente Gliederung — a tight structure | stringent umsetzen — implement consistently
+e: Der Bericht ist stringent aufgebaut und kommt schnell zum Punkt.
+x: The report is rigorously structured and gets to the point quickly.
+a: stringent
+u: Bildungssprache. Im Deutschen meist „logisch konsequent“, nicht „streng“ wie im Englischen „stringent rules“.
+p: Eine stringente Präsentation hält das Publikum wach. | Jede Folie führt zur nächsten. | Problem, Ursache, Lösung, Kosten: Mehr braucht der Vorstand nicht. | Stringenz spart Zeit.
+
+#562 kohärent
+f: kohärenter, am kohärentesten
+m: zusammenhängend und stimmig, sodass alle Teile gut zueinander passen.
+t: coherent
+c: ein kohärentes Bild — a coherent picture | kohärente Strategie — coherent strategy | wenig kohärent — not very coherent
+e: Die neue Markenstrategie wirkt endlich kohärent.
+x: The new brand strategy finally seems coherent.
+a: kohärent
+u: Bildungssprache. Ähnlich wie „schlüssig“, betont aber das Zusammenpassen vieler Teile.
+p: Eine Marke muss kohärent auftreten. | Widersprüche verwirren Kunden. | Ein Luxuslogo auf einem Billigflyer zerstört das Bild. | Kohärenz schafft Vertrauen.
+
+#563 widersprüchlich
+f: widersprüchlicher, am widersprüchlichsten
+m: so, dass Aussagen oder Teile einander widersprechen und nicht zusammenpassen.
+t: contradictory, conflicting
+c: widersprüchliche Angaben — conflicting information | widersprüchliche Signale — mixed signals | in sich widersprüchlich — self-contradictory
+e: Wir haben widersprüchliche Angaben zum Liefertermin bekommen.
+x: We've received conflicting information about the delivery date.
+a: widersprüchliche
+u: Neutral. Häufig bei Angaben, Signalen und Aussagen; Gegenteil von „kohärent“.
+p: Widersprüchliche Anweisungen lähmen ein Team. | Niemand weiß, welcher Vorgabe er folgen soll. | Der Chef will schnell, die Qualitätssicherung will gründlich, der Mitarbeiter wartet. | Eine klare Ansage löst das.
+
+#564 fadenscheinig
+f: fadenscheiniger, am fadenscheinigsten
+m: so schwach begründet, dass man sofort merkt, dass es nur ein Vorwand ist.
+t: flimsy, threadbare
+c: eine fadenscheinige Ausrede — a flimsy excuse | fadenscheinige Begründung — threadbare justification | fadenscheinig wirken — seem flimsy
+e: Er sagte den Termin mit einer fadenscheinigen Ausrede ab.
+x: He cancelled the appointment with a flimsy excuse.
+a: fadenscheinigen
+u: Gehoben, abwertend. Bild: ein Stoff so dünn, dass man die Fäden sieht.
+p: Fadenscheinige Ausreden schaden mehr als die Wahrheit. | Jeder merkt sie sofort. | „Der Drucker war kaputt“ glaubt bei der dritten Verspätung niemand mehr. | Ehrlich ist besser als fadenscheinig.
+
+#565 haltlos
+f: (kaum gesteigert)
+m: ohne Grundlage oder Beweis, darum nicht ernst zu nehmen.
+t: unfounded, baseless
+c: haltlose Vorwürfe — baseless accusations | eine haltlose Behauptung — an unfounded claim | sich als haltlos erweisen — prove unfounded
+e: Die Vorwürfe gegen das Team erwiesen sich als völlig haltlos.
+x: The accusations against the team proved completely unfounded.
+a: haltlos
+u: Formell, oft bei Vorwürfen und Gerüchten. Stärker als „unbegründet“.
+p: Haltlose Gerüchte sollte man schnell stoppen. | Sie wachsen, solange niemand widerspricht. | Eine kurze Info zur angeblichen Schließung beruhigte die ganze Belegschaft. | Fakten gegen haltlose Gerüchte.
+
+#566 fundiert
+f: fundierter, am fundiertesten
+m: auf solidem Wissen oder sorgfältiger Prüfung beruhend.
+t: well-founded, sound, well-informed
+c: fundiertes Wissen — sound knowledge | eine fundierte Entscheidung — a well-informed decision | fundierte Kritik — well-founded criticism
+e: Für eine fundierte Entscheidung brauchen wir mehr Daten.
+x: For a well-informed decision we need more data.
+a: fundierte
+u: Gehoben, im Beruf sehr häufig. Positiv; das Gegenteil wäre „oberflächlich“ oder „aus dem Bauch“.
+p: Fundierte Entscheidungen brauchen etwas mehr Zeit. | Dafür muss man sie seltener korrigieren. | Zwei Tage Recherche ersparten uns einen Fehlkauf für 80.000 Euro. | Fundiert ist am Ende schneller.
+
+#567 belastbar
+f: belastbarer, am belastbarsten
+m: so stabil, dass es Druck aushält; bei Daten: zuverlässig genug, um darauf zu bauen.
+t: reliable, robust; resilient
+c: belastbare Zahlen — reliable figures | belastbar sein — be resilient | eine belastbare Grundlage — a solid basis
+e: Wir brauchen belastbare Zahlen, bevor wir dem Vorstand etwas vorlegen.
+x: We need reliable figures before we present anything to the board.
+a: belastbare
+u: Neutral. Bei Menschen „hält Stress aus“ (Stellenanzeigen); bei Daten „verlässlich“.
+p: Nur belastbare Daten gehören in eine Entscheidungsvorlage. | Eine wacklige Zahl kippt die ganze Vorlage. | Ein einzelner Testmonat ist kein belastbarer Trend. | Belastbar statt geschätzt.
+
+#568 tragfähig
+f: tragfähiger, am tragfähigsten
+m: stabil genug, um auf Dauer zu funktionieren oder etwas zu tragen.
+t: viable, sustainable, sound
+c: ein tragfähiges Konzept — a viable concept | tragfähige Lösung — sustainable solution | ein tragfähiger Kompromiss — a workable compromise
+e: Wir suchen eine tragfähige Lösung, mit der beide Seiten leben können.
+x: We are looking for a workable solution both sides can live with.
+a: tragfähige
+u: Gehoben. Betont Dauer und Stabilität; „machbar“ betont nur die Möglichkeit.
+p: Ein Kompromiss muss tragfähig sein. | Sonst bricht der Streit beim nächsten Problem wieder auf. | Eine Regel, der nur eine Seite zustimmt, hält keine zwei Wochen. | Tragfähig heißt: beide tragen mit.
+
+#569 plausibel
+f: plausibler, am plausibelsten
+m: so, dass es vernünftig und glaubhaft klingt.
+t: plausible
+c: eine plausible Erklärung — a plausible explanation | plausibel machen — make plausible | durchaus plausibel — quite plausible
+e: Die Erklärung klingt plausibel, aber wir sollten sie trotzdem prüfen.
+x: The explanation sounds plausible, but we should still check it.
+a: plausibel
+u: Neutral bis gehoben. „Plausibel“ heißt glaubhaft, nicht bewiesen; „etwas plausibilisieren“ ist Beraterdeutsch.
+p: Plausibel heißt noch nicht wahr. | Auch falsche Erklärungen können logisch klingen. | Der Umsatz sank angeblich wegen des Wetters, tatsächlich wegen eines Website-Fehlers. | Plausibles prüfen.
+
+#570 machbar
+f: (selten gesteigert)
+m: mit den vorhandenen Mitteln möglich umzusetzen.
+t: feasible, doable
+c: technisch machbar — technically feasible | durchaus machbar — perfectly doable | machbar sein — be feasible
+e: Bis Freitag ist das machbar, wenn wir heute die Daten bekommen.
+x: By Friday that's doable if we get the data today.
+a: machbar
+u: Neutral, alltagsnah. Lockerer als „durchführbar“; „Machbarkeitsstudie“ ist ein fester Begriff.
+p: Versprechen sollte man nur, was machbar ist. | Enttäuschte Erwartungen kosten Vertrauen. | Lieber „Donnerstag“ sagen und Mittwoch liefern als umgekehrt. | Machbar zusagen, mehr liefern.
+
+#571 durchführbar
+f: (kaum gesteigert)
+m: so, dass man es praktisch umsetzen oder ausführen kann.
+t: practicable, workable
+c: praktisch durchführbar — practically workable | schwer durchführbar — hard to carry out | nicht durchführbar — impracticable
+e: Der Plan ist theoretisch gut, aber mit drei Leuten kaum durchführbar.
+x: The plan is good in theory, but hardly practicable with three people.
+a: durchführbar
+u: Formell. Nahe an „machbar“, aber sachlicher; betont die praktische Ausführung.
+p: Ein guter Plan muss auch durchführbar sein. | Papier ist geduldig, der Alltag nicht. | Zehn neue Prozesse auf einmal führte das Team nie ein, drei schon. | Plane, was durchführbar ist.
+
+#572 umsetzbar
+f: (kaum gesteigert)
+m: so konkret, dass man es in die Praxis übertragen kann.
+t: implementable, actionable
+c: leicht umsetzbar — easy to implement | sofort umsetzbar — immediately actionable | umsetzbare Maßnahmen — actionable measures
+e: Wir brauchen umsetzbare Vorschläge, keine Visionen.
+x: We need actionable proposals, not visions.
+a: umsetzbare
+u: Neutral, Management. „Umsetzbar“ betont den Schritt vom Konzept zur Praxis.
+p: Feedback sollte umsetzbar sein. | „Mach es besser“ hilft niemandem. | „Kürze die Einleitung auf drei Sätze“ kann jeder sofort tun. | Umsetzbares Feedback wirkt.
+
+#573 zielführend
+f: zielführender, am zielführendsten
+m: so, dass es wirklich hilft, das gewünschte Ziel zu erreichen.
+t: effective, purposeful, helpful
+c: nicht zielführend — not helpful | eine zielführende Diskussion — a productive discussion | zielführend sein — lead somewhere
+e: Ich glaube, diese Diskussion ist im Moment nicht zielführend.
+x: I don't think this discussion is getting us anywhere at the moment.
+a: zielführend
+u: Bürodeutsch, sehr häufig. „Nicht zielführend“ ist eine höfliche Art zu sagen: Das bringt nichts.
+p: Schuldfragen sind selten zielführend. | Sie lösen das Problem nicht. | Statt „Wer war das?“ fragt man besser „Wie verhindern wir das nächstes Mal?“. | Zielführend heißt nach vorne schauen.
+
+#574 sachdienlich
+f: (kaum gesteigert)
+m: nützlich und passend für die Sache, um die es geht.
+t: relevant, helpful, pertinent
+c: sachdienliche Hinweise — relevant information | sachdienlich sein — be helpful | für sachdienlich halten — consider relevant
+e: Bitte nennen Sie nur Punkte, die für die Entscheidung sachdienlich sind.
+x: Please mention only points relevant to the decision.
+a: sachdienlich
+u: Sehr formell, Amts- und Polizeisprache („sachdienliche Hinweise“). Im Büro leicht steif.
+p: In Meetings sollte jeder Beitrag sachdienlich sein. | Abschweifungen kosten alle Zeit. | Eine Anekdote vom Urlaub gehört in die Kaffeepause, nicht in die Budgetrunde. | Sachdienlich bleiben, früher fertig.
+
+#575 zweckmäßig
+f: zweckmäßiger, am zweckmäßigsten
+m: praktisch und gut geeignet für den Zweck, nicht unbedingt schön.
+t: expedient, practical, appropriate
+c: zweckmäßig eingerichtet — practically furnished | es ist zweckmäßig — it is advisable | zweckmäßige Kleidung — practical clothing
+e: Es wäre zweckmäßig, die beiden Termine zusammenzulegen.
+x: It would be practical to combine the two appointments.
+a: zweckmäßig
+u: Formell, sachlich. „Zweckmäßig“ heißt praktisch sinnvoll; „zielführend“ bezieht sich auf ein Ziel.
+p: Zweckmäßige Lösungen sind oft die besten. | Sie funktionieren ohne Erklärung. | Ein geteilter Kalender löste das Terminchaos besser als jede neue Software. | Zweckmäßig vor kompliziert.
+
+#576 wirksam
+f: wirksamer, am wirksamsten
+m: so, dass es die gewünschte Wirkung tatsächlich hat.
+t: effective
+c: wirksame Maßnahmen — effective measures | rechtlich wirksam — legally valid | wirksam werden — take effect
+e: Die kürzeren Meetings waren die wirksamste Maßnahme des Jahres.
+x: The shorter meetings were the most effective measure of the year.
+a: wirksamste
+u: Neutral. Im Recht „wirksam“ = gültig („Die Kündigung ist wirksam“). „Effektiv“ ist das Fremdwort dazu.
+p: Die wirksamsten Maßnahmen sind oft einfach. | Komplexe Lösungen scheitern an der Umsetzung. | Ein fester Fokusblock ohne E-Mails brachte mehr als ein teures Training. | Einfach und wirksam.
+
+#577 nachhaltig
+f: nachhaltiger, am nachhaltigsten
+m: so, dass es lange wirkt, ohne Ressourcen zu verbrauchen; auch: dauerhaft.
+t: sustainable; lasting
+c: nachhaltig wirtschaften — operate sustainably | nachhaltiger Erfolg — lasting success | nachhaltig verändern — change permanently
+e: Wir wollen nicht schnell wachsen, sondern nachhaltig.
+x: We don't want to grow fast, but sustainably.
+a: nachhaltig
+u: Sehr häufig, zwei Bedeutungen: ökologisch und „dauerhaft“. Wird oft als Modewort übernutzt.
+p: Nachhaltiger Erfolg braucht zufriedene Mitarbeiter. | Ausgebrannte Teams verlieren ihre Besten. | Die Firma mit den meisten Überstunden hatte auch die meisten Kündigungen. | Nachhaltig führen heißt Kräfte schonen.
+
+#578 rentabel
+f: rentabler, am rentabelsten
+m: so, dass es mehr Geld einbringt, als es kostet.
+t: profitable, cost-effective
+c: rentabel sein — be profitable | wirtschaftlich rentabel — economically viable | rentabel arbeiten — operate profitably
+e: Der zweite Standort ist erst nach drei Jahren rentabel geworden.
+x: The second location only became profitable after three years.
+a: rentabel
+u: Neutral bis formell, Wirtschaft. Sachlicher als „lukrativ“, das nach viel Gewinn klingt.
+p: Nicht jedes Wachstum ist rentabel. | Mehr Kunden bringen auch mehr Kosten. | Der Großkunde mit 40 Prozent Rabatt kostete mehr Support, als er bezahlte. | Erst rentabel, dann groß.
+
+#579 lukrativ
+f: lukrativer, am lukrativsten
+m: so, dass es sehr viel Geld oder Gewinn bringt.
+t: lucrative
+c: ein lukratives Geschäft — a lucrative business | ein lukratives Angebot — a lucrative offer | äußerst lukrativ — extremely lucrative
+e: Sie hat ein lukratives Angebot von einer Unternehmensberatung bekommen.
+x: She received a lucrative offer from a consulting firm.
+a: lukratives
+u: Neutral bis gehoben. Stärker als „rentabel“: richtig viel Gewinn.
+p: Lukrative Angebote sollte man trotzdem prüfen. | Geld gleicht schlechte Bedingungen selten aus. | Das hohe Gehalt kam mit 70-Stunden-Wochen und ohne Urlaub. | Lukrativ ist nicht alles.
+
+#580 kostspielig
+f: kostspieliger, am kostspieligsten
+m: sehr teuer, oft teurer als gedacht.
+t: costly, expensive
+c: ein kostspieliger Fehler — a costly mistake | kostspielige Reparaturen — expensive repairs | sich als kostspielig erweisen — prove costly
+e: Billige Werkzeuge sind auf Dauer oft die kostspieligste Lösung.
+x: Cheap tools are often the costliest solution in the long run.
+a: kostspieligste
+u: Gehoben. Stärker als „teuer“; oft mit Fehlern und Folgen verbunden.
+p: Sparen am falschen Ende ist kostspielig. | Billige Lösungen kosten später doppelt. | Der günstige Server fiel im Weihnachtsgeschäft aus und kostete einen Tag Umsatz. | Gut kaufen ist günstiger.
+
+#581 unerschwinglich
+f: (nicht gesteigert)
+m: so teuer, dass man es sich nicht leisten kann.
+t: unaffordable, prohibitive
+c: unerschwingliche Preise — prohibitive prices | für viele unerschwinglich — unaffordable for many | fast unerschwinglich — almost unaffordable
+e: Büros in der Innenstadt sind für Startups fast unerschwinglich geworden.
+x: Offices in the city centre have become almost unaffordable for startups.
+a: unerschwinglich
+u: Gehoben. Stärker als „sehr teuer“: außerhalb der finanziellen Möglichkeiten.
+p: Wenn Büros unerschwinglich werden, muss man umdenken. | Hohe Mieten fressen das Wachstum auf. | Drei Tage Homeoffice halbierten unsere Bürofläche. | Umdenken statt überzahlen.
+
+#582 beträchtlich
+f: beträchtlicher, am beträchtlichsten
+m: ziemlich groß oder bedeutend in Menge oder Wirkung.
+t: considerable, substantial
+c: beträchtliche Kosten — considerable costs | in beträchtlichem Umfang — to a considerable extent | beträchtlich steigen — rise considerably
+e: Durch die Automatisierung sparen wir beträchtlich viel Zeit.
+x: Through automation we save a considerable amount of time.
+a: beträchtlich
+u: Gehoben. Klingt sachlicher als „sehr viel“; zwischen „merklich“ und „enorm“.
+p: Kleine Prozesse können beträchtlich Zeit kosten. | Was zehnmal am Tag passiert, summiert sich. | Ein automatischer Bericht spart jedem Teamleiter eine Stunde pro Woche. | Kleinvieh macht beträchtlich Mist.
+
+#583 gravierend
+f: gravierender, am gravierendsten
+m: sehr schwerwiegend, mit ernsten Folgen.
+t: serious, grave
+c: gravierende Mängel — serious defects | ein gravierender Fehler — a grave mistake | gravierende Folgen — serious consequences
+e: Bei der Prüfung wurden zwei gravierende Sicherheitsmängel entdeckt.
+x: The inspection uncovered two serious security defects.
+a: gravierende
+u: Gehoben. Stärker als „wichtig“ oder „groß“; immer negativ, nie für gute Dinge.
+p: Gravierende Fehler muss man sofort melden. | Je später man sie meldet, desto größer der Schaden. | Die Sicherheitslücke, die am Montag gemeldet wurde, war am Dienstag geschlossen. | Schnell melden begrenzt den Schaden.
+
+#584 einschneidend
+f: einschneidender, am einschneidendsten
+m: so stark, dass es eine deutliche, spürbare Veränderung bewirkt.
+t: drastic, radical, far-reaching
+c: einschneidende Veränderungen — drastic changes | einschneidende Maßnahmen — drastic measures | ein einschneidendes Erlebnis — a life-changing experience
+e: Die Umstrukturierung bringt einschneidende Veränderungen für alle Abteilungen.
+x: The restructuring brings drastic changes for all departments.
+a: einschneidende
+u: Gehoben. Bild: ein Schnitt ins Leben. Ähnlich wie „drastisch“, aber mit Fokus auf die Wirkung für Betroffene.
+p: Einschneidende Veränderungen brauchen gute Kommunikation. | Unsicherheit macht Menschen Angst. | Wer früh erklärt, was bleibt und was sich ändert, verliert weniger Leute. | Erklären vor einschneiden.
+
+#585 tiefgreifend
+f: tiefgreifender, am tiefgreifendsten
+m: so, dass es bis zum Kern wirkt und Grundlegendes verändert.
+t: profound, far-reaching
+c: tiefgreifender Wandel — profound change | tiefgreifende Reformen — far-reaching reforms | tiefgreifend verändern — change profoundly
+e: Künstliche Intelligenz wird unsere Arbeit tiefgreifend verändern.
+x: Artificial intelligence will profoundly change our work.
+a: tiefgreifend
+u: Gehoben. „Tiefgreifend“ betont die Tiefe; „weitreichend“ die Breite der Wirkung.
+p: Tiefgreifende Veränderungen beginnen im Kopf. | Neue Werkzeuge ohne neues Denken bringen wenig. | Wer KI nur für E-Mails nutzt, verschenkt ihr eigentliches Potenzial. | Erst umdenken, dann umbauen.
+
+#586 weitreichend
+f: weitreichender, am weitreichendsten
+m: mit Wirkung auf viele Bereiche oder Menschen.
+t: far-reaching
+c: weitreichende Folgen — far-reaching consequences | weitreichende Befugnisse — extensive powers | eine weitreichende Entscheidung — a far-reaching decision
+e: Diese Entscheidung hat weitreichende Folgen für unsere Lieferanten.
+x: This decision has far-reaching consequences for our suppliers.
+a: weitreichende
+u: Gehoben. Betont die Breite der Wirkung; oft mit „Folgen“, „Entscheidung“, „Befugnisse“.
+p: Weitreichende Entscheidungen brauchen viele Stimmen. | Wer betroffen ist, sieht Risiken, die andere übersehen. | Die Lagerleiterin wusste, dass der neue Lieferrhythmus die Nachtschicht sprengt. | Betroffene fragen, bevor man entscheidet.
+
+#587 flächendeckend
+f: (nicht gesteigert)
+m: überall in einem ganzen Gebiet oder Bereich, ohne Lücken.
+t: nationwide, comprehensive, across the board
+c: flächendeckend einführen — introduce across the board | flächendeckende Versorgung — comprehensive coverage | flächendeckend verfügbar — available everywhere
+e: Bis Jahresende führen wir das neue System flächendeckend ein.
+x: By the end of the year we'll introduce the new system across the board.
+a: flächendeckend
+u: Formell, Politik und Verwaltung. Betont die lückenlose Abdeckung eines Gebiets.
+p: Flächendeckend einführen sollte man erst nach einem Test. | Fehler im Pilot sind billig, überall teuer. | Zwei Filialen fanden drei Probleme, bevor 200 Filialen sie hatten. | Erst testen, dann flächendeckend.
+
+#588 ganzheitlich
+f: ganzheitlicher, am ganzheitlichsten
+m: so, dass man das Ganze mit allen Zusammenhängen betrachtet, nicht nur Teile.
+t: holistic
+c: ganzheitlicher Ansatz — holistic approach | ganzheitlich betrachten — look at holistically | ganzheitliche Beratung — all-round advice
+e: Wir brauchen einen ganzheitlichen Ansatz statt vieler einzelner Lösungen.
+x: We need a holistic approach instead of many individual solutions.
+a: ganzheitlichen
+u: Gehoben, oft in Beratung und Gesundheit. Kann als Modewort leer wirken, wenn man es nicht konkret macht.
+p: Probleme sollte man ganzheitlich betrachten. | Ein Teil hängt am anderen. | Mehr Vertrieb nützt nichts, wenn die Lieferung schon jetzt nicht hinterherkommt. | Ganzheitlich denken, gezielt handeln.
+
+#589 übergreifend
+f: (nicht gesteigert)
+m: über mehrere Bereiche, Gruppen oder Grenzen hinweg wirkend.
+t: overarching, cross-functional
+c: abteilungsübergreifend — cross-departmental | übergreifende Themen — overarching topics | ein übergreifendes Ziel — an overarching goal
+e: Das Projekt ist abteilungsübergreifend und braucht klare Zuständigkeiten.
+x: The project is cross-departmental and needs clear responsibilities.
+a: abteilungsübergreifend
+u: Neutral, Organisationssprache. Oft in Zusammensetzungen: „abteilungsübergreifend“, „länderübergreifend“.
+p: Übergreifende Projekte scheitern oft an Zuständigkeiten. | Jeder denkt, der andere kümmert sich. | Ein fester Ansprechpartner pro Abteilung löste unser Chaos in einer Woche. | Übergreifend braucht klare Rollen.
+
+#590 lückenlos
+f: (nicht gesteigert)
+m: vollständig, ohne fehlende Teile oder Unterbrechungen.
+t: complete, seamless, gapless
+c: lückenlos dokumentieren — document completely | lückenlose Aufklärung — full clarification | ein lückenloser Lebenslauf — a gapless CV
+e: Alle Änderungen müssen lückenlos dokumentiert werden.
+x: All changes must be documented completely.
+a: lückenlos
+u: Neutral bis formell, oft mit „dokumentieren“, „aufklären“, „nachweisen“. Stärker als „vollständig“.
+p: Wichtige Entscheidungen sollte man lückenlos dokumentieren. | Erinnerungen sind nach einem Jahr unzuverlässig. | Das Protokoll von damals beendete den Streit mit dem Kunden in fünf Minuten. | Lückenlos schützt.
+
+#591 marginal
+f: (selten gesteigert)
+m: so gering, dass es kaum ins Gewicht fällt.
+t: marginal, minor
+c: marginale Unterschiede — marginal differences | nur marginal — only marginally | marginal besser — marginally better
+e: Die neue Version ist nur marginal schneller als die alte.
+x: The new version is only marginally faster than the old one.
+a: marginal
+u: Bildungssprache. Präziser als „ein bisschen“; oft mit „nur“. Gegenteil: „erheblich“.
+p: Marginale Verbesserungen rechtfertigen selten große Kosten. | Der Aufwand muss zum Nutzen passen. | Zwei Prozent schneller für 100.000 Euro lohnt sich nur bei riesigen Mengen. | Erst den Nutzen messen.
+
+#592 unerheblich
+f: (nicht gesteigert)
+m: so unwichtig, dass es für die Sache keine Rolle spielt.
+t: insignificant, irrelevant
+c: nicht unerheblich — not insignificant, considerable | unerhebliche Mängel — minor defects | für die Entscheidung unerheblich — irrelevant to the decision
+e: Ob wir es am Montag oder Dienstag schicken, ist unerheblich.
+x: Whether we send it on Monday or Tuesday is irrelevant.
+a: unerheblich
+u: Formell. „Nicht unerheblich“ ist eine typisch deutsche Untertreibung und heißt: ziemlich groß.
+p: Unerhebliche Details sollten keine Meetings füllen. | Energie ist begrenzt. | Die Schriftfarbe im Angebot war eine Stunde lang Thema, der Preis zehn Minuten. | Unerhebliches kurz halten.
+
+#746 nichtsdestoweniger
+f: Adverb; danach Verb an zweiter Stelle (Nichtsdestoweniger bleibt …)
+m: trotzdem; obwohl etwas dagegen spricht, gilt das Folgende.
+t: nevertheless, nonetheless
+c: nichtsdestoweniger gilt — nevertheless it holds | aber nichtsdestoweniger — but nonetheless | nichtsdestoweniger wichtig — nonetheless important
+e: Das Budget ist knapp, nichtsdestoweniger halten wir am Termin fest.
+x: The budget is tight; nevertheless we are sticking to the deadline.
+a: nichtsdestoweniger
+u: Sehr gehoben, schriftlich. Im Gespräch reicht „trotzdem“; „nichtsdestotrotz“ ist eine scherzhafte Mischform, aber verbreitet.
+p: Kritik ist berechtigt, nichtsdestoweniger lohnt sich das Projekt. | Ein Nachteil hebt nicht alle Vorteile auf. | Die Einführung kostet zwei ruhige Wochen, nichtsdestoweniger spart sie danach jeden Tag Zeit. | Abwägen, dann trotzdem handeln.
+
+#747 gleichwohl
+f: Adverb oder Konjunktion; gehoben
+m: dennoch, trotzdem; auch: obwohl.
+t: nevertheless, all the same
+c: gleichwohl gilt — nevertheless it holds | und gleichwohl — and yet | gleichwohl wichtig — nonetheless important
+e: Die Zahlen sind gut, gleichwohl bleiben wir vorsichtig.
+x: The figures are good; nevertheless we remain cautious.
+a: gleichwohl
+u: Gehoben, schriftlich. Eleganter als „trotzdem“; im Gespräch selten.
+p: Erfolg ist schön, gleichwohl kein Grund zur Ruhe. | Der Markt wartet nicht. | Wer nach dem Rekordjahr nichts änderte, verlor im Folgejahr Kunden an Neue. | Gleichwohl weiter verbessern.
+
+#748 indes
+f: Adverb; gehoben
+m: jedoch; oder: unterdessen, in der Zwischenzeit.
+t: however; meanwhile
+c: indes ist klar — however it is clear | der Markt indes — the market, however | sich indes ändern — change in the meantime
+e: Die Konkurrenz senkt die Preise, wir indes setzen auf Qualität.
+x: The competition is cutting prices; we, however, are betting on quality.
+a: indes
+u: Gehoben, eher Zeitung und Literatur. Zwei Bedeutungen: Gegensatz („jedoch“) und Zeit („unterdessen“).
+p: Viele jagen dem Preis nach, wir indes der Qualität. | Billig gewinnt kurz, Qualität lange. | Unsere Stammkunden blieben, als der Billiganbieter pleiteging. | Indes zahlt sich Qualität aus.
+
+#749 hingegen
+f: Adverb; steht oft nach dem Subjekt (Er hingegen …)
+m: im Gegensatz dazu; leitet einen Kontrast zum vorher Gesagten ein.
+t: on the other hand, by contrast
+c: ich hingegen — I, on the other hand | hingegen zeigt sich — by contrast it shows | im Norden hingegen — in the north, however
+e: Der Vertrieb ist zufrieden, die Buchhaltung hingegen klagt über Mehrarbeit.
+x: Sales is satisfied; accounting, on the other hand, complains about extra work.
+a: hingegen
+u: Neutral bis gehoben. Gut für Vergleiche; steht gern nach dem Subjekt. Ähnlich wie „dagegen“.
+p: Gute Vergleiche zeigen beide Seiten klar. | Kontraste machen Unterschiede sichtbar. | Tool A ist billig, Tool B hingegen spart jedem Mitarbeiter eine Stunde pro Woche. | Mit „hingegen“ wird der Unterschied deutlich.
+
+#750 demgegenüber
+f: Adverb; am Satzanfang, danach Verb (Demgegenüber steht …)
+m: im Vergleich dazu, auf der anderen Seite.
+t: in contrast, on the other hand
+c: demgegenüber steht — this is offset by | demgegenüber zeigt sich — in contrast it shows | demgegenüber gering — small in comparison
+e: Die Kosten liegen bei 10.000 Euro. Demgegenüber stehen Einsparungen von 30.000 Euro.
+x: The costs are 10,000 euros. On the other hand, there are savings of 30,000 euros.
+a: Demgegenüber
+u: Formell, Berichte und Präsentationen. „Demgegenüber steht …“ ist ideal für Kosten-Nutzen-Vergleiche.
+p: Jede Ausgabe braucht ihr Gegenüber. | Kosten allein erschrecken nur. | 10.000 Euro wirken viel, demgegenüber stehen 30.000 Euro Ersparnis. | Erst der Vergleich überzeugt.
+
+#751 wohingegen
+f: Konjunktion; Nebensatz, Verb am Ende
+m: während dagegen; verbindet zwei gegensätzliche Aussagen in einem Satz.
+t: whereas
+c: wohingegen andere — whereas others | wohingegen wir — whereas we | wohingegen es — whereas it
+e: Der Altbau ist günstig, wohingegen der Neubau deutlich weniger Energie verbraucht.
+x: The old building is cheap, whereas the new one uses considerably less energy.
+a: wohingegen
+u: Gehoben. Verb ans Ende. Präziser als „während“, das auch zeitlich verstanden werden kann.
+p: Mit „wohingegen“ kann man zwei Optionen fair gegenüberstellen. | Der Zuhörer sieht beide Seiten im selben Satz. | Option A ist schnell, wohingegen Option B langfristig billiger ist. | So entscheidet man informiert.
+
+#752 wenngleich
+f: Konjunktion; Nebensatz, Verb am Ende
+m: auch wenn, obwohl; schränkt eine Aussage ein.
+t: although, albeit
+c: wenngleich langsam — albeit slowly | wenngleich mit Verspätung — albeit late | wenngleich es teuer ist — although it is expensive
+e: Das Projekt war ein Erfolg, wenngleich mit zwei Wochen Verspätung.
+x: The project was a success, albeit two weeks late.
+a: wenngleich
+u: Gehoben, schriftlich. Eleganter als „obwohl“; kann auch ohne Verb stehen („wenngleich langsam“).
+p: Fortschritt zählt, wenngleich er langsam ist. | Kleine Schritte summieren sich. | Jeden Monat zwei Prozent besser sind nach einem Jahr fast ein Drittel. | Langsam, wenngleich stetig.
+
+#753 obgleich
+f: Konjunktion; Nebensatz, Verb am Ende
+m: obwohl; leitet einen Gegengrund ein, der das Hauptgeschehen nicht verhindert.
+t: although
+c: obgleich er wusste — although he knew | obgleich es spät war — although it was late | obgleich schwierig — although difficult
+e: Obgleich die Frist knapp war, hat das Team alles rechtzeitig geliefert.
+x: Although the deadline was tight, the team delivered everything on time.
+a: Obgleich
+u: Gehoben, eher schriftlich. Gleiche Bedeutung wie „obwohl“, klingt aber förmlicher.
+p: Gute Teams liefern, obgleich die Bedingungen schwierig sind. | Sie konzentrieren sich auf das, was sie beeinflussen können. | Trotz Krankheitswelle verteilte die Leiterin Aufgaben neu und hielt den Termin. | Obgleich schwer, geschafft.
+
+#754 zumal
+f: Konjunktion; Nebensatz, Verb am Ende
+m: besonders weil; fügt einen zusätzlichen, verstärkenden Grund hinzu.
+t: especially since, all the more so as
+c: zumal wir wissen — especially since we know | zumal es — particularly as it | zumal jetzt — especially now
+e: Wir sollten den Termin verschieben, zumal der Kunde selbst noch keine Daten hat.
+x: We should postpone the meeting, especially since the client doesn't have the data yet.
+a: zumal
+u: Gehoben, sehr nützlich für Argumente. Stärker als „weil“: der Grund kommt zusätzlich dazu.
+p: Wir sollten jetzt investieren, zumal die Zinsen niedrig sind. | Ein guter Zeitpunkt verstärkt ein gutes Argument. | Die Maschine ist alt, zumal Ersatzteile bald nicht mehr lieferbar sind. | Mit „zumal“ wird ein Grund doppelt stark.
+
+#755 insofern
+f: Adverb; auch „insofern, als …“ (Konjunktion)
+m: in dieser Hinsicht; unter dieser Bedingung oder aus diesem Grund.
+t: in this respect, insofar as
+c: insofern hast du recht — in that respect you're right | insofern, als — insofar as | insofern ist klar — so it's clear
+e: Der Test lief gut, insofern können wir mit dem Rollout beginnen.
+x: The test went well, so in that respect we can start the rollout.
+a: insofern
+u: Neutral bis gehoben. Zieht eine Folgerung oder schränkt ein; „insofern, als …“ ist formell.
+p: Ein Erfolg in einem Bereich zählt, insofern er übertragbar ist. | Einzelfälle beweisen wenig. | Was in einer Filiale klappte, testeten wir in zwei weiteren, bevor alle es bekamen. | Insofern: erst prüfen, dann übertragen.
+
+#756 insoweit
+f: Adverb; auch „insoweit, als …“
+m: in diesem Umfang, bis zu diesem Grad.
+t: to that extent, insofar
+c: insoweit zutreffend — correct to that extent | insoweit, als — insofar as | insoweit einverstanden — agreed to that extent
+e: Ich stimme zu, insoweit die Kosten im Rahmen bleiben.
+x: I agree, to the extent that the costs stay within budget.
+a: insoweit
+u: Formell, juristisch und behördlich. Fast gleich wie „insofern“, betont aber den Umfang.
+p: Zustimmung kann man begrenzen, insoweit es nötig ist. | Ein volles Ja bindet zu stark. | „Einverstanden, insoweit das Budget bleibt“ schützt vor bösen Überraschungen. | Klar begrenzen, sicher zustimmen.
+
+#757 sofern
+f: Konjunktion; Nebensatz, Verb am Ende
+m: vorausgesetzt, dass; nur unter der Bedingung, dass.
+t: provided that, as long as
+c: sofern möglich — if possible | sofern nichts dazwischenkommt — provided nothing comes up | sofern Sie zustimmen — provided you agree
+e: Sofern nichts dazwischenkommt, liefern wir am Donnerstag.
+x: Provided nothing comes up, we'll deliver on Thursday.
+a: Sofern
+u: Neutral bis formell. Präziser als „wenn“: es ist eine Bedingung. „Sofern möglich“ ist sehr häufig.
+p: Zusagen sollte man mit Bedingungen versehen, sofern nötig. | So bleibt man ehrlich. | „Donnerstag, sofern die Teile Montag kommen“ vermeidet später Streit. | Sofern klar, alles gut.
+
+#758 es sei denn
+f: Konjunktion; danach Hauptsatz-Wortstellung (es sei denn, wir finden …)
+m: außer wenn; nennt die einzige Ausnahme.
+t: unless
+c: es sei denn, dass — unless | es sei denn, wir — unless we | es sei denn, es regnet — unless it rains
+e: Wir starten am Montag, es sei denn, der Kunde meldet sich noch.
+x: We'll start on Monday, unless the client gets back to us.
+a: es sei denn
+u: Neutral, sehr häufig. Achtung Wortstellung: „es sei denn, wir finden einen Weg“ (Verb an zweiter Stelle).
+p: Klare Regeln brauchen klare Ausnahmen. | Sonst wird jede Ausnahme zum Streit. | „Keine Meetings am Freitag, es sei denn, ein Kunde ist dabei.“ | Mit „es sei denn“ bleibt die Regel stark.
+
+#759 mithin
+f: Adverb; gehoben
+m: folglich, also; zieht eine logische Schlussfolgerung.
+t: consequently, therefore
+c: mithin ist klar — it is therefore clear | und mithin — and consequently | mithin unvermeidlich — consequently unavoidable
+e: Die Lieferung fehlt, mithin können wir nicht produzieren.
+x: The delivery is missing; consequently we cannot produce.
+a: mithin
+u: Sehr gehoben, schriftlich und juristisch. Im Gespräch wirkt „also“ oder „deshalb“ natürlicher.
+p: Ohne Daten keine Analyse, mithin keine Entscheidung. | Jeder Schritt hängt am vorigen. | Weil die Umfrage zu spät kam, verschob sich die ganze Planung. | Mithin: Daten früh sichern.
+
+#760 somit
+f: Adverb; danach Verb an zweiter Stelle
+m: auf diese Weise, daher; zieht eine Folge aus dem Gesagten.
+t: thus, therefore, hence
+c: somit ist klar — thus it is clear | und somit — and therefore | somit erledigt — thus done
+e: Alle haben zugestimmt, somit ist der Vorschlag angenommen.
+x: Everyone has agreed, so the proposal is accepted.
+a: somit
+u: Neutral bis formell, sehr häufig. Etwas sachlicher als „also“; ideal zum Abschluss eines Punktes.
+p: Eine gute Präsentation endet mit einer klaren Folgerung. | Der Zuhörer soll wissen, was jetzt passiert. | „Die Tests sind bestanden, somit starten wir am Ersten.“ | Somit ist der Punkt gesetzt.
+
+#761 demnach
+f: Adverb; danach Verb an zweiter Stelle
+m: nach dem, was gesagt wurde; folglich oder laut dieser Information.
+t: accordingly, according to this
+c: demnach ist — according to this | der Bericht demnach — according to the report | demnach bleibt — accordingly remains
+e: Laut Plan sind wir fertig, demnach können wir die Rechnung schicken.
+x: According to the plan we're done, so accordingly we can send the invoice.
+a: demnach
+u: Neutral bis formell. Oft mit Quellenbezug: „Der Studie zufolge …, demnach …“.
+p: Aus klaren Regeln folgen klare Handlungen. | Man muss dann nicht jedes Mal neu diskutieren. | Laut Richtlinie über 500 Euro zwei Unterschriften, demnach braucht dieser Kauf zwei. | Demnach entscheidet die Regel.
+
+#762 infolgedessen
+f: Adverb; danach Verb an zweiter Stelle
+m: als Folge davon; deshalb geschah das Folgende.
+t: as a result, consequently
+c: infolgedessen sank — as a result fell | infolgedessen mussten wir — consequently we had to | und infolgedessen — and as a result
+e: Der Server fiel aus, infolgedessen gingen zwei Stunden Arbeit verloren.
+x: The server crashed; as a result two hours of work were lost.
+a: infolgedessen
+u: Formell, Berichte. Betont die Ursache-Folge-Kette; im Gespräch eher „deswegen“.
+p: Kleine Ursachen haben oft große Folgen. | Ketten reagieren schneller, als man denkt. | Ein verspätetes Teil, infolgedessen ein Bandstillstand, infolgedessen ein verärgerter Kunde. | Infolgedessen lohnt Vorsorge.
+
+#763 demzufolge
+f: Adverb; danach Verb an zweiter Stelle
+m: folglich; als Ergebnis von dem, was vorher gesagt wurde.
+t: consequently, accordingly
+c: demzufolge steigen — consequently rise | demzufolge ist — accordingly is | und demzufolge — and consequently
+e: Die Nachfrage ist gestiegen, demzufolge brauchen wir mehr Personal.
+x: Demand has risen; consequently we need more staff.
+a: demzufolge
+u: Formell. Kann auch „laut dem“ heißen („der Bericht, demzufolge …“).
+p: Entscheidungen sollten den Daten folgen. | Bauchgefühl allein ist riskant. | Die Wartezeit liegt bei zehn Minuten, demzufolge stellen wir zwei Leute für die Hotline ein. | Daten, demzufolge Handlung.
+
+#765 wodurch
+f: Relativadverb oder Konjunktion; Nebensatz, Verb am Ende
+m: durch das gerade Genannte; zeigt die Folge oder das Mittel.
+t: whereby, as a result of which
+c: wodurch sich — as a result of which | wodurch Kosten entstehen — which causes costs | wodurch wir sparen — by which we save
+e: Wir haben den Ablauf automatisiert, wodurch jede Woche fünf Stunden frei werden.
+x: We automated the process, which frees up five hours every week.
+a: wodurch
+u: Neutral. Verbindet Handlung und Wirkung elegant in einem Satz.
+p: Gute Maßnahmen nennen ihre Wirkung gleich mit. | So versteht jeder den Nutzen. | Wir bündeln die Bestellungen, wodurch die Versandkosten um ein Drittel sinken. | Mit „wodurch“ wird der Nutzen sichtbar.
+
+#766 indem
+f: Konjunktion; Nebensatz, Verb am Ende
+m: dadurch, dass; beschreibt, wie oder auf welche Weise man etwas erreicht.
+t: by (doing)
+c: indem man fragt — by asking | indem wir sparen — by saving | indem sie zeigt — by showing
+e: Wir gewinnen Zeit, indem wir Routineaufgaben automatisieren.
+x: We gain time by automating routine tasks.
+a: indem
+u: Neutral, sehr nützlich. Entspricht englisch „by + -ing“; nicht verwechseln mit „in dem“ (in which).
+p: Man überzeugt am besten, indem man Beispiele zeigt. | Bilder bleiben, Behauptungen nicht. | Sie überzeugte den Chef, indem sie ihm den alten und neuen Ablauf nebeneinander zeigte. | Zeigen statt behaupten.
+
+#786 überdies
+f: Adverb; gehoben
+m: außerdem, darüber hinaus; fügt einen weiteren Punkt hinzu.
+t: moreover, furthermore
+c: überdies ist — moreover it is | und überdies — and moreover | überdies kostet — furthermore it costs
+e: Das Tool ist günstig und überdies leicht zu bedienen.
+x: The tool is inexpensive and moreover easy to use.
+a: überdies
+u: Gehoben, schriftlich. Eleganter als „außerdem“; ähnlich wie „zudem“.
+p: Ein starkes Argument wird mit einem zweiten noch stärker. | Mehrere Gründe überzeugen mehr als einer. | Der Lieferant ist günstiger und liefert überdies zwei Tage schneller. | Überdies ist oft der Punkt, der entscheidet.

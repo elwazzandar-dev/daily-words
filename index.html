@@ -1,0 +1,1038 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Daily words</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-180.png">
+<meta name="description" content="Daily vocabulary trainer for German, English, Spanish and Arabic at C1: a few new words a day, spaced reviews, and Point-Reason-Example-Point practice.">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Daily words">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="theme-color" content="#F3F0E6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#121715" media="(prefers-color-scheme: dark)">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Inter:wght@400;500;600&family=Newsreader:opsz,wght@6..72,400;6..72,500&display=swap" rel="stylesheet">
+<style>
+/* VOICE: calm and scholarly, a personal study notebook: few hues, fine detail, air.
+   IDEA: a page from a good dictionary: each word set as an entry with forms, sense, examples.
+   PICTURE: the day's entry sheet itself, the headword set large like a lexicon headword.
+   COLOUR & TYPE: Olive and sand by day, Night and gold by night; Newsreader headwords, Inter UI, Amiri for Arabic.
+   LAYOUT: one 720px column, hairline rows instead of boxes, one primary button per screen. */
+:root{color-scheme:light dark;
+--paper:light-dark(#F3F0E6,#121715);--surface:light-dark(#FFFFFF,#1A201E);--ink:light-dark(#16201C,#ECE6DA);
+--ink-2:light-dark(#4A5550,#B3B6AE);--ink-3:light-dark(#6B736E,#8A908A);--line:light-dark(#E3DED0,#262D2A);
+--line-2:light-dark(#D3CDBD,#343C38);--primary:light-dark(#45553A,#C8A866);--primary-h:light-dark(#39482F,#D6B878);
+--on-primary:light-dark(#F7F5EE,#121715);--soft:light-dark(#E8EADF,#22281F);--brass:light-dark(#A38657,#C8A866);
+--track:light-dark(#E4DFD2,#252C29);--red:light-dark(#A2412E,#E2826C);--mark:light-dark(#EFE6CC,#3A3523);
+--serif:Newsreader,'Iowan Old Style',Georgia,serif;--sans:Inter,system-ui,-apple-system,sans-serif;
+--arabic:Amiri,'Geeza Pro','Noto Naskh Arabic',serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 var(--sans);overflow-x:clip;-webkit-font-smoothing:antialiased}
+button,input,textarea,select{font:inherit;color:inherit}
+a{color:var(--primary)}
+:focus-visible{outline:2px solid var(--brass);outline-offset:2px;border-radius:6px}
+.wrap{max-width:760px;margin:0 auto;padding:0 max(16px,4vw) 96px}
+.ar{font-family:var(--arabic);direction:rtl}
+.muted{color:var(--ink-3)}
+[hidden]{display:none!important}
+
+.top{max-width:760px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:22px max(16px,4vw) 8px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-size:21px;color:var(--ink);text-decoration:none}
+.brand svg{width:22px;height:22px;color:var(--brass);flex:none}
+.nav{display:flex;gap:4px}
+.nav a{padding:10px 12px;border-radius:10px;color:var(--ink-2);text-decoration:none;font-size:14.5px;font-weight:500;min-height:44px;display:inline-flex;align-items:center}
+.nav a:hover{background:var(--soft);color:var(--ink)}
+.nav a.on{color:var(--ink);background:var(--soft)}
+
+h1{font-family:var(--serif);font-weight:400;font-size:clamp(32px,6vw,44px);line-height:1.05;letter-spacing:-.015em;margin:28px 0 8px;text-wrap:balance}
+.sub{color:var(--ink-2);margin:0 0 28px}
+h2.sec{font-family:var(--serif);font-weight:400;font-size:24px;margin:40px 0 6px}
+
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-block:1px solid var(--line);margin:0 0 8px}
+.facts div{padding:16px 16px 14px 0}
+.facts div+div{border-inline-start:1px solid var(--line);padding-inline-start:16px}
+.facts b{display:block;font-family:var(--serif);font-weight:400;font-size:34px;line-height:1.1;font-variant-numeric:tabular-nums}
+.facts span{font-size:13px;color:var(--ink-3)}
+
+.langs{list-style:none;margin:0;padding:0}
+.langs li{display:grid;grid-template-columns:150px minmax(0,1fr) 120px;gap:8px 20px;align-items:center;padding:18px 0;border-bottom:1px solid var(--line)}
+.langs .nm{font-family:var(--serif);font-size:20px;line-height:1.2}
+.langs .nm small{display:block;font-family:var(--sans);font-size:12.5px;color:var(--ink-3)}
+.langs .ws{font-family:var(--serif);font-size:17px;color:var(--ink-2);line-height:1.45}
+.langs .ws.ar{font-family:var(--arabic);font-size:20px;text-align:left}
+.langs .ws .done{color:var(--ink-3);text-decoration:line-through;text-decoration-color:var(--line-2)}
+.prog{font-size:12.5px;color:var(--ink-3);text-align:end;font-variant-numeric:tabular-nums}
+.bar{height:4px;background:var(--track);border-radius:4px;overflow:hidden;margin-top:6px}
+.bar i{display:block;height:100%;background:var(--brass);border-radius:4px}
+
+.cta{margin:32px 0 0;display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+.btn{appearance:none;border:0;background:var(--primary);color:var(--on-primary);border-radius:12px;min-height:48px;padding:0 22px;font-weight:500;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:8px;text-decoration:none}
+.btn:hover{background:var(--primary-h)}
+.btn[disabled]{opacity:.5;cursor:default}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line-2)}
+.btn.ghost:hover{background:var(--soft)}
+.link{appearance:none;background:none;border:0;padding:10px 0;color:var(--ink-2);cursor:pointer;text-decoration:underline;text-decoration-color:var(--line-2);text-underline-offset:3px;min-height:44px}
+.link:hover{color:var(--ink)}
+
+/* session */
+.shead{display:flex;align-items:center;gap:14px;margin:14px 0 18px}
+.shead .bar{flex:1;margin:0;height:5px}
+.shead .count{font-size:13px;color:var(--ink-3);font-variant-numeric:tabular-nums;white-space:nowrap}
+.sheet{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:clamp(22px,4.5vw,40px);box-shadow:0 1px 2px rgb(0 0 0/.04),0 12px 32px -18px rgb(0 0 0/.18);animation:rise .28s ease-out}
+@keyframes rise{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.sheet{animation:none}}
+.kick{display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:13.5px;color:var(--ink-3)}
+.hw{font-family:var(--serif);font-weight:400;font-size:clamp(40px,9vw,60px);line-height:1.05;letter-spacing:-.015em;margin:14px 0 6px;overflow-wrap:anywhere}
+.hw.ar{font-family:var(--arabic);font-size:clamp(44px,10vw,66px);line-height:1.35;letter-spacing:0}
+.forms{margin:0;color:var(--ink-3);font-size:14.5px}
+.gloss{margin:10px 0 0;font-family:var(--serif);font-size:21px;color:var(--ink-2)}
+.entry{display:grid;grid-template-columns:128px minmax(0,1fr);gap:0 20px;margin:26px 0 0;border-top:1px solid var(--line)}
+.entry dt,.entry dd{padding:14px 0;border-bottom:1px solid var(--line);margin:0}
+.entry dt{font-size:13px;color:var(--ink-3);padding-top:17px}
+.entry dd p{margin:0}
+.col{list-style:none;margin:0;padding:0;display:grid;gap:4px}
+.ex{font-family:var(--serif);font-size:19px;line-height:1.45}
+.ex.ar,.cloze.ar,.col .ar,.steps.ar span,.better.ar{font-family:var(--arabic);font-size:1.2em}
+dd>p.ar,.fb>p.ar,#open>p.ar{font-size:1.2em;line-height:1.75}
+.tr{color:var(--ink-3);font-size:14.5px;margin-top:4px!important}
+mark{background:var(--mark);color:inherit;padding:0 .12em;border-radius:3px}
+.spk{appearance:none;border:1px solid var(--line-2);background:transparent;border-radius:50%;width:36px;height:36px;display:none;place-items:center;cursor:pointer;color:var(--ink-2);flex:none;vertical-align:middle;padding:0}
+.spk svg{width:17px;height:17px}
+.spk:hover{background:var(--soft);color:var(--ink)}
+.has-tts .spk{display:inline-grid}
+.ex .spk{width:30px;height:30px;margin-inline-start:6px}
+.prep,.mine{margin-top:30px}
+.prep h3,.mine h3{font-family:var(--serif);font-weight:400;font-size:21px;margin:0 0 10px}
+.steps{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.steps li{display:grid;grid-template-columns:128px minmax(0,1fr);gap:20px;padding:11px 0;border-bottom:1px solid var(--line)}
+.steps b{font-weight:500;font-size:13px;color:var(--brass);padding-top:3px}
+.steps span{font-family:var(--serif);font-size:18px;line-height:1.45}
+details.ptr{margin-top:10px;font-size:14.5px;color:var(--ink-2)}
+details.ptr summary{cursor:pointer;color:var(--ink-3);min-height:32px}
+.hint{margin:0 0 10px;color:var(--ink-2);font-size:15px}
+textarea,input[type=text],input[type=time],select{width:100%;border:1px solid var(--line-2);border-radius:12px;background:var(--paper);padding:12px 14px;font-size:16px;line-height:1.5}
+textarea{resize:vertical;min-height:120px}
+textarea:focus,input:focus,select:focus{outline:2px solid var(--brass);outline-offset:0;border-color:transparent}
+.row{display:flex;align-items:center;gap:14px;margin-top:12px;flex-wrap:wrap}
+.fb{margin-top:16px;border-top:1px solid var(--line);padding-top:14px}
+.fb .v{font-family:var(--serif);font-size:20px;margin:0 0 4px}
+.fb .parts{display:flex;gap:6px 16px;flex-wrap:wrap;font-size:13.5px;color:var(--ink-3);margin:0 0 8px}
+.fb .parts .y{color:var(--primary)}
+.fb p{margin:0 0 8px}
+.better{font-family:var(--serif);font-size:18px;line-height:1.45;border-inline-start:2px solid var(--brass);padding-inline-start:14px}
+.actions{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:30px;flex-wrap:wrap}
+.lite{margin-top:22px;padding:14px 0;border-block:1px solid var(--line);color:var(--ink-2)}
+.wait{color:var(--ink-3);margin:24px 0;font-family:var(--serif);font-size:20px}
+
+.cloze{font-family:var(--serif);font-size:clamp(24px,5vw,31px);line-height:1.35;margin:18px 0 8px;overflow-wrap:anywhere}
+.blank{display:inline-block;min-width:4.5em;border-bottom:2px solid var(--brass);margin:0 .1em;vertical-align:baseline}
+.type{display:block;margin-top:22px}
+.type span{display:block;font-size:13px;color:var(--ink-3);margin-bottom:6px}
+.answer{margin-top:26px;border-top:1px solid var(--line);padding-top:18px}
+.answer .hw{font-size:clamp(34px,7vw,46px);margin:4px 0}
+.answer .hw.ar{font-size:clamp(38px,8vw,52px)}
+.verdict{font-size:14.5px;margin:0 0 6px}
+.verdict.y{color:var(--primary)}.verdict.n{color:var(--red)}
+.grades{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-top:26px}
+.grades button{appearance:none;border:1px solid var(--line-2);background:transparent;border-radius:12px;min-height:58px;cursor:pointer;display:grid;place-content:center;gap:1px;padding:6px}
+.grades button:hover{background:var(--soft)}
+.grades button b{font-weight:500;font-size:15px}
+.grades button small{font-size:12.5px;color:var(--ink-3)}
+.grades button.good{background:var(--primary);border-color:var(--primary);color:var(--on-primary)}
+.grades button.good small{color:inherit;opacity:.8}
+.grades button.good:hover{background:var(--primary-h)}
+.keys{font-size:12.5px;color:var(--ink-3);margin:10px 0 0;text-align:center}
+
+/* words + settings */
+.tabs{display:flex;gap:4px;flex-wrap:wrap;margin:0 0 14px}
+.tabs button{appearance:none;border:1px solid var(--line-2);background:transparent;border-radius:999px;padding:0 16px;min-height:40px;cursor:pointer;font-size:14.5px}
+.tabs button.on{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.wl{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.wl li{border-bottom:1px solid var(--line)}
+.wl button.w{appearance:none;background:none;border:0;width:100%;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr) auto;gap:14px;align-items:baseline;text-align:start;padding:14px 0;cursor:pointer;min-height:52px}
+.wl .h{font-family:var(--serif);font-size:19px}
+.wl .h.ar{font-family:var(--arabic);font-size:22px}
+.wl .g{color:var(--ink-2);font-size:14.5px}
+.wl .st{font-size:12.5px;color:var(--ink-3);white-space:nowrap}
+.wl .open{padding:0 0 18px;font-size:15px;color:var(--ink-2)}
+.wl .open p{margin:0 0 6px}
+.empty{color:var(--ink-3);padding:24px 0}
+.set{border-top:1px solid var(--line)}
+.set>div{display:grid;grid-template-columns:150px minmax(0,1fr);gap:8px 20px;padding:16px 0;border-bottom:1px solid var(--line);align-items:center}
+.set .nm{font-family:var(--serif);font-size:19px}
+.seg{display:flex;gap:4px;flex-wrap:wrap}
+.seg button{appearance:none;border:1px solid var(--line-2);background:transparent;border-radius:10px;min-width:44px;min-height:40px;cursor:pointer;font-variant-numeric:tabular-nums}
+.seg button.on{background:var(--primary);color:var(--on-primary);border-color:var(--primary)}
+.set select{max-width:300px;padding:9px 12px}
+.set input[type=time]{width:auto;min-width:130px;padding:9px 12px}
+.set .row{margin-top:0}
+.note{font-size:14px;color:var(--ink-3);margin:8px 0 0}
+.why{margin-top:12px}
+.why li{margin-bottom:10px;color:var(--ink-2)}
+.why b{color:var(--ink);font-weight:500}
+.lnk{display:block;margin-top:4px;font-size:14px;word-break:break-all;-webkit-user-select:all;user-select:all;color:var(--ink)}
+#toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);background:var(--ink);color:var(--paper);padding:10px 16px;border-radius:12px;font-size:14px;opacity:0;pointer-events:none;transition:opacity .2s;max-width:calc(100vw - 32px)}
+#toast.on{opacity:1}
+.boot{color:var(--ink-3);font-family:var(--serif);font-size:20px;margin-top:40px}
+
+@media (max-width:600px){
+  .facts{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .facts div:nth-child(3){border-inline-start:0;padding-inline-start:0}
+  .facts div:nth-child(n+3){border-top:1px solid var(--line)}
+  .langs li{grid-template-columns:minmax(0,1fr) 96px}
+  .langs .ws{grid-column:1/-1;grid-row:2}
+  .entry,.steps li,.set>div{grid-template-columns:minmax(0,1fr)}
+  .entry dt{padding:14px 0 0;border-bottom:0}
+  .entry dd{padding-top:4px}
+  .steps li{gap:2px}
+  .grades{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .wl button.w{grid-template-columns:minmax(0,1fr) auto}
+  .wl .g{grid-column:1/-1;grid-row:2}
+  .actions .btn{flex:1}
+  .keys{display:none}
+}
+</style>
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#today"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5.5" y="5.5" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.4"/><rect x="5.5" y="5.5" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.4" transform="rotate(45 12 12)"/></svg><span>Daily words</span></a>
+  <nav class="nav" aria-label="Main"><a href="#today" data-r="today">Today</a><a href="#words" data-r="words">Words</a><a href="#settings" data-r="settings">Settings</a></nav>
+</header>
+<main id="app" class="wrap"><p class="boot">Loading your words…</p></main>
+<div id="toast" role="status" aria-live="polite"></div>
+<script>
+{
+'use strict';
+const $ = (s, el = document) => el.querySelector(s);
+const app = $('#app');
+const esc = v => String(v ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+/* ---------- languages ---------- */
+const LANGS = ['de', 'en', 'es', 'ar'];
+const L = {
+  de: {name:'German', own:'Deutsch', dir:'ltr', explain:'German', tr:'English',
+       forms:'For verbs: 3rd person present, simple past and perfect (e.g. "wägt ab, wog ab, hat abgewogen"). For nouns: article and plural (e.g. "der Ansatz, die Ansätze").',
+       head:' Give nouns with der/die/das.'},
+  en: {name:'English', own:'English', dir:'ltr', explain:'English', tr:'German',
+       forms:'For verbs: past and past participle if irregular; for phrasal verbs, whether the object can go in the middle. For nouns: countable or uncountable.',
+       head:''},
+  es: {name:'Spanish', own:'Español', dir:'ltr', explain:'Spanish', tr:'German',
+       forms:'For verbs: yo-present and yo-preterite (e.g. "hablo, hablé") and whether it is irregular. For nouns: el/la and plural.',
+       head:' Give nouns with el/la.'},
+  ar: {name:'Arabic', own:'العربية', dir:'rtl', explain:'Modern Standard Arabic (Fusha), fully voweled', tr:'German',
+       forms:'Root letters; for verbs the present tense and the masdar (e.g. "يَشْرَحُ، شَرْح"); for nouns the plural. Write all Arabic fully voweled.',
+       head:' Write it fully voweled.'},
+};
+const LEVELS = ['Beginner (A1–A2)', 'Intermediate (B1)', 'Upper-intermediate (B2)', 'Advanced (C1)', 'Native speaker'];
+const POS = {v:'verb', n:'noun', nm:'noun', nf:'noun', nn:'noun', adj:'adjective', adv:'adverb', phr:'phrase', prep:'preposition',
+             conj:'conjunction', pron:'pronoun', det:'determiner', num:'number', part:'particle', int:'interjection'};
+const GENDER = {de:{nm:'der', nf:'die', nn:'das'}, es:{nm:'el', nf:'la'}};
+const posName = (l, p) => (POS[p] || p) + (GENDER[l]?.[p] ? ` (${GENDER[l][p]})` : '');
+const FN = new Set(['prep', 'conj', 'det', 'pron', 'part', 'int']);
+const bucket = p => FN.has(p) ? 'fn' : (p || '').startsWith('n') && p !== 'num' ? 'n' : ['v', 'adj', 'adv', 'phr'].includes(p) ? p : 'other';
+const fontCls = l => l === 'ar' ? 'ar' : '';
+const attrs = l => `lang="${l}" dir="${L[l].dir}"`;
+
+const DEFAULT_STATE = () => ({v:1, start:null, retention:0.9, today:null, streak:{last:null, count:0}, log:{},
+  perDay:{de:5, en:5, es:5, ar:5},
+  levels:{de:'Advanced (C1)', en:'Advanced (C1)', es:'Advanced (C1)', ar:'Advanced (C1)'},
+  remindAt:'08:00', remindSet:false});
+// From B2 up, cards explain a word in the language itself (translation stays as support); below B2, in the helper language.
+const lvl = l => Math.max(0, LEVELS.indexOf(STATE.levels[l]));
+const explainIn = l => lvl(l) >= 2 ? L[l].explain : L[l].tr;
+// meaning, usage and feedback are written in the explanation language: right-to-left when that is Arabic
+const exA = l => lvl(l) >= 2 && L[l].dir === 'rtl' ? `class="${fontCls(l)}" ${attrs(l)}` : 'dir="auto"';
+const LEVEL_NOTE = l => lvl(l) >= 3
+  ? ' At this level the learner knows everyday words; teach precision: in "usage" name the closest near-synonym and how this word differs, and its register. Examples sound like a capable professional, not a textbook.'
+  : lvl(l) <= 1 ? ' Keep every sentence short and very simple.' : '';
+
+/* ---------- dates (local calendar days) ---------- */
+const pad = n => String(n).padStart(2, '0');
+const ymd = d => `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}`;
+const today = () => ymd(new Date());
+const parts = s => s.split('-').map(Number);
+const addDays = (s, n) => { const [y, m, d] = parts(s); return ymd(new Date(y, m - 1, d + n)); };
+const dayDiff = (a, b) => { const [y1, m1, d1] = parts(a), [y2, m2, d2] = parts(b); return Math.round((Date.UTC(y2, m2 - 1, d2) - Date.UTC(y1, m1 - 1, d1)) / 864e5); };
+
+/* ---------- FSRS-4.5 spaced repetition (default weights) ---------- */
+const W = [0.4872, 1.4003, 3.7145, 13.8206, 5.1618, 1.2298, 0.8975, 0.031, 1.6474, 0.1367, 1.0461, 2.1072, 0.0793, 0.3246, 1.587, 0.2272, 2.8755];
+const FACTOR = 19 / 81, DECAY = -0.5;
+const clampD = d => Math.min(10, Math.max(1, d));
+const D0 = g => clampD(W[4] - (g - 3) * W[5]);
+const recall = (t, s) => Math.pow(1 + FACTOR * t / s, DECAY);
+const interval = (s, r) => s / FACTOR * (Math.pow(r, 1 / DECAY) - 1);
+const nextD = (d, g) => clampD(W[7] * D0(4) + (1 - W[7]) * (d - W[6] * (g - 3)));
+const sRecall = (d, s, r, g) => s * (Math.exp(W[8]) * (11 - d) * Math.pow(s, -W[9]) * (Math.exp(W[10] * (1 - r)) - 1) * (g === 2 ? W[15] : 1) * (g === 4 ? W[16] : 1) + 1);
+const sForget = (d, s, r) => Math.min(s, W[11] * Math.pow(d, -W[12]) * (Math.pow(s + 1, W[13]) - 1) * Math.exp(W[14] * (1 - r)));
+
+function schedule(rec, g, day, ret) {
+  const r = {...rec};
+  if (!r.s) {                                    // first rating: today's check after learning
+    r.s = W[g - 1]; r.d = D0(g); r.reps = 1; r.lapses = 0; r.last = day; r.added = r.added || day;
+    r.due = g === 1 ? day : addDays(day, g === 4 ? 3 : 1);
+    return r;
+  }
+  const t = Math.max(0, dayDiff(r.last, day));
+  if (t === 0) { r.due = g === 1 ? day : addDays(day, 1); return r; }   // repeat after "Again" the same day
+  const rv = recall(t, r.s);
+  if (g === 1) { r.s = Math.max(0.1, sForget(r.d, r.s, rv)); r.lapses = (r.lapses || 0) + 1; r.due = day; }
+  else { r.s = Math.max(0.1, sRecall(r.d, r.s, rv, g)); r.due = addDays(day, Math.min(365, Math.max(1, Math.round(interval(r.s, ret))))); }
+  r.d = nextD(r.d, g); r.reps = (r.reps || 0) + 1; r.last = day;
+  return r;
+}
+const whenLabel = (due, day) => { const n = dayDiff(day, due); return n <= 0 ? 'today' : n === 1 ? '1 day' : n < 31 ? `${n} days` : n < 365 ? `${Math.round(n / 30)} mo` : '1 yr'; };
+
+/* ---------- daily pick: frequency order, similar words kept apart, shuffled by date ---------- */
+function hash(str) { let h = 2166136261; for (const ch of str) { h ^= ch.codePointAt(0); h = Math.imul(h, 16777619); } return h >>> 0; }
+function rng(seed) { let a = seed; return () => { a = a + 0x6D2B79F5 | 0; let t = Math.imul(a ^ a >>> 15, 1 | a); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
+// Each word type (verbs, nouns, adjectives, phrases, small grammar words…) is its own queue in frequency order.
+// Every pick comes from the type that is furthest behind, so all types advance at the same pace and each day
+// mixes them. Words sharing a group tag (synonyms, opposites, one category) never land on the same day.
+// A small date-seeded jitter makes the order feel fresh without breaking the structure.
+const SIZES = {};
+function pickWords(l, n, day, taken, avoidTags = new Set()) {
+  const list = WORDS[l], rnd = rng(hash(`${day}|${l}|${taken.size}`));
+  const size = SIZES[l] || (SIZES[l] = list.reduce((m, w) => { const b = bucket(w[1]); m[b] = (m[b] || 0) + 1; return m; }, {}));
+  const used = {}, queues = {}, today_ = {}, out = [], tags = new Set(avoidTags);
+  for (const i of taken) { const b = bucket(list[i][1]); used[b] = (used[b] || 0) + 1; }
+  for (let i = 0; i < list.length; i++) if (!taken.has(i)) (queues[bucket(list[i][1])] = queues[bucket(list[i][1])] || []).push(i);
+  let boost = 0;
+  const cap = b => (b === 'fn' ? Math.max(1, Math.floor(n / 4)) : Math.max(1, Math.ceil(n * 0.4))) + boost;
+  while (out.length < n) {
+    let best = null;
+    for (const b of Object.keys(queues)) {
+      const q = queues[b];
+      if (!q.length || (today_[b] || 0) >= cap(b)) continue;
+      const cand = q.slice(0, 8).filter(i => !(list[i][3] && tags.has(list[i][3])));
+      if (!cand.length) continue;
+      const score = ((used[b] || 0) + (today_[b] || 0) + 0.5) / size[b] + rnd() * 0.02;
+      if (!best || score < best.score) best = {b, score, cand};
+    }
+    if (!best) { if (boost < 3) { boost++; continue; } break; }
+    const pick = best.cand[Math.floor(rnd() * Math.min(3, best.cand.length))];
+    out.push(pick); if (list[pick][3]) tags.add(list[pick][3]);
+    today_[best.b] = (today_[best.b] || 0) + 1;
+    queues[best.b] = queues[best.b].filter(x => x !== pick);
+  }
+  for (let i = 0; i < list.length && out.length < n; i++) if (!taken.has(i) && !out.includes(i)) out.push(i);
+  return out;
+}
+
+/* ---------- app data ---------- */
+const WORDS = {};
+let STATE = DEFAULT_STATE(), SRS = {}, READY = false, SESSION = null, RENDER = 0, VIEW = '';
+const CARDS = {}, PENDING = {};
+const cardId = (l, i) => `${l}-${i}`;
+const splitId = id => { const k = id.indexOf('-'); return [id.slice(0, k), +id.slice(k + 1)]; };
+const takenIdx = l => { const s = new Set(); for (const r of Object.values(SRS)) if (r.l === l) s.add(r.i); return s; };
+
+/* ---------- storage: your Claude account (db), else this device ---------- */
+const ls = {
+  get(k) { try { return JSON.parse(localStorage.getItem(k)); } catch (e) { return null; } },
+  set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); return true; } catch (e) { return false; } },
+};
+const sleep = ms => new Promise(r => setTimeout(r, ms));
+const Store = {
+  mode: 'local', db: null, base: null, queue: {}, busy: {},
+  async init() {
+    const c = window.claude;
+    if (!c || typeof c.use !== 'function') return;
+    try {
+      const got = await Promise.race([Promise.all([c.use('db'), c.use('user')]), sleep(12000).then(() => [null, null])]);
+      const [db, user] = got;
+      if (!db || !user) return;
+      const id = await user.id();
+      if (!id) return;
+      this.db = db; this.base = 'data/users/' + id; this.mode = 'cloud';
+    } catch (e) { /* stay on this device */ }
+  },
+  ref(kind, id) { return kind === 'state' ? this.db.collection(this.base).doc('state') : this.db.collection(`${this.base}/lists/${kind}`).doc(id); },
+  async loadAll() {
+    if (this.mode === 'cloud') {
+      try {
+        const [st, list] = await Promise.all([this.ref('state').get(), this.db.collection(`${this.base}/lists/srs`).get()]);
+        const srs = {};
+        for (const d of list.docs) { const v = d.data(); const id = v.id || d.id; if (id) srs[id] = {...v, id}; }
+        return {state: st.exists ? st.data() : null, srs};
+      } catch (e) { this.mode = 'local'; toast('Could not reach your saved progress, so this device is used for now.'); }
+    }
+    return {state: ls.get('dw.state'), srs: ls.get('dw.srs') || {}};
+  },
+  async getCard(id) {
+    if (this.mode === 'cloud') { const s = await this.ref('cards', id).get(); return s.exists ? s.data() : null; }
+    return (ls.get('dw.cards') || {})[id] || null;
+  },
+  write(kind, id, val) {
+    if (this.mode !== 'cloud') {
+      if (kind === 'state') ls.set('dw.state', STATE);
+      else if (kind === 'srs') ls.set('dw.srs', SRS);
+      else { const all = ls.get('dw.cards') || {}; all[id] = val; if (!ls.set('dw.cards', all)) { const keys = Object.keys(all); for (const k of keys.slice(0, Math.ceil(keys.length / 3))) delete all[k]; ls.set('dw.cards', all); } }
+      return;
+    }
+    const key = `${kind}|${id || ''}`;
+    this.queue[key] = JSON.parse(JSON.stringify(val));
+    if (!this.busy[key]) this.flush(key);
+  },
+  async flush(key) {
+    this.busy[key] = true;
+    const [kind, id] = key.split('|');
+    let tries = 0;
+    while (this.queue[key]) {
+      const v = this.queue[key]; delete this.queue[key];
+      try { await this.ref(kind, id || null).set(v); tries = 0; }
+      catch (e) {
+        if (++tries > 3) { toast('Saving failed. Check your connection and reload.'); break; }
+        if (!this.queue[key]) this.queue[key] = v;
+        await sleep(2000 * tries);
+      }
+    }
+    this.busy[key] = false;
+  },
+};
+const saveState = () => Store.write('state', null, STATE);
+const saveSrs = rec => Store.write('srs', rec.id, rec);
+
+/* ---------- Claude: writes the cards, reads your sentences, speaks words ---------- */
+let SAMPLE = null, TTS = null, SAMPLE_OFF = false;
+const HAS_SAMPLE = !!(window.claude && typeof window.claude.use === 'function');
+const sampler = () => SAMPLE || (SAMPLE = (window.claude && typeof claude.use === 'function') ? claude.use('sample').catch(() => null) : Promise.resolve(null));
+// Opened on its own (no Claude login): cards come pre-written, the phone reads words aloud, progress stays on this device.
+const STANDALONE = !HAS_SAMPLE;
+const VOICE = {de: 'de-DE', en: 'en-GB', es: 'es-ES', ar: 'ar-SA'};
+const phoneVoice = () => {
+  if (!('speechSynthesis' in window)) return null;
+  return {speak: (text, o) => new Promise(res => {
+    const lang = VOICE[o.language] || o.language, u = new SpeechSynthesisUtterance(text);
+    const vs = speechSynthesis.getVoices();
+    u.lang = lang; u.voice = vs.find(v => v.lang.replace('_', '-') === lang) || vs.find(v => v.lang.slice(0, 2) === lang.slice(0, 2)) || null;
+    u.rate = 0.95; u.onend = u.onerror = res;
+    speechSynthesis.cancel(); speechSynthesis.speak(u);
+  })};
+};
+if (STANDALONE && 'speechSynthesis' in window) { speechSynthesis.getVoices(); speechSynthesis.addEventListener?.('voiceschanged', () => speechSynthesis.getVoices()); }
+const speaker = () => TTS || (TTS = HAS_SAMPLE ? claude.use('tts').catch(() => null) : Promise.resolve(phoneVoice()));
+const plainSave = {async save({filename, data}) {
+  const type = /\.ics$/.test(filename) ? 'text/calendar' : 'application/json';
+  const url = URL.createObjectURL(new Blob([data], {type}));
+  const a = document.createElement('a'); a.href = url; a.download = filename; document.body.appendChild(a); a.click(); a.remove();
+  setTimeout(() => URL.revokeObjectURL(url), 60000);
+  return {status: 'saved'};
+}};
+let DOWNLOADS = null;
+const downloader = () => DOWNLOADS || (DOWNLOADS = HAS_SAMPLE ? claude.use('downloads').catch(() => null) : Promise.resolve(plainSave));
+
+/* ---------- daily reminder ----------
+   A page cannot send phone notifications itself, so the reminder is a calendar event
+   that repeats every day with an alert: the phone's calendar does the notifying. */
+const APP_URL = STANDALONE ? location.href.split('#')[0].split('?')[0] : 'https://claude.ai/artifact/SsBkBBohjrSPDzxAVH9LLx';
+function reminderICS(hhmm) {
+  const [h, m] = (hhmm || '08:00').split(':').map(Number);
+  const now = new Date();
+  const first = new Date(now.getFullYear(), now.getMonth(), now.getDate(), h, m);
+  if (first <= now) first.setDate(first.getDate() + 1);
+  const dt = d => `${d.getFullYear()}${pad(d.getMonth() + 1)}${pad(d.getDate())}T${pad(d.getHours())}${pad(d.getMinutes())}00`;
+  const stamp = now.toISOString().replace(/[-:]/g, '').replace(/\.\d+Z$/, 'Z');
+  const txt = s => s.replace(/[\\;,]/g, c => '\\' + c);
+  const fold = line => { let out = ''; while (line.length > 73) { out += line.slice(0, 73) + '\r\n '; line = line.slice(73); } return out + line; };
+  const n = LANGS.reduce((s, l) => s + (STATE.perDay[l] || 0), 0);
+  return ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Daily words//Reminder//EN', 'CALSCALE:GREGORIAN', 'METHOD:PUBLISH',
+    'BEGIN:VEVENT', 'UID:daily-words-reminder@claude-artifact', `SEQUENCE:${Math.floor(now / 60000) - 29000000}`,
+    `DTSTAMP:${stamp}`, `DTSTART:${dt(first)}`, 'DURATION:PT10M', 'RRULE:FREQ=DAILY',
+    `SUMMARY:${txt(n ? `Daily words: ${n} new words are ready` : 'Daily words: your reviews are ready')}`,
+    `DESCRIPTION:${txt(`Today's words and reviews are waiting. Open Daily words: ${APP_URL}`)}`,
+    `URL:${APP_URL}`, 'TRANSP:TRANSPARENT',
+    'BEGIN:VALARM', 'ACTION:DISPLAY', 'DESCRIPTION:Time for your daily words', 'TRIGGER:PT0M', 'END:VALARM',
+    'END:VEVENT', 'END:VCALENDAR'].map(fold).join('\r\n') + '\r\n';
+}
+async function addReminder(t) {
+  STATE.remindAt = t; saveState();
+  const d = await downloader();
+  if (!d) { toast('Open this page in Claude to add the reminder.'); return; }
+  try {
+    await d.save({filename: 'Daily words reminder.ics', data: reminderICS(t)});
+    STATE.remindSet = true; saveState();
+    toast(STANDALONE ? `Open the downloaded file and tap Add to put the ${t} reminder in your calendar.` : `Saved. Open the file and tap Add to put the ${t} reminder in your calendar.`);
+  } catch (e) {
+    const c = e && e.code;
+    toast(c === 'declined' ? 'Not saved.' : c === 'rate_limited' ? 'One moment, then try again.'
+      : c === 'host_unavailable' ? 'This app cannot save files. Open the page in Safari to add the reminder.' : 'Could not save the reminder here.');
+  }
+}
+speaker().then(t => { if (t) document.body.classList.add('has-tts'); });
+const SPK = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10v4h4l5 4V6L8 10H4z"/><path d="M16.5 8.5a5 5 0 0 1 0 7"/></svg>';
+const spk = (text, l) => `<button class="spk" type="button" data-say="${esc(text)}" data-l="${l}" aria-label="Listen">${SPK}</button>`;
+async function say(text, l) {
+  const t = await speaker();
+  if (!t) return;
+  try { await t.speak(text, {language: l}); } catch (e) { if (e && e.code === 'not_granted') document.body.classList.remove('has-tts'); }
+}
+
+function limiter(n) {
+  let active = 0; const q = [];
+  const next = () => { if (active >= n || !q.length) return; active++; const {fn, res, rej} = q.shift(); fn().then(res, rej).finally(() => { active--; next(); }); };
+  return fn => new Promise((res, rej) => { q.push({fn, res, rej}); next(); });
+}
+const GEN = limiter(2), LOAD = limiter(6);
+
+function cardPrompt(l, idxs) {
+  const P = L[l], level = STATE.levels[l] || '', EX = explainIn(l);
+  const rows = idxs.map(i => `${i} | ${WORDS[l][i][0]} | ${posName(l, WORDS[l][i][1])} | ${WORDS[l][i][2]}`).join('\n');
+  return `You write vocabulary flashcards for one learner who speaks German well. Their goal: speak well at work and in daily life, and explain complex ideas simply with the structure Point → Reason → Example → back to the Point.
+
+Card language: ${l === 'ar' ? 'Modern Standard Arabic (Fusha)' : P.name}. Learner level in it: ${level}.${LEVEL_NOTE(l)}
+Words (index | word | part of speech | gloss):
+${rows}
+
+For EACH word return one JSON object with exactly these keys:
+"i": the index number above,
+"word": the headword as it should be learned.${P.head}
+"forms": one short line of grammar. ${P.forms}
+"meaning": what it means, in simple ${EX}, at most 18 words, concrete enough to picture,
+"translation": the best ${P.tr} equivalents, comma separated,
+"collocations": an array of 3 strings, each a common combination with the word followed by " — " and its ${P.tr} translation,
+"example": one natural sentence using the word, at most 16 words, at the learner's level, about work or daily life,
+"example_tr": the ${P.tr} translation of the example,
+"cloze": the example with the word, in the exact form used, replaced by "___",
+"answer": the exact form you replaced,
+"usage": one or two short sentences in ${EX}: when to use it (formal or casual, business or everyday) and what it is often confused with,
+"prep": an object with keys "point", "reason", "example", "back": a short spoken explanation that uses the word at least once, one simple sentence each, the example a concrete scene the listener can picture,
+"prep_tr": ${lvl(l) < 2 ? `the ${P.tr} translation of the four prep sentences, joined with " / "` : 'an empty string'}.
+Use the gloss to choose the intended sense.${l === 'ar' ? ' Write every Arabic text fully voweled (tashkeel).' : ''} Return only a JSON array, in the same order as the words.`;
+}
+
+function cleanCard(o, l, i) {
+  if (!o || typeof o !== 'object') return null;
+  const s = (v, n = 400) => typeof v === 'string' ? v.trim().slice(0, n) : '';
+  const p = o.prep && typeof o.prep === 'object' ? o.prep : {};
+  const c = {v:1, l, i, word: s(o.word, 80) || WORDS[l][i][0], forms: s(o.forms, 220), meaning: s(o.meaning, 300),
+    translation: s(o.translation, 200), collocations: (Array.isArray(o.collocations) ? o.collocations : []).map(x => s(x, 160)).filter(Boolean).slice(0, 4),
+    example: s(o.example, 300), example_tr: s(o.example_tr, 300), cloze: s(o.cloze, 300), answer: s(o.answer, 80), usage: s(o.usage, 400),
+    prep: {point: s(p.point, 300), reason: s(p.reason, 300), example: s(p.example, 300), back: s(p.back, 300)}, prep_tr: s(o.prep_tr, 900), made: today()};
+  if (!c.example || !c.meaning) return null;
+  if (!c.cloze.includes('___')) c.cloze = '';
+  return c;
+}
+
+let LAST_ERR = null;
+async function generate(l, idxs) {
+  if (SAMPLE_OFF) throw {code: 'not_granted'};
+  const s = await sampler();
+  if (!s) throw {code: 'unavailable'};
+  let val;
+  try { val = await s.json(cardPrompt(l, idxs), {modelTier: 'default'}); }
+  catch (e) { if (e && e.code === 'not_granted') SAMPLE_OFF = true; throw e; }
+  const arr = Array.isArray(val) ? val : (val && (val.cards || val.words)) || [];
+  arr.forEach((o, k) => {
+    const i = Number.isInteger(o && o.i) ? o.i : idxs[k];
+    if (!idxs.includes(i)) return;
+    const c = cleanCard(o, l, i);
+    if (!c) return;
+    const id = cardId(l, i);
+    c.mine = CARDS[id]?.mine || '';
+    CARDS[id] = c; Store.write('cards', id, c);
+  });
+}
+
+const BUF = {}; let bufTimer = null;
+function queueGen(id) {
+  return new Promise(res => {
+    const [l] = splitId(id);
+    (BUF[l] = BUF[l] || []).push({id, res});
+    clearTimeout(bufTimer); bufTimer = setTimeout(flushGen, 40);
+  });
+}
+function flushGen() {
+  for (const l of Object.keys(BUF)) {
+    const items = BUF[l]; delete BUF[l];
+    for (let k = 0; k < items.length; k += 5) {
+      const part = items.slice(k, k + 5);
+      GEN(() => generate(l, part.map(p => splitId(p.id)[1])))
+        .catch(e => { LAST_ERR = e; })
+        .finally(() => part.forEach(p => p.res(CARDS[p.id] || null)));
+    }
+  }
+}
+const BOOK = {};
+const loadBook = l => BOOK[l] || (BOOK[l] = fetch(`cards/${l}.json`).then(r => r.ok ? r.json() : {}).catch(() => ({})));
+async function bookCard(id) {
+  const [l, i] = splitId(id), b = await loadBook(l), c = b && b[i] ? cleanCard(b[i], l, i) : null;
+  if (c) c.mine = CARDS[id]?.mine || '';
+  return c;
+}
+function getCard(id) {
+  if (CARDS[id]) return Promise.resolve(CARDS[id]);
+  if (!PENDING[id]) {
+    PENDING[id] = (async () => {
+      try { const c = await LOAD(() => Store.getCard(id)); if (c && c.example) { CARDS[id] = c; return c; } } catch (e) { /* look further */ }
+      const b = await bookCard(id); if (b) { CARDS[id] = b; return b; }
+      return HAS_SAMPLE ? queueGen(id) : null;
+    })().finally(() => { delete PENDING[id]; });
+  }
+  return PENDING[id];
+}
+function liteCard(l, i) {
+  const [w, p, g] = WORDS[l][i];
+  return {lite: true, l, i, word: w, forms: '', meaning: '', translation: g, collocations: [], example: '', example_tr: '', cloze: '', answer: w, usage: '', prep: {}, prep_tr: '', mine: CARDS[cardId(l, i)]?.mine || ''};
+}
+
+/* ---------- today ---------- */
+function computePicks(day) {
+  const picks = {};
+  for (const l of LANGS) { const n = STATE.perDay[l] || 0; picks[l] = n ? pickWords(l, n, day, takenIdx(l)) : []; }
+  return picks;
+}
+function todayPicks() { const day = today(); return STATE.today && STATE.today.date === day ? STATE.today.picks : computePicks(day); }
+function ensureToday() {
+  const day = today();
+  if (STATE.today && STATE.today.date === day) return;
+  STATE.today = {date: day, picks: computePicks(day)};
+  if (!STATE.start) STATE.start = day;
+  saveState();
+}
+function refreshTodayLang(l) {               // after changing words per day
+  const day = today();
+  if (!STATE.today || STATE.today.date !== day) return;
+  const n = STATE.perDay[l] || 0, cur = STATE.today.picks[l] || [];
+  const keep = cur.filter(i => SRS[cardId(l, i)]);
+  const open = cur.filter(i => !SRS[cardId(l, i)]);
+  let list = keep.concat(open).slice(0, Math.max(n, keep.length));
+  if (list.length < n) {
+    const taken = takenIdx(l); list.forEach(i => taken.add(i));
+    const tags = new Set(list.map(i => WORDS[l][i][3]).filter(Boolean));
+    list = list.concat(pickWords(l, n - list.length, day, taken, tags));
+  }
+  STATE.today.picks[l] = list; saveState();
+}
+const dueList = day => Object.values(SRS).filter(r => !r.known && r.due && r.due <= day)
+  .sort((a, b) => recall(Math.max(0, dayDiff(a.last, day)), a.s) - recall(Math.max(0, dayDiff(b.last, day)), b.s));
+function streakNow() { const s = STATE.streak || {}; const day = today(); return s.last === day || s.last === addDays(day, -1) ? s.count : 0; }
+function markPractice() {
+  const day = today(), s = STATE.streak || (STATE.streak = {last: null, count: 0});
+  if (s.last !== day) { s.count = s.last === addDays(day, -1) ? (s.count || 0) + 1 : 1; s.last = day; }
+}
+function logDay(kind) {
+  const day = today(); const e = STATE.log[day] || (STATE.log[day] = {n: 0, r: 0});
+  e[kind]++;
+  const keys = Object.keys(STATE.log).sort(); while (keys.length > 120) delete STATE.log[keys.shift()];
+}
+
+/* ---------- views ---------- */
+function setNav(r, view = r) { VIEW = view; document.querySelectorAll('.nav a').forEach(a => a.classList.toggle('on', a.dataset.r === r)); }
+function route() {
+  if (!READY) return;
+  const r = (location.hash || '#today').slice(1);
+  if (SESSION) SESSION.active = false;
+  if (r === 'words') return renderWords();
+  if (r === 'settings') return renderSettings();
+  return renderToday();
+}
+
+function renderToday() {
+  setNav('today'); RENDER++;
+  const day = today(), picks = todayPicks(), due = dueList(day);
+  const open = LANGS.flatMap(l => (picks[l] || []).filter(i => !SRS[cardId(l, i)]).map(i => cardId(l, i)));
+  const all = Object.values(SRS);
+  const learned = all.filter(r => !r.known).length;
+  const dateTxt = new Date().toLocaleDateString('en-GB', {weekday: 'long', day: 'numeric', month: 'long'});
+  const dayNo = STATE.start ? dayDiff(STATE.start, day) + 1 : 1;
+  const mins = Math.max(1, Math.round(open.length * 1.6 + due.length * 0.2));
+  const midnight = (() => { const n = new Date(), m = new Date(n.getFullYear(), n.getMonth(), n.getDate() + 1); const t = Math.max(0, m - n); return `${Math.floor(t / 36e5)} h ${Math.floor(t % 36e5 / 6e4)} min`; })();
+  const resume = SESSION && SESSION.day === day && SESSION.pos < SESSION.items.length && SESSION.pos > 0;
+  const nothing = !open.length && !due.length;
+  const rows = LANGS.map(l => {
+    const mine = all.filter(r => r.l === l), known = mine.filter(r => r.known).length, done = mine.length;
+    const ws = (picks[l] || []).map(i => `<span class="${SRS[cardId(l, i)] ? 'done' : ''}">${esc(WORDS[l][i][0])}</span>`).join(l === 'ar' ? ' · ' : ' · ');
+    return `<li><div class="nm">${L[l].name}<small>${(STATE.perDay[l] || 0) ? `${STATE.perDay[l]} new a day` : 'paused'}</small></div>
+      <div class="ws ${fontCls(l)}" ${attrs(l)}>${ws || '<span class="muted" lang="en" dir="ltr">No new words today</span>'}</div>
+      <div class="prog">${done} / 1000${known ? ` · ${known} known` : ''}<div class="bar"><i style="width:${Math.min(100, done / 10)}%"></i></div></div></li>`;
+  }).join('');
+  app.innerHTML = `<h1>${esc(dateTxt)}</h1>
+    <p class="sub">Day ${dayNo}${STATE.start ? '' : ' · your first words are ready'}. ${nothing ? `Your next words arrive in ${midnight}.` : `About ${mins} min today.`}</p>
+    <div class="facts"><div><b>${due.length}</b><span>Reviews due</span></div><div><b>${open.length}</b><span>New words left</span></div>
+      <div><b>${streakNow()}</b><span>Day streak</span></div><div><b>${learned}</b><span>Words learned</span></div></div>
+    <ul class="langs">${rows}</ul>
+    <div class="cta">${nothing
+      ? `<button class="btn" disabled>Done for today</button><span class="muted">New words arrive at midnight.</span>`
+      : `<button class="btn" id="go">${resume ? 'Continue session' : open.length ? "Start today's words" : 'Start reviews'}</button>
+         <span class="muted">${open.length ? `${open.length} new` : ''}${open.length && due.length ? ' · ' : ''}${due.length ? `${due.length} review${due.length === 1 ? '' : 's'}` : ''}</span>`}</div>
+    ${Store.mode === 'local' ? '<p class="note">Progress is saved on this device only. <a href="#settings">Back it up</a></p>' : ''}
+    ${STATE.remindSet ? '' : '<p class="note"><a href="#settings">Get a daily reminder on your phone</a></p>'}`;
+  const go = $('#go'); if (go) go.onclick = () => startSession(resume);
+}
+
+/* ---------- session ---------- */
+function interleave(groups) { const out = []; const max = Math.max(0, ...groups.map(g => g.length)); for (let k = 0; k < max; k++) for (const g of groups) if (k < g.length) out.push(g[k]); return out; }
+function startSession(resume) {
+  ensureToday();
+  const day = today();
+  if (!(resume && SESSION && SESSION.day === day)) {
+    const picks = STATE.today.picks;
+    const learnIds = interleave(LANGS.map(l => (picks[l] || []).map(i => cardId(l, i)).filter(id => !SRS[id])));
+    const reviews = dueList(day).map(r => ({t: 'review', id: r.id}));
+    const quizzes = learnIds.map(id => ({t: 'quiz', id}));
+    const mixed = []; let q = 0, r = 0;
+    while (q < quizzes.length || r < reviews.length) { if (q < quizzes.length) mixed.push(quizzes[q++]); for (let k = 0; k < 2 && r < reviews.length; k++) mixed.push(reviews[r++]); }
+    SESSION = {day, items: learnIds.map(id => ({t: 'learn', id})).concat(mixed), pos: 0, n: 0, r: 0, again: 0};
+  }
+  SESSION.active = true;
+  for (const it of SESSION.items.slice(SESSION.pos)) getCard(it.id);        // write / load cards ahead
+  renderItem();
+}
+function head() {
+  const S = SESSION, total = S.items.length;
+  return `<div class="shead"><button class="link" id="out">‹ Today</button><div class="bar"><i style="width:${Math.round(S.pos / Math.max(1, total) * 100)}%"></i></div><span class="count">${Math.min(S.pos + 1, total)} of ${total}</span></div>`;
+}
+async function renderItem() {
+  setNav('today', 'session');
+  const S = SESSION, it = S.items[S.pos];
+  if (!it) return renderDone();
+  const token = ++RENDER;
+  const [l, i] = splitId(it.id);
+  app.innerHTML = head() + `<article class="sheet" id="sheet"><p class="kick">${L[l].name}</p><p class="wait">Claude is writing this card…</p></article>`;
+  $('#out').onclick = () => { S.active = false; location.hash === '#today' || location.hash === '' ? renderToday() : (location.hash = '#today'); };
+  let c = CARDS[it.id] || await getCard(it.id);
+  if (token !== RENDER || !S.active) return;
+  if (!c) c = liteCard(l, i);
+  const sheet = $('#sheet');
+  sheet.innerHTML = it.t === 'learn' ? learnHTML(c) : quizHTML(it, c);
+  sheet.querySelectorAll('[data-say]').forEach(b => b.onclick = () => say(b.dataset.say, b.dataset.l));
+  if (it.t === 'learn') bindLearn(c); else bindQuiz(it, c);
+  window.scrollTo({top: 0});
+}
+function liteNote(c) {
+  const why = SAMPLE_OFF || (LAST_ERR && LAST_ERR.code === 'not_granted') ? 'Claude is turned off for this page, so only the word list is shown.'
+    : LAST_ERR && LAST_ERR.code === 'rate_limited' ? 'Claude is busy right now. Try again in a minute.'
+    : STANDALONE ? 'The full card for this word is not written yet. It comes with a later update.'
+    : 'Claude could not write this card right now.';
+  return `<div class="lite">${why}${HAS_SAMPLE ? ' <button class="link" id="retry" type="button">Try again</button>' : ''}</div>`;
+}
+function learnHTML(c) {
+  const l = c.l, P = L[l], f = fontCls(l), A = attrs(l);
+  const labels = ['Point', 'Reason', 'Example', 'Back to the point'];
+  return `<div class="kick"><span>${P.name} · new word</span>${spk(c.word, l)}</div>
+    <h2 class="hw ${f}" ${A}>${esc(c.word)}</h2>
+    <p class="forms">${esc(posName(l, WORDS[l][c.i][1]))}${c.forms ? ` · <span ${A}>${esc(c.forms)}</span>` : ''}</p>
+    <p class="gloss">${esc(c.translation)}</p>
+    ${c.lite ? liteNote(c) : `
+    <dl class="entry">
+      <dt>Meaning</dt><dd><p ${exA(l)}>${esc(c.meaning)}</p></dd>
+      ${c.collocations.length ? `<dt>Goes with</dt><dd><ul class="col">${c.collocations.map(x => `<li class="${f}" dir="auto">${esc(x)}</li>`).join('')}</ul></dd>` : ''}
+      <dt>Example</dt><dd><p class="ex ${f}" ${A}>${esc(c.example)}${spk(c.example, l)}</p><p class="tr">${esc(c.example_tr)}</p></dd>
+      ${c.usage ? `<dt>How to use it</dt><dd><p ${exA(l)}>${esc(c.usage)}</p></dd>` : ''}
+    </dl>
+    ${c.prep.point ? `<section class="prep"><h3>Explain it with this word</h3>
+      <ol class="steps ${f}">${['point', 'reason', 'example', 'back'].map((k, ix) => `<li><b>${labels[ix]}</b><span ${A}>${esc(c.prep[k])}</span></li>`).join('')}</ol>
+      ${c.prep_tr ? `<details class="ptr"><summary>Translation</summary><p>${esc(c.prep_tr)}</p></details>` : ''}</section>` : ''}`}
+    <section class="mine"><h3>Your turn</h3>
+      <p class="hint">Explain something from your own work or life with <b class="${f}" ${A}>${esc(c.word)}</b>: Point, Reason, Example, back to the Point.</p>
+      <textarea id="mine" rows="5" dir="auto" lang="${l}" placeholder="Point … Reason … Example … Back to the point …">${esc(c.mine || '')}</textarea>
+      ${STANDALONE ? '<p class="hint">Read it aloud. Did you make your Point, give a Reason and an Example, and come back to the Point?</p>' : '<div class="row"><button class="btn ghost" id="check" type="button">Check with Claude</button><span class="muted" id="fbst"></span></div>'}
+      <div id="fb"></div></section>
+    <div class="actions"><button class="link" id="known" type="button">I already know this word</button><button class="btn" id="next" type="button">Next</button></div>`;
+}
+function keepMine(c) {
+  const t = $('#mine'); if (!t) return;
+  const v = t.value.trim(); const id = cardId(c.l, c.i);
+  if (v === (c.mine || '')) return;
+  c.mine = v;
+  if (CARDS[id]) { CARDS[id].mine = v; Store.write('cards', id, CARDS[id]); }
+}
+function bindLearn(c) {
+  const S = SESSION;
+  $('#next').onclick = () => { keepMine(c); S.pos++; renderItem(); };
+  $('#known').onclick = () => markKnown(c);
+  const ck = $('#check'); if (ck) ck.onclick = () => checkMine(c);
+  const r = $('#retry'); if (r) r.onclick = () => { LAST_ERR = null; renderItem(); };
+}
+function markKnown(c) {
+  const S = SESSION, l = c.l, id = cardId(l, c.i), day = today();
+  SRS[id] = {id, l, i: c.i, known: true, added: day}; saveSrs(SRS[id]);
+  const picks = STATE.today.picks[l];
+  const taken = takenIdx(l); picks.forEach(i => taken.add(i));
+  const tags = new Set(picks.map(i => WORDS[l][i][3]).filter(Boolean));
+  const [rep] = pickWords(l, 1, day + '+' + taken.size, taken, tags);
+  S.items = S.items.filter((it, k) => k <= S.pos || it.id !== id);
+  if (rep !== undefined) {
+    picks.push(rep);
+    const nid = cardId(l, rep);
+    S.items.splice(S.pos + 1, 0, {t: 'learn', id: nid});
+    S.items.push({t: 'quiz', id: nid});
+    getCard(nid);
+    toast(`Marked as known. Next ${L[l].name} word added.`);
+  }
+  saveState();
+  S.pos++; renderItem();
+}
+async function checkMine(c) {
+  const btn = $('#check'), st = $('#fbst'), box = $('#fb');
+  const text = $('#mine').value.trim();
+  if (text.split(/\s+/).length < 6) { st.textContent = 'Write a few sentences first.'; return; }
+  keepMine(c);
+  const s = SAMPLE_OFF ? null : await sampler();
+  if (!s) { st.textContent = 'Claude feedback is not available here.'; return; }
+  const P = L[c.l];
+  btn.disabled = true; st.textContent = 'Claude is reading…';
+  const prompt = `A learner of ${c.l === 'ar' ? 'Modern Standard Arabic' : P.name} (level: ${STATE.levels[c.l]}; speaks German well) practised the word "${c.word}" (${c.translation}). They explained something in their own words using the structure Point → Reason → Example → back to the Point.
+Their text:
+"""${text}"""
+Reply with a JSON object with these keys:
+"verdict": "good", "almost" or "retry": is the word used correctly and naturally?
+"feedback": at most two short, warm sentences in ${explainIn(c.l)} on the word's use and on the structure,
+"better": an improved version of their text in the same language, keeping their idea, at most 4 sentences${c.l === 'ar' ? ', fully voweled' : ''},
+"parts": an object with true/false for "point", "reason", "example", "back": whether each part is present.`;
+  try {
+    const v = await s.json(prompt, {modelTier: 'default'});
+    if (!$('#fb') || box !== $('#fb')) return;
+    const parts = v && v.parts || {};
+    const verdict = {good: 'Well used', almost: 'Almost there', retry: 'Try it once more'}[v && v.verdict] || 'Feedback';
+    box.innerHTML = `<div class="fb"><p class="v">${esc(verdict)}</p>
+      <p class="parts">${[['point', 'Point'], ['reason', 'Reason'], ['example', 'Example'], ['back', 'Back to the point']].map(([k, n]) => `<span class="${parts[k] ? 'y' : ''}">${parts[k] ? '✓' : '–'} ${n}</span>`).join('')}</p>
+      <p ${exA(c.l)}>${esc(v && v.feedback)}</p>
+      ${v && v.better ? `<p class="muted" style="font-size:13px;margin-bottom:4px">A stronger version</p><p class="better ${fontCls(c.l)}" dir="auto" lang="${c.l}">${esc(v.better)}</p>` : ''}</div>`;
+    st.textContent = '';
+  } catch (e) {
+    if (e && e.code === 'not_granted') SAMPLE_OFF = true;
+    st.textContent = e && e.code === 'rate_limited' ? 'Claude is busy. Try again in a minute.' : 'Could not get feedback right now.';
+  } finally { btn.disabled = false; }
+}
+
+function quizHTML(it, c) {
+  const l = c.l, P = L[l], f = fontCls(l), A = attrs(l);
+  const label = it.t === 'quiz' ? 'first check' : it.again ? 'once more' : 'review';
+  const prompt = c.cloze
+    ? `<p class="cloze ${f}" ${A}>${esc(c.cloze).replace('___', '<span class="blank">&nbsp;</span>')}</p><p class="tr">${esc(c.translation)} · ${esc(c.example_tr)}</p>`
+    : `<p class="cloze">${esc(c.translation || WORDS[l][c.i][2])}</p><p class="tr">${esc(posName(l, WORDS[l][c.i][1]))}. Say the ${P.name} word.</p>`;
+  return `<div class="kick"><span>${P.name} · ${label}</span></div>${prompt}
+    <label class="type"><span>Type the missing word (optional)</span><input type="text" id="ans" autocomplete="off" autocapitalize="off" spellcheck="false" ${A}></label>
+    <div class="actions" id="qa"><span></span><button class="btn" id="show" type="button">Show answer</button></div>
+    <div id="reveal" hidden></div>`;
+}
+const norm = s => String(s || '').normalize('NFD').replace(/[̀-ͯـً-ٰٕ]/g, '').toLowerCase()
+  .replace(/^(der|die|das|el|la|los|las|the|to)\s+/, '').replace(/[.,!?;:¡¿"“”'’()]/g, '').replace(/\s+/g, ' ').trim();
+function bindQuiz(it, c) {
+  const inp = $('#ans');
+  const show = () => reveal(it, c, inp.value.trim());
+  $('#show').onclick = show;
+  inp.onkeydown = e => { if (e.key === 'Enter') { e.preventDefault(); show(); } };
+}
+function reveal(it, c, typed) {
+  const S = SESSION, l = c.l, f = fontCls(l), A = attrs(l), day = today();
+  if (S.revealed === S.pos) return;
+  S.revealed = S.pos;
+  const ok = typed && [c.answer, c.word, WORDS[l][c.i][0]].some(x => x && norm(x) === norm(typed));
+  const base = SRS[it.id] || {id: it.id, l, i: c.i, added: day};
+  const lab = g => whenLabel(schedule(base, g, day, STATE.retention).due, day);
+  const ex = c.example ? esc(c.example) : '';
+  const exMarked = c.answer && ex.includes(esc(c.answer)) ? ex.replace(esc(c.answer), `<mark>${esc(c.answer)}</mark>`) : ex;
+  $('#qa').hidden = true; $('#ans').readOnly = true;
+  const box = $('#reveal');
+  box.hidden = false;
+  box.innerHTML = `<div class="answer">
+      ${typed ? `<p class="verdict ${ok ? 'y' : 'n'}">${ok ? 'Correct.' : `You wrote “${esc(typed)}”.`}</p>` : ''}
+      <div class="kick"><span>${esc(posName(l, WORDS[l][c.i][1]))}</span>${spk(c.word, l)}</div>
+      <p class="hw ${f}" ${A}>${esc(c.word)}</p>
+      ${c.meaning ? `<p>${esc(c.meaning)}</p>` : ''}
+      ${ex ? `<p class="ex ${f}" ${A}>${exMarked}${spk(c.example, l)}</p>` : ''}
+    </div>
+    <div class="grades" role="group" aria-label="How well did you know it?">
+      ${[[1, 'Again'], [2, 'Hard'], [3, 'Good'], [4, 'Easy']].map(([g, n]) => `<button type="button" data-g="${g}" class="${g === 3 ? 'good' : ''}"><b>${n}</b><small>${g === 1 ? 'today' : lab(g)}</small></button>`).join('')}
+    </div><p class="keys">Keys 1–4</p>`;
+  box.querySelectorAll('[data-say]').forEach(b => b.onclick = () => say(b.dataset.say, b.dataset.l));
+  box.querySelectorAll('[data-g]').forEach(b => b.onclick = () => grade(it, +b.dataset.g));
+  const good = box.querySelector('.good'); if (good) good.focus({preventScroll: true});
+  box.scrollIntoView({block: 'nearest', behavior: 'smooth'});
+}
+function grade(it, g) {
+  const S = SESSION, day = today();
+  if (S.graded === S.pos) return;
+  S.graded = S.pos;
+  const [l, i] = splitId(it.id);
+  const base = SRS[it.id] || {id: it.id, l, i, added: day};
+  SRS[it.id] = schedule(base, g, day, STATE.retention); saveSrs(SRS[it.id]);
+  if (!it.again) { if (it.t === 'quiz') { S.n++; logDay('n'); } else { S.r++; logDay('r'); } }
+  if (g === 1) { S.again++; S.items.splice(Math.min(S.items.length, S.pos + 4), 0, {t: 'review', id: it.id, again: true}); }
+  markPractice(); saveState();
+  S.pos++; renderItem();
+}
+function renderDone() {
+  const S = SESSION;
+  S.active = false; setNav('today', 'done');
+  app.innerHTML = `<article class="sheet" style="margin-top:28px"><p class="kick">Session complete</p>
+    <h2 class="hw" style="font-size:clamp(34px,7vw,48px)">That's today.</h2>
+    <p class="sub" style="margin:8px 0 0">${S.n} new word${S.n === 1 ? '' : 's'} learned, ${S.r} review${S.r === 1 ? '' : 's'} done${S.again ? `, ${S.again} repeated` : ''}. Streak: ${streakNow()} day${streakNow() === 1 ? '' : 's'}. Your next words arrive at midnight.</p>
+    <div class="actions"><span></span><button class="btn" id="home" type="button">Back to today</button></div></article>`;
+  $('#home').onclick = () => { SESSION = null; renderToday(); };
+}
+
+/* ---------- words ---------- */
+let WTAB = 'de', WQUERY = '', WOPEN = null;
+try { WTAB = ls.get('dw.tab') || 'de'; } catch (e) { /* default */ }
+function renderWords() {
+  setNav('words'); RENDER++;
+  const day = today();
+  const recs = Object.values(SRS).filter(r => r.l === WTAB).sort((a, b) => (b.added || '').localeCompare(a.added || '') || a.i - b.i);
+  const q = norm(WQUERY);
+  const rows = recs.filter(r => !q || norm(WORDS[WTAB][r.i][0]).includes(q) || norm(WORDS[WTAB][r.i][2]).includes(q));
+  app.innerHTML = `<h1>Your words</h1><p class="sub">Every word you have met, newest first. Tap one to see its card.</p>
+    <div class="tabs" role="tablist">${LANGS.map(l => `<button role="tab" type="button" data-t="${l}" class="${l === WTAB ? 'on' : ''}" aria-selected="${l === WTAB}">${L[l].name} · ${Object.values(SRS).filter(r => r.l === l).length}</button>`).join('')}</div>
+    <input type="text" id="q" placeholder="Search ${L[WTAB].name} words or meanings" value="${esc(WQUERY)}" aria-label="Search words">
+    <ul class="wl" style="margin-top:14px">${rows.length ? rows.map(r => {
+      const [w, , g] = WORDS[WTAB][r.i], id = cardId(WTAB, r.i);
+      const st = r.known ? 'known' : r.due <= day ? 'due today' : `next in ${whenLabel(r.due, day)}`;
+      return `<li><button class="w" type="button" data-id="${id}" aria-expanded="${WOPEN === id}"><span class="h ${fontCls(WTAB)}" ${attrs(WTAB)}>${esc(w)}</span><span class="g">${esc(g)}</span><span class="st">${st}</span></button>${WOPEN === id ? '<div class="open" id="open"><p class="muted">Loading the card…</p></div>' : ''}</li>`;
+    }).join('') : `<li class="empty">${recs.length ? 'No match.' : `No ${L[WTAB].name} words yet. They appear here after your first session.`}</li>`}</ul>`;
+  app.querySelectorAll('[data-t]').forEach(b => b.onclick = () => { WTAB = b.dataset.t; WOPEN = null; ls.set('dw.tab', WTAB); renderWords(); });
+  const qi = $('#q'); qi.oninput = () => { WQUERY = qi.value; const pos = qi.selectionStart; renderWords(); const n = $('#q'); n.focus(); n.setSelectionRange(pos, pos); };
+  app.querySelectorAll('[data-id]').forEach(b => b.onclick = () => { WOPEN = WOPEN === b.dataset.id ? null : b.dataset.id; renderWords(); });
+  if (WOPEN) fillOpen(WOPEN);
+}
+async function fillOpen(id) {
+  const token = RENDER;
+  const c = await getCard(id);
+  const box = $('#open'); if (!box || token !== RENDER) return;
+  const [l, i] = splitId(id), f = fontCls(l), A = attrs(l);
+  const cc = c || liteCard(l, i);
+  box.innerHTML = cc.lite ? `<p>${esc(cc.translation)}</p>${liteNote(cc)}` : `<p><span class="${f}" ${A}>${esc(cc.word)}</span>${cc.forms ? ` · <span ${A}>${esc(cc.forms)}</span>` : ''}</p><p ${exA(l)}>${esc(cc.meaning)}</p>
+    <p class="ex ${f}" ${A} style="font-size:17px">${esc(cc.example)}${spk(cc.example, l)}</p><p class="tr">${esc(cc.example_tr)}</p>
+    ${cc.mine ? `<p class="muted" style="margin-top:10px;font-size:13px">Your sentence</p><p dir="auto" lang="${l}">${esc(cc.mine)}</p>` : ''}`;
+  box.querySelectorAll('[data-say]').forEach(b => b.onclick = () => say(b.dataset.say, b.dataset.l));
+  const r = $('#retry', box); if (r) r.onclick = () => { LAST_ERR = null; fillOpen(id); };
+}
+
+/* ---------- settings ---------- */
+let CONFIRM_RESET = false;
+function claudeSteps() {
+  return `    <h2 class="sec">On your iPhone</h2>
+    <ol class="why">
+      <li>Copy this link: <span class="lnk" dir="ltr">${esc(APP_URL)}</span></li>
+      <li>Paste it into <b>Safari</b>'s address bar and open it. Tapping the link anywhere else makes your iPhone open the Claude app instead.</li>
+      <li>Tap <b>Share</b>, then <b>Add to Home Screen</b>. Switch <b>Open as Web App</b> off, then tap <b>Add</b>. The icon then opens straight into Daily words.</li>
+      <li>Or use it inside the Claude app: it is pinned in your sidebar.</li>
+    </ol>`;
+}
+function ownSteps() {
+  return `    <h2 class="sec">On your iPhone</h2>
+    <ol class="why">
+      <li>Open this page in <b>Safari</b>: <span class="lnk" dir="ltr">${esc(APP_URL)}</span></li>
+      <li>Tap <b>Share</b>, then <b>Add to Home Screen</b>, then <b>Add</b>. It opens like an app, works offline, and needs no login.</li>
+      <li>Your progress lives on this phone. Make a backup below now and then.</li>
+    </ol>`;
+}
+function levelHTML() {
+  return `    <h2 class="sec">Your level</h2>
+    <div class="set">${LANGS.map(l => `<div><label class="nm" for="lv-${l}">${L[l].name}</label><select id="lv-${l}" data-lv="${l}">${LEVELS.map(v => `<option ${STATE.levels[l] === v ? 'selected' : ''}>${v}</option>`).join('')}</select></div>`).join('')}</div>
+    <p class="note">The word lists are C1 in all four languages. This sets how Claude writes the cards: from B2 up, everything is explained in the language itself, with the closest near-synonym and register; below B2, meanings come in German (English for German words) in short sentences. Tap “I already know this word” on any card that is too easy.</p>`;
+}
+function renderSettings() {
+  setNav('settings'); RENDER++;
+  const opts = [0, 3, 5, 8, 10];
+  app.innerHTML = `<h1>Settings</h1><p class="sub">Changes apply from today. Reviews always continue, even for a paused language.</p>
+    <h2 class="sec">New words per day</h2>
+    <div class="set">${LANGS.map(l => `<div><span class="nm">${L[l].name}</span><div class="seg" role="group" aria-label="${L[l].name} words per day">${opts.map(n => `<button type="button" data-l="${l}" data-n="${n}" class="${(STATE.perDay[l] || 0) === n ? 'on' : ''}">${n || 'Off'}</button>`).join('')}</div></div>`).join('')}</div>
+    <p class="note">Five per language is the recommended start: about 40 minutes a day once reviews build up. Lower it if reviews pile up.</p>
+    ${STANDALONE ? '' : levelHTML()}
+    <h2 class="sec">Memory target</h2>
+    <div class="set"><div><span class="nm">Recall goal</span><div class="seg">${[0.85, 0.9, 0.95].map(v => `<button type="button" data-ret="${v}" class="${STATE.retention === v ? 'on' : ''}">${Math.round(v * 100)}%</button>`).join('')}</div></div></div>
+    <p class="note">The chance you still remember a word when it comes back. 90% is the sweet spot: higher means many more reviews for a small gain.</p>
+    <h2 class="sec">Daily reminder</h2>
+    <div class="set"><div><label class="nm" for="rem-time">Remind me at</label><div class="row"><input type="time" id="rem-time" value="${esc(STATE.remindAt || '08:00')}"><button class="btn ghost" id="rem-add" type="button">Add to my calendar</button></div></div></div>
+    <p class="note">Saves a calendar event that repeats every day with an alert, so your iPhone notifies you at this time. The alert links back here. To change the time, delete the old event first, then add the new one.</p>
+    ${STANDALONE ? ownSteps() : claudeSteps()}
+    <h2 class="sec">Why it works this way</h2>
+    <ul class="why">
+      <li><b>The next words worth learning.</b> At C1 the most common words are already known; the biggest gain is the band you understand but rarely use (<a href="https://doi.org/10.1017/S0261444812000018">Schmitt &amp; Schmitt 2014</a>). The lists follow C1 inventories and frequency dictionaries, more common words first, and word types take turns.</li>
+      <li><b>Similar words on different days.</b> Synonyms, opposites and word families learned together get mixed up (<a href="https://ideals.illinois.edu/items/19069">Tinkham</a>; <a href="https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2022.997951/pdf">2022 study</a>). Inside that rule the order is shuffled by date.</li>
+      <li><b>Few words, used deeply.</b> Seeing a word 10 times is enough to recognise it but not to use it (<a href="https://www.eslpod.com/research/how-words-are-learned/">Webb 2007</a>), so each word gets a sentence you write yourself.</li>
+      <li><b>Write your own sentence.</b> Using a word in your own sentence is one of the strongest memory tasks (<a href="https://www.jstage.jst.go.jp/article/jltaj/12/0/12_KJ00008421125/_article/-char/en">Konno et al.</a>). Here it doubles as Point → Reason → Example → Point practice.</li>
+      <li><b>Recall, then review at growing gaps.</b> Words return just before you would forget them, scheduled with FSRS, which beat the classic Anki scheduler for about 99% of users in a <a href="https://expertium.github.io/Benchmark.html">large benchmark</a>.</li>
+    </ul>
+    <h2 class="sec">Your data</h2>
+    <p class="note" style="margin-top:0">${Store.mode === 'cloud' ? 'Saved privately to your Claude account, so it syncs between your phone and computer.' : 'Saved on this device only. A backup file keeps it safe and moves it to another device.'}</p>
+    ${Store.mode === 'cloud' ? '' : `<div class="row"><button class="btn ghost" id="bk" type="button">Save a backup</button><button class="btn ghost" id="rs" type="button">Restore a backup</button><input type="file" id="rs-file" accept=".json,application/json" hidden></div>`}
+    <div class="row">${CONFIRM_RESET
+      ? `<span>Delete all progress and your sentences? This cannot be undone.</span><button class="btn" id="reset2" type="button">Delete everything</button><button class="link" id="cancel" type="button">Cancel</button>`
+      : `<button class="btn ghost" id="reset" type="button">Reset progress</button>`}</div>`;
+  app.querySelectorAll('[data-n]').forEach(b => b.onclick = () => { const l = b.dataset.l; STATE.perDay[l] = +b.dataset.n; refreshTodayLang(l); saveState(); renderSettings(); });
+  app.querySelectorAll('[data-lv]').forEach(s => s.onchange = () => { STATE.levels[s.dataset.lv] = s.value; saveState(); toast('Saved. New cards will be written for this level.'); });
+  app.querySelectorAll('[data-ret]').forEach(b => b.onclick = () => { STATE.retention = +b.dataset.ret; saveState(); renderSettings(); });
+  downloader();
+  const rt = $('#rem-time');
+  rt.onchange = () => { if (rt.value) { STATE.remindAt = rt.value; saveState(); } };
+  $('#rem-add').onclick = () => addReminder(rt.value || STATE.remindAt || '08:00');
+  const bk = $('#bk'); if (bk) bk.onclick = saveBackup;
+  const rs = $('#rs'), rf = $('#rs-file'); if (rs) { rs.onclick = () => rf.click(); rf.onchange = () => rf.files[0] && restoreBackup(rf.files[0]); }
+  const r1 = $('#reset'); if (r1) r1.onclick = () => { CONFIRM_RESET = true; renderSettings(); };
+  const c1 = $('#cancel'); if (c1) c1.onclick = () => { CONFIRM_RESET = false; renderSettings(); };
+  const r2 = $('#reset2'); if (r2) r2.onclick = resetAll;
+}
+async function saveBackup() {
+  const d = await downloader();
+  if (!d) { toast('Saving files is not possible here.'); return; }
+  const data = {app: 'daily-words', v: 1, made: new Date().toISOString(), state: STATE, srs: SRS, cards: ls.get('dw.cards') || {}};
+  try { await d.save({filename: `daily-words-backup-${today()}.json`, data: JSON.stringify(data)}); toast('Backup saved.'); }
+  catch (e) { toast(e && e.code === 'declined' ? 'Not saved.' : 'Could not save the backup here.'); }
+}
+async function restoreBackup(file) {
+  let data;
+  try { data = JSON.parse(await file.text()); } catch (e) { data = null; }
+  if (!data || data.app !== 'daily-words' || !data.state || !data.srs) { toast('That file is not a Daily words backup.'); return; }
+  const st = data.state;
+  STATE = Object.assign(DEFAULT_STATE(), st, {perDay: Object.assign(DEFAULT_STATE().perDay, st.perDay), levels: Object.assign(DEFAULT_STATE().levels, st.levels), streak: Object.assign({last: null, count: 0}, st.streak), log: st.log || {}});
+  SRS = data.srs; SESSION = null;
+  for (const k of Object.keys(CARDS)) delete CARDS[k];
+  ls.set('dw.state', STATE); ls.set('dw.srs', SRS); ls.set('dw.cards', data.cards || {});
+  toast(`Backup restored: ${Object.keys(SRS).length} words.`);
+  renderSettings();
+}
+async function resetAll() {
+  CONFIRM_RESET = false;
+  const ids = Object.keys(SRS);
+  const keep = {perDay: STATE.perDay, levels: STATE.levels, retention: STATE.retention};
+  STATE = Object.assign(DEFAULT_STATE(), keep); SRS = {}; SESSION = null;
+  for (const k of Object.keys(CARDS)) delete CARDS[k];
+  if (Store.mode === 'cloud') {
+    saveState();
+    for (const id of ids) { try { await Store.ref('srs', id).delete(); } catch (e) { /* keep going */ } try { await Store.ref('cards', id).delete(); } catch (e) { /* keep going */ } }
+  } else { ls.set('dw.state', STATE); ls.set('dw.srs', {}); ls.set('dw.cards', {}); }
+  toast('Progress reset.');
+  renderSettings();
+}
+
+/* ---------- misc ---------- */
+let toastTimer = null;
+function toast(msg) { const t = $('#toast'); t.textContent = msg; t.classList.add('on'); clearTimeout(toastTimer); toastTimer = setTimeout(() => t.classList.remove('on'), 3200); }
+document.addEventListener('keydown', e => {
+  if (!SESSION || !SESSION.active || e.metaKey || e.ctrlKey || e.altKey) return;
+  const tag = (e.target.tagName || '').toLowerCase(), typing = tag === 'textarea' || tag === 'input' || tag === 'select';
+  const it = SESSION.items[SESSION.pos]; if (!it) return;
+  if (it.t === 'learn') { if (e.key === 'Enter' && !typing && e.target.tagName !== 'BUTTON') { const n = $('#next'); if (n) { e.preventDefault(); n.click(); } } return; }
+  if (SESSION.revealed === SESSION.pos && !typing && /^[1-4]$/.test(e.key)) { const b = document.querySelector(`[data-g="${e.key}"]`); if (b) { e.preventDefault(); b.click(); } }
+  else if (SESSION.revealed !== SESSION.pos && !typing && (e.key === ' ' || e.key === 'Enter') && e.target.tagName !== 'BUTTON') { const s = $('#show'); if (s) { e.preventDefault(); s.click(); } }
+});
+window.addEventListener('hashchange', route);
+document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible' && READY && VIEW === 'today') renderToday(); });   // new day → fresh words
+
+(async function boot() {
+  const lists = Promise.all(LANGS.map(l => fetch(`words/${l}.json`).then(r => { if (!r.ok) throw new Error(l); return r.json(); }).then(a => { WORDS[l] = a; })));
+  const store = Store.init();
+  try { await lists; } catch (e) { app.innerHTML = '<p class="boot">The word lists could not load. Reload the page to try again.</p>'; return; }
+  await store;
+  const data = await Store.loadAll();
+  const st = data.state || {};
+  STATE = Object.assign(DEFAULT_STATE(), st, {perDay: Object.assign(DEFAULT_STATE().perDay, st.perDay), levels: Object.assign(DEFAULT_STATE().levels, st.levels), streak: Object.assign({last: null, count: 0}, st.streak), log: st.log || {}});
+  SRS = data.srs || {};
+  READY = true;
+  route();
+})();
+}
+</script>
+<script>if ('serviceWorker' in navigator) addEventListener('load', () => navigator.serviceWorker.register('sw.js'));</script>
+</body>
+</html>

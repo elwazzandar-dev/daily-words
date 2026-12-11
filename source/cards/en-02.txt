@@ -1,0 +1,428 @@
+#317 rationale
+f: countable; plural rationales
+m: the reasons that explain why a decision or plan was made.
+t: Begründung, Grundgedanke
+c: the rationale behind — die Begründung für | a clear rationale — eine klare Begründung | explain the rationale — die Gründe erläutern
+e: Can you explain the rationale behind the new pricing model?
+x: Können Sie die Begründung für das neue Preismodell erklären?
+a: rationale
+u: Formal. Means the whole logic of a decision; "reason" is a single cause. Stress on the last syllable: -NAHL.
+p: Share the rationale, not just the decision. | People accept changes they understand. | "We're moving the meeting to save the client a day's travel" ended the grumbling. | Rationale wins acceptance.
+
+#318 premise
+f: countable; plural premises (note: "premises" also means a building)
+m: an idea you accept as true and use as the basis for an argument or plan.
+t: Prämisse, Voraussetzung
+c: the basic premise — die Grundannahme | on the premise that — unter der Annahme, dass | a false premise — eine falsche Prämisse
+e: The whole plan rests on the premise that interest rates will stay low.
+x: Der ganze Plan beruht auf der Annahme, dass die Zinsen niedrig bleiben.
+a: premise
+u: Formal. Careful: "the premises" (always plural) means a building or site, as in "no smoking on the premises".
+p: Test the premise before the plan. | A wrong foundation ruins everything above it. | We assumed customers wanted more features; they wanted fewer, simpler ones. | Check premises first.
+
+#319 cornerstone
+f: countable; plural cornerstones
+m: the most important part of something, on which everything else depends.
+t: Eckpfeiler, Grundstein
+c: a cornerstone of — ein Eckpfeiler von | the cornerstone of our strategy — der Eckpfeiler unserer Strategie | lay the cornerstone — den Grundstein legen
+e: Trust is the cornerstone of every long-term client relationship.
+x: Vertrauen ist der Eckpfeiler jeder langfristigen Kundenbeziehung.
+a: cornerstone
+u: Neutral to formal, figurative. Similar to "foundation", but suggests one key element among several.
+p: Make reliability your cornerstone. | Customers return to people they can count on. | The plumber who always arrived on time had a two-month waiting list. | Build on that cornerstone.
+
+#320 bedrock
+f: uncountable (usually "the bedrock of")
+m: the solid base or principles on which something is built.
+t: Fundament, Grundlage
+c: the bedrock of — das Fundament von | bedrock principle — Grundprinzip | bedrock values — Grundwerte
+e: Honest feedback is the bedrock of a healthy team.
+x: Ehrliches Feedback ist das Fundament eines gesunden Teams.
+a: bedrock
+u: Formal, figurative (literally the solid rock under soil). Stronger and deeper than "basis".
+p: Shared values are the bedrock of culture. | Rules change, values guide. | When the handbook didn't cover a case, "Do what's fair to the customer" decided it. | Values are bedrock.
+
+#321 underpinning
+f: countable; often plural underpinnings
+m: the ideas, facts or structures that support something.
+t: Grundlage, Fundament
+c: theoretical underpinnings — theoretische Grundlagen | financial underpinning — finanzielle Absicherung | the underpinnings of — die Grundlagen von
+e: The model is attractive, but its financial underpinnings are weak.
+x: Das Modell ist attraktiv, aber seine finanziellen Grundlagen sind schwach.
+a: underpinnings
+u: Formal, academic and business. Often plural. Noun of "underpin".
+p: Check the underpinnings of any bold forecast. | Shiny numbers can rest on thin assumptions. | The 50 percent growth plan depended on one client who later left. | Weak underpinnings, weak plan.
+
+#322 crux
+f: singular only (the crux)
+m: the most important or difficult part of a problem or issue.
+t: Kernpunkt, Knackpunkt
+c: the crux of the matter — der Kern der Sache | the crux of the problem — der Kern des Problems | get to the crux — zum Kern kommen
+e: The crux of the problem is that nobody owns the process.
+x: Der Kern des Problems ist, dass niemand für den Prozess verantwortlich ist.
+a: crux
+u: Formal, nearly always "the crux of". Points to the decisive, often difficult, centre of an issue.
+p: Find the crux before discussing solutions. | Otherwise you solve the wrong problem. | Late reports weren't about laziness but about data arriving late. | Solve the crux.
+
+#323 gist
+f: singular only (the gist)
+m: the main point or general meaning of something, without the details.
+t: das Wesentliche, der Kern
+c: get the gist — das Wesentliche verstehen | the gist of it — der Kern davon | in gist — im Wesentlichen
+e: I didn't follow every detail, but I got the gist of the proposal.
+x: Ich habe nicht jedes Detail verstanden, aber das Wesentliche des Vorschlags mitbekommen.
+a: gist
+u: Informal to neutral, very common in speech. "Crux" is the key difficulty; "gist" is the overall meaning.
+p: Give the gist first, details later. | Listeners need a frame to hang facts on. | "In short: we need two more people" helped the board follow the whole budget. | Gist first.
+
+#324 thrust
+f: singular (the thrust); verb thrust, thrust, thrust (irregular)
+m: the main point or direction of an argument, plan or policy.
+t: Stoßrichtung, Kernaussage
+c: the main thrust — die Hauptstoßrichtung | the thrust of the argument — der Kern des Arguments | the general thrust — die allgemeine Richtung
+e: The main thrust of the report is that we need to simplify our products.
+x: Die Kernaussage des Berichts ist, dass wir unsere Produkte vereinfachen müssen.
+a: thrust
+u: Formal. Similar to "gist", but stresses direction and force of an argument.
+p: Agree on the main thrust before arguing details. | Detail debates hide agreement on the big picture. | Once both sides saw they wanted the same goal, the budget fight took ten minutes. | Align on the thrust.
+
+#325 nuance
+f: countable; plural nuances
+m: a very small difference in meaning, feeling or tone.
+t: Nuance, Feinheit
+c: subtle nuances — feine Nuancen | lose the nuance — die Nuance verlieren | cultural nuances — kulturelle Feinheiten
+e: Some of the nuance gets lost when we translate the slogan.
+x: Ein Teil der Nuance geht verloren, wenn wir den Slogan übersetzen.
+a: nuance
+u: Neutral to formal. Adjective "nuanced". Often about tone, culture or meaning.
+p: In difficult emails, nuance matters. | Tone is easy to misread in text. | "Could you check this?" reads as a request; "Check this." reads as an order. | Mind the nuance.
+
+#326 subtlety
+f: countable or uncountable; plural subtleties (silent b)
+m: a small, fine detail that is hard to notice; also the quality of being delicate.
+t: Feinheit, Subtilität
+c: the subtleties of — die Feinheiten von | with subtlety — mit Feingefühl | lack subtlety — plump sein
+e: It takes years to learn the subtleties of negotiating in Japan.
+x: Es dauert Jahre, die Feinheiten des Verhandelns in Japan zu lernen.
+a: subtleties
+u: Neutral. "Nuance" is a single fine difference; "subtlety" can be the skill of handling such details.
+p: Master the subtleties of your field. | Basics get you in, subtleties make you excellent. | The senior buyer knew when a supplier's "maybe" meant "no". | Subtleties make experts.
+
+#327 caveat
+f: countable; plural caveats
+m: a warning or condition that limits what you have just said.
+t: Vorbehalt, Einschränkung
+c: with one caveat — mit einer Einschränkung | an important caveat — ein wichtiger Vorbehalt | add a caveat — einen Vorbehalt anfügen
+e: The results look good, with one caveat: the sample was very small.
+x: Die Ergebnisse sehen gut aus, mit einer Einschränkung: Die Stichprobe war sehr klein.
+a: caveat
+u: Formal, from Latin "let him beware". Useful for honest presentations. Pronounced KAV-ee-at.
+p: State caveats openly. | Hidden limits destroy trust later. | Mentioning the small sample upfront made the board trust the rest of the data. | Caveats build credibility.
+
+#328 proviso
+f: countable; plural provisos
+m: a condition that must be met for an agreement to be valid.
+t: Bedingung, Vorbehalt
+c: with the proviso that — unter der Bedingung, dass | on one proviso — unter einer Bedingung | an important proviso — ein wichtiger Vorbehalt
+e: We'll agree, with the proviso that the price is fixed for two years.
+x: Wir stimmen zu, unter der Bedingung, dass der Preis zwei Jahre fest bleibt.
+a: proviso
+u: Formal, contracts and negotiation. A "caveat" warns; a "proviso" sets a condition.
+p: Say yes with a proviso when you're unsure. | It protects you without blocking the deal. | "Yes, if delivery stays under a week" kept us safe when their warehouse moved. | A proviso is a safety net.
+
+#329 contingency
+f: countable; plural contingencies
+m: something that might happen in the future, especially a problem you must prepare for.
+t: Eventualfall, Notfall
+c: contingency plan — Notfallplan | contingency fund — Rücklage | prepare for every contingency — für alle Fälle vorsorgen
+e: Every project should have a contingency budget of about ten percent.
+x: Jedes Projekt sollte ein Notfallbudget von etwa zehn Prozent haben.
+a: contingency
+u: Formal, planning and finance. Most common as "contingency plan" or "contingency budget".
+p: Always plan for contingencies. | Something unexpected always happens. | The ten percent reserve paid for a broken server without stopping the project. | Plan for the unplanned.
+
+#330 eventuality
+f: countable; plural eventualities
+m: a possible event or result, especially an unpleasant one.
+t: Eventualität, möglicher Fall
+c: for every eventuality — für alle Eventualitäten | prepare for any eventuality — auf alles vorbereitet sein | in that eventuality — in diesem Fall
+e: We've packed spare cables for every eventuality.
+x: Wir haben Ersatzkabel für alle Eventualitäten eingepackt.
+a: eventuality
+u: Formal. False friend: "eventually" means "in the end", not "possibly". Close to "contingency".
+p: Prepare for likely eventualities, not every one. | Total preparation costs too much. | Spare cables and a backup laptop covered ninety percent of event problems. | Prepare wisely, not endlessly.
+
+#331 paradigm
+f: countable; plural paradigms (silent g: PAR-a-dime)
+m: a typical model or way of thinking about something.
+t: Paradigma, Denkmuster
+c: paradigm shift — Paradigmenwechsel | a new paradigm — ein neues Paradigma | the dominant paradigm — das vorherrschende Denkmuster
+e: Remote work has caused a real paradigm shift in how offices are designed.
+x: Remote-Arbeit hat einen echten Paradigmenwechsel in der Bürogestaltung bewirkt.
+a: paradigm
+u: Formal, academic and business. "Paradigm shift" is a cliché; use it only for truly basic changes.
+p: Sometimes you need a new paradigm, not a better tool. | Old thinking limits new solutions. | Asking "Why do we need an office?" saved more than redesigning it. | Question the paradigm.
+
+#332 blueprint
+f: countable; plural blueprints
+m: a detailed plan for how to build or achieve something.
+t: Bauplan, Vorlage
+c: a blueprint for — ein Plan für | a blueprint for success — ein Erfolgsrezept | follow the blueprint — dem Plan folgen
+e: The pilot project became the blueprint for all our other branches.
+x: Das Pilotprojekt wurde zur Vorlage für alle unsere anderen Filialen.
+a: blueprint
+u: Neutral, figurative (from architects' plans). More detailed and copyable than "plan".
+p: Turn your best project into a blueprint. | Success that isn't written down can't be repeated. | The documented launch steps let a new team copy our results in half the time. | Write the blueprint.
+
+#333 roadmap
+f: countable; plural roadmaps
+m: a plan showing the steps and timeline to reach a goal.
+t: Fahrplan, Roadmap
+c: product roadmap — Produkt-Roadmap | a clear roadmap — ein klarer Fahrplan | set out a roadmap — einen Fahrplan festlegen
+e: The product roadmap shows what we'll build in the next twelve months.
+x: Die Produkt-Roadmap zeigt, was wir in den nächsten zwölf Monaten entwickeln.
+a: roadmap
+u: Neutral, very common in tech and management. Shows a sequence over time; a "blueprint" shows how to build.
+p: Share the roadmap with customers. | They plan better when they know what's coming. | A public roadmap cut "When will you add…?" emails by half. | Show the road.
+
+#334 trajectory
+f: countable; plural trajectories
+m: the path or direction in which something is developing over time.
+t: Verlauf, Kurs, Entwicklung
+c: career trajectory — beruflicher Werdegang | growth trajectory — Wachstumskurs | on an upward trajectory — auf Wachstumskurs
+e: The company is on a strong growth trajectory after a difficult year.
+x: Das Unternehmen ist nach einem schwierigen Jahr auf starkem Wachstumskurs.
+a: trajectory
+u: Formal, from physics. Stresses direction over time; good for careers, growth and trends.
+p: Judge people by trajectory, not just position. | Growth speed predicts future value. | The junior who improved every quarter overtook the senior who stood still. | Watch the trajectory.
+
+#335 momentum
+f: uncountable
+m: the force that keeps something moving or developing once it has started.
+t: Schwung, Dynamik
+c: gain momentum — an Schwung gewinnen | lose momentum — an Schwung verlieren | keep up the momentum — den Schwung halten
+e: We need to keep up the momentum after such a strong launch.
+x: Nach einem so starken Start müssen wir den Schwung halten.
+a: momentum
+u: Neutral, from physics. Very common in business and sport; "impetus" is the push that starts it.
+p: Protect momentum in a project. | Restarting costs more than continuing. | A two-week pause after kick-off cost us a month to get the team going again. | Keep moving.
+
+#336 impetus
+f: uncountable (sometimes "an impetus")
+m: something that encourages a process to start or happen faster.
+t: Antrieb, Impuls
+c: give impetus to — Auftrieb geben | the impetus for — der Anstoß für | provide fresh impetus — neuen Schwung geben
+e: The new competitor gave us the impetus to finally update our website.
+x: Der neue Konkurrent gab uns den Anstoß, endlich unsere Website zu erneuern.
+a: impetus
+u: Formal. The push that starts change; "momentum" is what keeps it going.
+p: Use crises as impetus for change. | People accept change when they feel the need. | The lost tender finally got everyone to agree on a new proposal template. | Turn pressure into impetus.
+
+#337 catalyst
+f: countable; plural catalysts
+m: a person or event that causes an important change to happen quickly.
+t: Katalysator, Auslöser
+c: act as a catalyst — als Katalysator wirken | a catalyst for change — ein Auslöser für Veränderung | the main catalyst — der Hauptauslöser
+e: Her appointment was the catalyst for a complete change in culture.
+x: Ihre Ernennung war der Auslöser für einen völligen Kulturwandel.
+a: catalyst
+u: Neutral, from chemistry. Stresses speeding up change; "trigger" is more about starting it.
+p: One person can be a catalyst for a whole team. | Behaviour spreads. | A single colleague who shared mistakes openly made the team stop hiding problems. | Be the catalyst.
+
+#338 precursor
+f: countable; plural precursors
+m: something that comes before and leads to a later, more developed thing.
+t: Vorläufer, Vorbote
+c: a precursor to — ein Vorläufer von | an early precursor — ein früher Vorbote | be a precursor of — Vorbote sein für
+e: Small complaints are often a precursor to customers leaving.
+x: Kleine Beschwerden sind oft ein Vorbote dafür, dass Kunden abwandern.
+a: precursor
+u: Formal. Neutral or warning sense. "Forerunner" is a close, slightly less formal synonym.
+p: Treat small signals as precursors. | Big problems announce themselves quietly. | Rising "minor" support tickets came three months before our biggest client left. | Read the precursors.
+
+#339 ramification
+f: countable; usually plural ramifications
+m: a consequence, often a complicated or unexpected one, of an action or decision.
+t: Auswirkung, Folge
+c: legal ramifications — rechtliche Folgen | far-reaching ramifications — weitreichende Auswirkungen | consider the ramifications — die Folgen bedenken
+e: Have we thought about the legal ramifications of storing this data?
+x: Haben wir an die rechtlichen Folgen der Speicherung dieser Daten gedacht?
+a: ramifications
+u: Formal, almost always plural. Suggests many branching, hard-to-see consequences.
+p: Think through ramifications before big decisions. | Second effects often matter more than the first. | Cheaper shipping saved money but tripled damaged-goods complaints. | Follow every branch.
+
+#340 repercussion
+f: countable; usually plural repercussions
+m: an unwanted effect that follows an action, sometimes long after.
+t: Nachwirkung, Konsequenz
+c: serious repercussions — ernste Konsequenzen | without repercussions — ohne Folgen | face repercussions — Konsequenzen tragen
+e: Speaking up should never have negative repercussions for staff.
+x: Sich zu äußern, sollte für Mitarbeiter nie negative Konsequenzen haben.
+a: repercussions
+u: Formal, usually negative and plural. Close to "ramifications", but stresses unpleasant reactions coming back.
+p: If honesty has repercussions, people stop being honest. | Fear silences warnings. | The team that punished bad news found out about problems only when they exploded. | Reward candour, not silence.
+
+#341 by-product
+f: countable; plural by-products (also byproduct)
+m: something produced as a side result of making or doing something else.
+t: Nebenprodukt
+c: a welcome by-product — ein willkommenes Nebenprodukt | an unintended by-product — ein unbeabsichtigtes Nebenprodukt | a by-product of — ein Nebenprodukt von
+e: Better team spirit was a welcome by-product of the new office layout.
+x: Besserer Teamgeist war ein willkommenes Nebenprodukt der neuen Büroaufteilung.
+a: by-product
+u: Neutral. Can be positive or negative; "side effect" is more often negative.
+p: Good habits produce useful by-products. | Effort in one area spills into others. | Writing clear tickets also made onboarding new staff much faster. | Watch for good by-products.
+
+#342 upshot
+f: singular only (the upshot)
+m: the final result or conclusion of a series of events or a discussion.
+t: Ergebnis, Fazit
+c: the upshot is — das Ergebnis ist | the upshot of the meeting — das Ergebnis des Treffens | the upshot was that — am Ende kam heraus, dass
+e: The upshot is that we'll launch in April instead of March.
+x: Das Ergebnis ist, dass wir im April statt im März starten.
+a: upshot
+u: Neutral, a bit informal. Good for summarizing long discussions; "outcome" is more formal.
+p: End long discussions with the upshot. | People need to know what changes for them. | "The upshot: you'll get the new laptops next week" is all most staff wanted. | Always state the upshot.
+
+#343 clout
+f: uncountable
+m: power and influence, especially in politics or business.
+t: Einfluss, Schlagkraft
+c: political clout — politischer Einfluss | financial clout — Finanzkraft | have clout — Einfluss haben
+e: A big customer like that has real clout in price negotiations.
+x: Ein großer Kunde wie dieser hat echten Einfluss bei Preisverhandlungen.
+a: clout
+u: Informal to neutral. Close to "influence", but suggests weight and force.
+p: Clout comes from delivering, not from titles. | People listen to those with a track record. | The engineer who always fixed critical bugs was heard more than any manager. | Earn clout by results.
+
+#344 traction
+f: uncountable
+m: the extent to which an idea or product becomes popular or accepted.
+t: Zugkraft, Anklang
+c: gain traction — Anklang finden | get traction — Fuß fassen | early traction — erste Erfolge
+e: The new service is slowly gaining traction with small businesses.
+x: Der neue Service findet langsam Anklang bei kleinen Unternehmen.
+a: traction
+u: Neutral, startup and business language. Literally grip on a surface; figuratively, real interest from users.
+p: Show traction before asking for investment. | Investors trust customers more than plans. | Fifty paying users convinced the bank faster than a business plan. | Traction speaks loudest.
+
+#345 headway
+f: uncountable; usually "make headway"
+m: progress, especially when it is slow or difficult.
+t: Fortschritt, Vorankommen
+c: make headway — vorankommen | make little headway — kaum vorankommen | make significant headway — deutliche Fortschritte machen
+e: We're finally making headway with the new accounting system.
+x: Wir kommen mit dem neuen Buchhaltungssystem endlich voran.
+a: headway
+u: Neutral, almost always "make headway". Suggests progress against resistance.
+p: Small daily headway beats rare big pushes. | Consistency builds results. | Thirty minutes a day cleared the backlog that a weekend sprint couldn't. | Make steady headway.
+
+#346 breakthrough
+f: countable; plural breakthroughs
+m: an important discovery or success that solves a problem or opens new possibilities.
+t: Durchbruch
+c: a major breakthrough — ein großer Durchbruch | achieve a breakthrough — einen Durchbruch erzielen | breakthrough technology — bahnbrechende Technologie
+e: After months of talks, we finally had a breakthrough with the supplier.
+x: Nach Monaten der Gespräche hatten wir endlich einen Durchbruch mit dem Lieferanten.
+a: breakthrough
+u: Neutral. Opposite of "setback". Stronger than "progress": something changes suddenly.
+p: Breakthroughs usually follow many quiet efforts. | Persistence prepares the moment. | The deal "suddenly" closed after eleven months of patient calls. | Keep going until the breakthrough.
+
+#347 setback
+f: countable; plural setbacks
+m: a problem that delays or reverses progress.
+t: Rückschlag
+c: a major setback — ein schwerer Rückschlag | suffer a setback — einen Rückschlag erleiden | a temporary setback — ein vorübergehender Rückschlag
+e: Losing our lead developer was a serious setback for the project.
+x: Der Verlust unseres leitenden Entwicklers war ein schwerer Rückschlag für das Projekt.
+a: setback
+u: Neutral. Temporary by nature; "failure" sounds final.
+p: Treat a setback as data, not defeat. | Every setback shows a weak point. | After the developer left, we documented everything, and the next exit cost us nothing. | Learn from setbacks.
+
+#348 hurdle
+f: countable; plural hurdles
+m: a problem or difficulty you must overcome to make progress.
+t: Hürde
+c: overcome a hurdle — eine Hürde überwinden | the final hurdle — die letzte Hürde | a major hurdle — eine große Hürde
+e: Getting the permit was the last hurdle before we could open.
+x: Die Genehmigung zu bekommen war die letzte Hürde vor der Eröffnung.
+a: hurdle
+u: Neutral, from athletics. Suggests a difficulty you can jump over, not a permanent block.
+p: Name the biggest hurdle first. | Solving it often clears smaller ones. | Once funding was secured, hiring and office space fell into place. | Tackle the big hurdle.
+
+#349 bottleneck
+f: countable; plural bottlenecks
+m: a point where a process slows down because there is too little capacity.
+t: Engpass
+c: create a bottleneck — einen Engpass verursachen | remove a bottleneck — einen Engpass beseitigen | the main bottleneck — der größte Engpass
+e: Approvals from legal have become our biggest bottleneck.
+x: Freigaben durch die Rechtsabteilung sind unser größter Engpass geworden.
+a: bottleneck
+u: Neutral, very common in operations. Image: liquid slowed by the narrow neck of a bottle.
+p: Fix the bottleneck, not the fast parts. | A process is only as fast as its slowest step. | Adding developers didn't help until we hired a second reviewer. | Find the bottleneck.
+
+#350 impediment
+f: countable; plural impediments
+m: something that makes progress or movement difficult.
+t: Hindernis, Hemmnis
+c: an impediment to — ein Hindernis für | a major impediment — ein großes Hindernis | speech impediment — Sprachfehler
+e: Outdated software is a major impediment to working efficiently.
+x: Veraltete Software ist ein großes Hindernis für effizientes Arbeiten.
+a: impediment
+u: Formal. More general than "hurdle"; often structural. "Speech impediment" is a fixed phrase.
+p: Remove impediments before demanding speed. | People can't run through walls. | Faster laptops did more for output than any motivation talk. | Clear the way first.
+
+#351 pitfall
+f: countable; plural pitfalls
+m: a hidden danger or difficulty that is easy to fall into.
+t: Fallstrick, Falle
+c: common pitfalls — häufige Fehler | avoid pitfalls — Fallstricke vermeiden | potential pitfalls — mögliche Gefahren
+e: One common pitfall is promising a deadline before checking capacity.
+x: Ein häufiger Fehler ist, eine Frist zu versprechen, bevor man die Kapazität prüft.
+a: pitfall
+u: Neutral, often plural ("common pitfalls"). Suggests mistakes you can avoid if warned.
+p: Learn the pitfalls from people who fell in. | Their mistakes are free lessons. | Asking the last project lead saved us from the same supplier trap. | Ask about pitfalls.
+
+#352 loophole
+f: countable; plural loopholes
+m: a small mistake or gap in a rule or law that lets people avoid it.
+t: Schlupfloch, Gesetzeslücke
+c: a legal loophole — eine Gesetzeslücke | close a loophole — eine Lücke schließen | exploit a loophole — ein Schlupfloch ausnutzen
+e: The new policy closes a loophole that let staff claim double expenses.
+x: Die neue Richtlinie schließt ein Schlupfloch, durch das Mitarbeiter Spesen doppelt abrechnen konnten.
+a: loophole
+u: Neutral. Usually legal or tax rules. Using one may be legal but not always ethical.
+p: Close loopholes before they become habits. | Once common, they feel like rights. | Stopping double claims in the first month caused no protest; later it would have. | Close gaps early.
+
+#353 shortfall
+f: countable; plural shortfalls
+m: an amount by which something is less than what is needed or expected.
+t: Fehlbetrag, Defizit
+c: a budget shortfall — eine Budgetlücke | make up the shortfall — den Fehlbetrag ausgleichen | a shortfall of — ein Defizit von
+e: We need to cover a shortfall of fifteen thousand euros by June.
+x: Wir müssen bis Juni einen Fehlbetrag von fünfzehntausend Euro decken.
+a: shortfall
+u: Neutral, finance and planning. More concrete than "deficit": a specific missing amount.
+p: Report a shortfall the moment you see it. | Early gaps are easy to close. | Flagged in March, the shortfall was covered by moving one project; in June it would have cost jobs. | Speak early about shortfalls.
+
+#354 dearth
+f: singular (a dearth of)
+m: a lack or shortage of something.
+t: Mangel
+c: a dearth of — ein Mangel an | a dearth of talent — ein Mangel an Fachkräften | no dearth of — kein Mangel an
+e: There's a dearth of experienced data engineers in the region.
+x: In der Region gibt es einen Mangel an erfahrenen Data Engineers.
+a: dearth
+u: Formal, almost always "a dearth of". "No dearth of" means there's plenty.
+p: When there's a dearth of talent, train your own. | Competing for the few is expensive. | Our apprenticeship programme filled roles that recruiters couldn't. | Grow what's scarce.
+
+#355 scarcity
+f: uncountable (sometimes "scarcities")
+m: a situation where there is not enough of something that people need.
+t: Knappheit, Mangel
+c: scarcity of resources — Ressourcenknappheit | water scarcity — Wasserknappheit | artificial scarcity — künstliche Verknappung
+e: The scarcity of chips delayed our hardware launch by six months.
+x: Die Knappheit an Chips verzögerte unseren Hardware-Start um sechs Monate.
+a: scarcity
+u: Neutral, economics. "Dearth" is more literary; "shortage" is everyday. Marketing uses "scarcity" to push buyers.
+p: Plan for scarcity in your key supplies. | One missing part can stop everything. | A second supplier kept us running when the main one ran out. | Prepare for scarcity.

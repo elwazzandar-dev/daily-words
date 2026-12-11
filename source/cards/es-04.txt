@@ -1,0 +1,318 @@
+#843 llevar a cabo
+f: llevo a cabo, llevé a cabo (regular)
+m: realizar o ejecutar una tarea, un plan o un proyecto.
+t: durchführen
+c: llevar a cabo un proyecto — ein Projekt durchführen | llevar a cabo un estudio — eine Studie durchführen | llevado a cabo por — durchgeführt von
+e: El estudio se llevó a cabo con más de mil clientes.
+x: Die Studie wurde mit über tausend Kunden durchgeführt.
+a: llevó a cabo
+u: Formal y muy frecuente. Más elegante que «hacer» en informes.
+p: Una idea solo vale si se lleva a cabo. | Los planes no cambian nada por sí solos. | El proyecto con fecha y responsable se llevó a cabo; el otro sigue en el cajón. | Llevarlo a cabo.
+
+#844 poner en marcha
+f: pongo en marcha, puse en marcha (irregular, como poner)
+m: hacer que algo empiece a funcionar.
+t: in Gang setzen
+c: poner en marcha un proyecto — ein Projekt starten | poner en marcha un plan — einen Plan umsetzen | puesta en marcha — Inbetriebnahme
+e: Pondremos en marcha la nueva web el lunes.
+x: Wir werden die neue Website am Montag starten.
+a: Pondremos en marcha
+u: Neutro. Para proyectos, máquinas o servicios. Sustantivo: «la puesta en marcha».
+p: Ponga en marcha antes de que sea perfecto. | La perfección retrasa sin fin. | La primera versión, sencilla, nos dio opiniones reales en una semana. | En marcha, y mejorar.
+
+#845 poner de manifiesto
+f: pongo de manifiesto, puse de manifiesto (irregular)
+m: hacer que algo se vea claramente.
+t: deutlich machen
+c: poner de manifiesto un problema — ein Problem deutlich machen | pone de manifiesto que — zeigt deutlich, dass | quedar de manifiesto — deutlich werden
+e: La encuesta pone de manifiesto que los clientes quieren más rapidez.
+x: Die Umfrage macht deutlich, dass die Kunden mehr Schnelligkeit wollen.
+a: pone de manifiesto
+u: Formal, informes y prensa. Más fuerte que «mostrar».
+p: Los datos ponen de manifiesto lo que la intuición duda. | Sin datos, cada uno tiene su versión. | La gráfica de quejas puso de manifiesto el problema del envío. | Que los datos hablen.
+
+#846 poner en tela de juicio
+f: pongo en tela de juicio, puse en tela de juicio (irregular)
+m: dudar públicamente de la verdad o el valor de algo.
+t: in Frage stellen
+c: poner en tela de juicio una decisión — eine Entscheidung in Frage stellen | quedar en tela de juicio — in Zweifel gezogen werden | poner en tela de juicio la credibilidad — die Glaubwürdigkeit anzweifeln
+e: Los nuevos datos ponen en tela de juicio toda nuestra estrategia.
+x: Die neuen Daten stellen unsere gesamte Strategie in Frage.
+a: ponen en tela de juicio
+u: Formal y algo enfático. Más fuerte que «cuestionar».
+p: Ponga en tela de juicio sus propias certezas. | Lo que funcionó ayer puede fallar mañana. | La empresa que dudó de su éxito se adaptó antes que la competencia. | Dudar a tiempo.
+
+#847 poner sobre la mesa
+f: pongo sobre la mesa, puse sobre la mesa (irregular)
+m: presentar un tema o una propuesta para discutirla abiertamente.
+t: auf den Tisch bringen
+c: poner una propuesta sobre la mesa — einen Vorschlag auf den Tisch legen | poner las cartas sobre la mesa — die Karten auf den Tisch legen | poner un tema sobre la mesa — ein Thema ansprechen
+e: Quiero poner sobre la mesa el tema de las horas extra.
+x: Ich möchte das Thema Überstunden auf den Tisch bringen.
+a: poner sobre la mesa
+u: Neutro, muy frecuente. Implica transparencia y debate.
+p: Ponga los problemas sobre la mesa pronto. | Lo oculto crece. | Hablar de la carga de trabajo en el primer mes evitó una dimisión en el sexto. | Sobre la mesa, se resuelve.
+
+#848 poner en práctica
+f: pongo en práctica, puse en práctica (irregular)
+m: aplicar una idea, un conocimiento o un plan en la realidad.
+t: in die Praxis umsetzen
+c: poner en práctica lo aprendido — das Gelernte umsetzen | poner en práctica un plan — einen Plan umsetzen | difícil de poner en práctica — schwer umzusetzen
+e: Después del curso, pusimos en práctica tres técnicas nuevas.
+x: Nach dem Kurs haben wir drei neue Techniken in die Praxis umgesetzt.
+a: pusimos en práctica
+u: Neutro. Destaca el paso de la teoría a la realidad.
+p: Lo aprendido se olvida si no se pone en práctica. | La memoria necesita uso. | Aplicar una técnica al día siguiente del curso la fijó para siempre. | Practicar es aprender.
+
+#849 poner el acento en
+f: pongo el acento en, puse el acento en (irregular)
+m: dar especial importancia a algo.
+t: den Akzent legen auf
+c: poner el acento en la calidad — den Schwerpunkt auf Qualität legen | poner el acento en las personas — die Menschen in den Mittelpunkt stellen | poner el acento en la prevención — auf Vorbeugung setzen
+e: Este año pondremos el acento en la atención al cliente.
+x: Dieses Jahr legen wir den Schwerpunkt auf den Kundenservice.
+a: pondremos el acento en
+u: Formal. Similar a «hacer hincapié en», pero más para estrategias y prioridades.
+p: Ponga el acento en una sola prioridad. | Diez prioridades son ninguna. | Centrarse solo en tiempos de respuesta mejoró también la satisfacción. | Un acento, claro.
+
+#850 hacer hincapié en
+f: hago hincapié en, hice hincapié en (irregular, como hacer)
+m: insistir en algo para destacar su importancia.
+t: Nachdruck legen auf
+c: hacer hincapié en la seguridad — die Sicherheit betonen | hacer especial hincapié — besonders betonen | hizo hincapié en que — betonte, dass
+e: La directora hizo hincapié en la importancia de cumplir los plazos.
+x: Die Direktorin legte Nachdruck auf die Bedeutung, die Fristen einzuhalten.
+a: hizo hincapié en
+u: Formal y muy frecuente. Equivale a «subrayar», «recalcar».
+p: Haga hincapié en lo que no se puede olvidar. | Lo dicho una vez se pierde. | Insistir en «doble control de pagos» evitó un fraude. | Hincapié en lo esencial.
+
+#851 dar por sentado
+f: doy por sentado, di por sentado (irregular, como dar)
+m: considerar algo seguro sin comprobarlo.
+t: als selbstverständlich annehmen
+c: dar por sentado que — davon ausgehen, dass | no dar nada por sentado — nichts als selbstverständlich ansehen | dimos por sentado — wir gingen davon aus
+e: Dimos por sentado que el cliente había recibido el correo.
+x: Wir gingen davon aus, dass der Kunde die E-Mail erhalten hatte.
+a: Dimos por sentado
+u: Neutro. Suele aparecer cuando algo salió mal: «lo di por sentado».
+p: No dé nada importante por sentado. | Los supuestos fallan en silencio. | Una llamada de confirmación habría evitado el pedido perdido. | Confirmar, no suponer.
+
+#852 dar pie a
+f: doy pie a, di pie a (irregular, como dar)
+m: dar ocasión o motivo para algo.
+t: Anlass geben zu
+c: dar pie a malentendidos — zu Missverständnissen führen | dar pie a críticas — Anlass zu Kritik geben | dar pie a una conversación — ein Gespräch anstoßen
+e: Un correo poco claro puede dar pie a malentendidos.
+x: Eine unklare E-Mail kann zu Missverständnissen führen.
+a: dar pie a
+u: Neutro. Algo abre la puerta a otra cosa, buena o mala.
+p: Evite frases que den pie a dudas. | Lo ambiguo se interpreta mal. | «El lunes 10 a las 9» no da pie a errores; «la semana que viene», sí. | Precisión sin pie a dudas.
+
+#853 dar lugar a
+f: doy lugar a, di lugar a (irregular, como dar)
+m: causar o provocar algo.
+t: führen zu
+c: dar lugar a problemas — zu Problemen führen | dar lugar a confusión — Verwirrung stiften | dio lugar a — führte zu
+e: El cambio de horario dio lugar a muchas quejas.
+x: Die Änderung der Arbeitszeiten führte zu vielen Beschwerden.
+a: dio lugar a
+u: Formal. Más neutro que «provocar»; frecuente en informes.
+p: Pequeñas decisiones dan lugar a grandes efectos. | Las consecuencias se acumulan. | Cambiar la hora de reunión dio lugar a una semana más productiva. | Piense en el efecto.
+
+#854 dar con
+f: doy con, di con (irregular, como dar)
+m: encontrar algo o a alguien, a menudo después de buscar.
+t: finden, stoßen auf
+c: dar con la solución — die Lösung finden | dar con alguien — jemanden ausfindig machen | por fin dar con — endlich finden
+e: Después de una semana, dimos con la causa del error.
+x: Nach einer Woche stießen wir auf die Ursache des Fehlers.
+a: dimos con
+u: Neutro y coloquial. Implica búsqueda o casualidad.
+p: Para dar con la solución, pregunte a quien vive el problema. | Ellos ven detalles que otros no ven. | El almacén dio con la causa del retraso en cinco minutos. | Pregunte para dar con ello.
+
+#855 dar el visto bueno
+f: doy el visto bueno, di el visto bueno (irregular)
+m: aprobar algo oficialmente.
+t: grünes Licht geben
+c: dar el visto bueno a — grünes Licht geben für | contar con el visto bueno — die Zustimmung haben | esperar el visto bueno — auf die Freigabe warten
+e: La dirección ya dio el visto bueno al presupuesto.
+x: Die Geschäftsleitung hat dem Budget bereits grünes Licht gegeben.
+a: dio el visto bueno
+u: Neutro, muy frecuente en el trabajo. Sustantivo: «el visto bueno».
+p: Consiga el visto bueno antes de gastar. | Sin aprobación, todo se puede deshacer. | Un correo de confirmación evitó tener que devolver el pedido. | Visto bueno primero.
+
+#856 dar un giro
+f: doy un giro, di un giro (irregular)
+m: cambiar de dirección o de manera de hacer algo.
+t: eine Wende nehmen
+c: dar un giro de 180 grados — eine Kehrtwende machen | dar un giro a la estrategia — die Strategie ändern | dar un giro inesperado — eine unerwartete Wendung nehmen
+e: La empresa dio un giro a su estrategia y se centró en el mercado online.
+x: Das Unternehmen änderte seine Strategie und konzentrierte sich auf den Onlinemarkt.
+a: dio un giro
+u: Neutro. «Dar un giro de 180 grados» = cambio total.
+p: A veces hay que dar un giro a tiempo. | Insistir en lo que no funciona agota. | Pasar de tienda física a online salvó el negocio en un año. | Girar a tiempo.
+
+#857 dar en el clavo
+f: doy en el clavo, di en el clavo (irregular)
+m: acertar exactamente.
+t: den Nagel auf den Kopf treffen
+c: has dado en el clavo — du hast den Nagel auf den Kopf getroffen | dar en el clavo con — genau richtig liegen mit | dar de lleno en el clavo — voll ins Schwarze treffen
+e: Diste en el clavo: el problema no es el precio, sino la confianza.
+x: Du hast den Nagel auf den Kopf getroffen: Das Problem ist nicht der Preis, sondern das Vertrauen.
+a: Diste en el clavo
+u: Coloquial a neutro. Misma imagen que en alemán.
+p: Diga a la gente cuando da en el clavo. | El reconocimiento anima a pensar con claridad. | Elogiar el comentario preciso de la becaria la animó a participar más. | Celebrar el acierto.
+
+#858 ir al grano
+f: voy al grano, fui al grano (irregular, como ir)
+m: hablar directamente de lo importante, sin rodeos.
+t: zur Sache kommen
+c: vamos al grano — kommen wir zur Sache | ir directo al grano — direkt zur Sache kommen | sin ir al grano — um den heißen Brei herumreden
+e: Tenemos poco tiempo, así que voy al grano.
+x: Wir haben wenig Zeit, also komme ich gleich zur Sache.
+a: voy al grano
+u: Coloquial a neutro, muy frecuente. Contrario: «andarse por las ramas».
+p: Vaya al grano con gente ocupada. | Su atención es corta. | «Necesitamos su firma hoy» funcionó mejor que diez minutos de contexto. | Al grano.
+
+#859 ir de la mano
+f: va de la mano, fue de la mano (irregular)
+m: estar estrechamente unido o relacionado con otra cosa.
+t: Hand in Hand gehen
+c: ir de la mano de — Hand in Hand gehen mit | ir de la mano con — eng verbunden sein mit | ir siempre de la mano — immer zusammengehören
+e: La calidad y la puntualidad van de la mano.
+x: Qualität und Pünktlichkeit gehen Hand in Hand.
+a: van de la mano
+u: Neutro, figurado. Para conceptos estrechamente ligados.
+p: Responsabilidad y autonomía van de la mano. | Nadie responde de lo que no controla. | Dar al equipo libertad de decisión aumentó también su compromiso. | De la mano.
+
+#860 tomar en consideración
+f: tomo en consideración, tomé en consideración (regular)
+m: tener en cuenta algo al decidir.
+t: in Betracht ziehen
+c: tomar en consideración una propuesta — einen Vorschlag berücksichtigen | tomar en consideración todos los factores — alle Faktoren berücksichtigen | ser tomado en consideración — berücksichtigt werden
+e: Tomaremos en consideración su propuesta en la próxima reunión.
+x: Wir werden Ihren Vorschlag im nächsten Meeting berücksichtigen.
+a: Tomaremos en consideración
+u: Formal. Similar a «tener en cuenta», más oficial.
+p: Tome en consideración a quien hará el trabajo. | Ellos conocen los obstáculos reales. | Preguntar al equipo de almacén evitó un plan imposible. | Consideración a quien ejecuta.
+
+#861 tomar cartas en el asunto
+f: tomo cartas en el asunto, tomé cartas en el asunto (regular)
+m: intervenir para resolver un problema.
+t: sich einschalten
+c: la dirección tomó cartas en el asunto — die Leitung schaltete sich ein | decidir tomar cartas — beschließen einzugreifen | es hora de tomar cartas — es ist Zeit einzugreifen
+e: Tras varias quejas, la directora tomó cartas en el asunto.
+x: Nach mehreren Beschwerden schaltete sich die Direktorin ein.
+a: tomó cartas en el asunto
+u: Neutro, frecuente. Implica que una autoridad actúa.
+p: Tome cartas en el asunto antes de que escale. | Los conflictos crecen si nadie interviene. | Una reunión temprana resolvió lo que habría acabado en dimisión. | Intervenir a tiempo.
+
+#862 tomar la iniciativa
+f: tomo la iniciativa, tomé la iniciativa (regular)
+m: actuar primero, sin esperar a que otro lo pida.
+t: die Initiative ergreifen
+c: tomar la iniciativa en — die Initiative ergreifen bei | por iniciativa propia — aus eigener Initiative | falta de iniciativa — mangelnde Initiative
+e: Ella tomó la iniciativa y llamó al cliente antes de que se quejara.
+x: Sie ergriff die Initiative und rief den Kunden an, bevor er sich beschwerte.
+a: tomó la iniciativa
+u: Neutro, positivo. Muy valorado en entrevistas y evaluaciones.
+p: Tomar la iniciativa marca la diferencia. | Los jefes recuerdan a quien actúa. | La plantilla que escribió el nuevo empleado ahorró horas a todos. | Tome la iniciativa.
+
+#863 tomar las riendas
+f: tomo las riendas, tomé las riendas (regular)
+m: asumir el control y la dirección de algo.
+t: die Zügel in die Hand nehmen
+c: tomar las riendas del proyecto — die Leitung des Projekts übernehmen | tomar las riendas de su vida — sein Leben in die Hand nehmen | soltar las riendas — die Zügel aus der Hand geben
+e: Cuando el jefe enfermó, Marta tomó las riendas del equipo.
+x: Als der Chef krank wurde, übernahm Marta die Leitung des Teams.
+a: tomó las riendas
+u: Neutro, figurado. Imagen del jinete que controla el caballo.
+p: En una crisis, alguien debe tomar las riendas. | Sin dirección, cada uno va por su lado. | Una persona coordinando salvó el lanzamiento caótico. | Tomar las riendas.
+
+#864 sacar a relucir
+f: saco a relucir, saqué a relucir (regular, c→qu)
+m: mencionar algo, a menudo algo que estaba olvidado o que incomoda.
+t: zur Sprache bringen
+c: sacar a relucir un tema — ein Thema ansprechen | sacar a relucir viejos errores — alte Fehler aufwärmen | salió a relucir — kam zur Sprache
+e: En la reunión sacó a relucir el error del año pasado.
+x: Im Meeting brachte er den Fehler vom letzten Jahr zur Sprache.
+a: sacó a relucir
+u: Neutro, a veces con matiz negativo (sacar trapos sucios).
+p: No saque a relucir errores viejos sin motivo. | Hiere y no resuelve. | Centrarse en el problema actual cerró la discusión en minutos. | Mirar hacia delante.
+
+#865 sacar adelante
+f: saco adelante, saqué adelante (regular, c→qu)
+m: conseguir que algo salga bien a pesar de las dificultades.
+t: voranbringen, durchbringen
+c: sacar adelante un proyecto — ein Projekt durchbringen | sacar adelante a la familia — die Familie durchbringen | sacar adelante el negocio — das Geschäft am Laufen halten
+e: Con mucho esfuerzo, sacamos adelante el proyecto a tiempo.
+x: Mit viel Mühe haben wir das Projekt rechtzeitig durchgebracht.
+a: sacamos adelante
+u: Neutro, frecuente. Implica esfuerzo y dificultades superadas.
+p: Los proyectos difíciles se sacan adelante en equipo. | Nadie puede con todo solo. | Repartir tareas según fortalezas salvó un plazo imposible. | Juntos, adelante.
+
+#866 sacar conclusiones
+f: saco conclusiones, saqué conclusiones (regular, c→qu)
+m: deducir algo a partir de hechos o datos.
+t: Schlüsse ziehen
+c: sacar conclusiones precipitadas — voreilige Schlüsse ziehen | sacar conclusiones de — Schlüsse ziehen aus | no sacar conclusiones — keine Schlüsse ziehen
+e: No saquemos conclusiones antes de ver todos los datos.
+x: Lasst uns keine Schlüsse ziehen, bevor wir alle Daten gesehen haben.
+a: saquemos conclusiones
+u: Neutro. «Precipitadas» es su compañero típico.
+p: No saque conclusiones con un solo dato. | Un caso no es una tendencia. | Un cliente enfadado no significa que todos lo estén. | Datos antes que conclusiones.
+
+#867 sacar partido de
+f: saco partido de, saqué partido de (regular, c→qu)
+m: aprovechar algo para obtener un beneficio.
+t: Nutzen ziehen aus
+c: sacar partido de la experiencia — die Erfahrung nutzen | sacar el máximo partido — das Beste herausholen | sacar partido de una situación — aus einer Lage Nutzen ziehen
+e: Hay que sacar partido de la feria mientras los clientes nos recuerdan.
+x: Wir müssen die Messe nutzen, solange die Kunden sich an uns erinnern.
+a: sacar partido de
+u: Neutro, positivo. Sinónimo: «aprovechar».
+p: Saque partido de lo que ya tiene. | Lo existente es más barato que lo nuevo. | Un cliente fiel nos presentó a otros tres sin coste. | Saque partido.
+
+#868 salir adelante
+f: salgo adelante, salí adelante (irregular, como salir)
+m: superar una situación difícil y seguir avanzando.
+t: vorankommen, sich durchschlagen
+c: salir adelante con esfuerzo — sich mit Mühe durchschlagen | salir adelante sin ayuda — ohne Hilfe zurechtkommen | lograr salir adelante — es schaffen
+e: Tras la crisis, la empresa logró salir adelante sin despidos.
+x: Nach der Krise schaffte es das Unternehmen ohne Entlassungen weiter.
+a: salir adelante
+u: Neutro, emocional. Sujeto es quien supera: personas o empresas.
+p: Se sale adelante con constancia. | Los grandes cambios llegan poco a poco. | Treinta minutos diarios recuperaron el negocio en un año. | Paso a paso, adelante.
+
+#869 salir al paso de
+f: salgo al paso de, salí al paso de (irregular, como salir)
+m: responder rápidamente a una crítica o un rumor para frenarlo.
+t: (Kritik) entgegentreten
+c: salir al paso de las críticas — der Kritik entgegentreten | salir al paso de los rumores — Gerüchten entgegentreten | salir al paso de un problema — einem Problem zuvorkommen
+e: La empresa salió al paso de los rumores con un comunicado.
+x: Das Unternehmen trat den Gerüchten mit einer Mitteilung entgegen.
+a: salió al paso de
+u: Formal, periodístico. Implica rapidez y anticipación.
+p: Salga al paso de los rumores pronto. | El silencio se llena de especulación. | Un correo breve de la dirección calmó a toda la plantilla. | Responder a tiempo.
+
+#870 salir a la luz
+f: sale a la luz, salió a la luz (irregular)
+m: hacerse conocido algo que estaba oculto.
+t: ans Licht kommen
+c: salir a la luz pública — öffentlich werden | salieron a la luz los errores — die Fehler kamen ans Licht | sacar a la luz — ans Licht bringen
+e: Durante la auditoría salieron a la luz varios errores contables.
+x: Während der Prüfung kamen mehrere Buchungsfehler ans Licht.
+a: salieron a la luz
+u: Neutro. Sujeto es lo descubierto; «sacar a la luz» es la acción de descubrirlo.
+p: Los errores acaban saliendo a la luz. | Ocultar empeora el daño. | El error confesado se perdonó; el ocultado costó el puesto. | Mejor que salga de usted.
+
+#871 echar en falta
+f: echo en falta, eché en falta (regular)
+m: notar que falta algo o alguien y sentirlo.
+t: vermissen
+c: echar en falta a alguien — jemanden vermissen | echar en falta información — Informationen vermissen | se echa en falta — es fehlt
+e: En el informe echo en falta datos sobre los costes.
+x: Im Bericht vermisse ich Angaben zu den Kosten.
+a: echo en falta
+u: Neutro, frecuente en España. Sinónimo: «echar de menos», más emocional.
+p: Diga qué echa en falta en un trabajo. | La crítica concreta ayuda a mejorar. | «Echo en falta una conclusión» fue más útil que «no me convence». | Crítica concreta.

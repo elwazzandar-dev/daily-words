@@ -1,0 +1,516 @@
+#277 die Prämisse
+f: die Prämisse, die Prämissen
+m: eine Grundannahme, auf der ein Argument oder Plan aufbaut.
+t: premise
+c: unter der Prämisse, dass — on the premise that | eine falsche Prämisse — a false premise | die Prämisse prüfen — check the premise
+e: Der Plan beruht auf der Prämisse, dass die Zinsen niedrig bleiben.
+x: The plan is based on the premise that interest rates stay low.
+a: Prämisse
+u: Bildungssprache, Logik und Strategie. Formeller als „Annahme“; „unter der Prämisse“ ist eine feste Wendung.
+p: Jeder Plan steht und fällt mit seiner Prämisse. | Ist die Annahme falsch, ist der ganze Plan falsch. | Wer mit stabilen Energiepreisen rechnet, erlebt im Winter eine böse Überraschung. | Prämissen zuerst prüfen.
+
+#278 die Grundannahme
+f: die Grundannahme, die Grundannahmen
+m: die grundlegende Vorstellung, die man als wahr voraussetzt, oft ohne darüber nachzudenken.
+t: basic assumption
+c: eine stillschweigende Grundannahme — an unspoken assumption | Grundannahmen hinterfragen — question basic assumptions | auf einer Grundannahme beruhen — rest on an assumption
+e: Unsere Grundannahme war, dass Kunden lieber online bestellen.
+x: Our basic assumption was that customers prefer to order online.
+a: Grundannahme
+u: Neutral bis formell. Fast gleich wie „Prämisse“, aber alltagsnäher und oft unbewusst.
+p: Scheitert ein Projekt, liegt es oft an einer Grundannahme. | Niemand hat sie je überprüft. | Alle dachten, die Senioren wollten keine App, bis sie die eifrigsten Nutzer wurden. | Grundannahmen gehören auf den Tisch.
+
+#279 das Fundament
+f: das Fundament, die Fundamente
+m: die feste Grundlage, auf der etwas aufgebaut ist, wie bei einem Haus.
+t: foundation
+c: ein solides Fundament — a solid foundation | das Fundament legen — lay the foundation | auf einem Fundament aufbauen — build on a foundation
+e: Vertrauen ist das Fundament jeder langen Kundenbeziehung.
+x: Trust is the foundation of every long customer relationship.
+a: Fundament
+u: Neutral, bildhaft. Stärker und konkreter als „Basis“; im Bau wörtlich, im Beruf übertragen.
+p: Ohne Fundament hält keine Strategie. | Bei Druck bricht zuerst, was nicht verankert ist. | Ein Team ohne klare Rollen zerfällt beim ersten Großauftrag. | Erst das Fundament, dann die Etagen.
+
+#280 der Eckpfeiler
+f: der Eckpfeiler, die Eckpfeiler
+m: ein besonders wichtiger Bestandteil, der das Ganze trägt, wie ein Pfeiler an der Ecke.
+t: cornerstone, pillar
+c: ein Eckpfeiler der Strategie — a cornerstone of the strategy | zentraler Eckpfeiler — central pillar | die drei Eckpfeiler — the three pillars
+e: Guter Service ist ein Eckpfeiler unseres Geschäftsmodells.
+x: Good service is a cornerstone of our business model.
+a: Eckpfeiler
+u: Gehoben, Präsentationen und Strategiepapiere. Ähnlich wie „Säule“; betont tragende Bedeutung.
+p: Jede Strategie braucht wenige klare Eckpfeiler. | Zu viele Prioritäten heißen keine Priorität. | Drei Eckpfeiler passen auf eine Folie, zehn auf keine. | Weniger Eckpfeiler, mehr Klarheit.
+
+#281 die Kernaussage
+f: die Kernaussage, die Kernaussagen
+m: der wichtigste Gedanke, den ein Text oder Vortrag vermitteln will.
+t: key message, core statement
+c: die zentrale Kernaussage — the central message | auf die Kernaussage reduzieren — reduce to the key message | eine klare Kernaussage — a clear key message
+e: Die Kernaussage Ihrer Präsentation sollte in einen Satz passen.
+x: The key message of your presentation should fit into one sentence.
+a: Kernaussage
+u: Neutral, Präsentations- und Textarbeit. Konkreter als „Inhalt“: der eine Satz, der bleiben soll.
+p: Jede Präsentation braucht eine Kernaussage. | Zuhörer behalten nur einen Gedanken. | Nach zwanzig Folien erinnert sich der Chef an genau eine Zahl. | Also: eine Kernaussage, klar gesagt.
+
+#282 die Quintessenz
+f: die Quintessenz, die Quintessenzen
+m: das Wesentliche, der eigentliche Kern einer Sache in wenigen Worten.
+t: quintessence, gist
+c: die Quintessenz des Gesprächs — the gist of the conversation | als Quintessenz — in essence | die Quintessenz ziehen — distil the essence
+e: Die Quintessenz des Workshops: Wir brauchen weniger Meetings und klarere Ziele.
+x: The gist of the workshop: we need fewer meetings and clearer goals.
+a: Quintessenz
+u: Gehoben, bildungssprachlich. Wirkt eleganter als „das Wichtigste“; gut für Zusammenfassungen.
+p: Am Ende zählt die Quintessenz. | Details vergisst man, den Kern nicht. | Aus zwei Stunden Diskussion blieb ein Satz: Kunden wollen schneller Antworten. | Die Quintessenz gehört an den Schluss.
+
+#283 der Kernpunkt
+f: der Kernpunkt, die Kernpunkte
+m: der wichtigste Punkt in einer Diskussion oder einem Problem.
+t: crux, key point
+c: der Kernpunkt der Debatte — the crux of the debate | auf den Kernpunkt kommen — get to the key point | zwei Kernpunkte — two key points
+e: Der Kernpunkt ist nicht der Preis, sondern die Lieferzeit.
+x: The crux is not the price but the delivery time.
+a: Kernpunkt
+u: Neutral. Ähnlich wie „Kernaussage“, aber für Diskussionen und Probleme statt Texte.
+p: In Verhandlungen sollte man den Kernpunkt früh benennen. | Sonst diskutiert man stundenlang Nebensachen. | Der Kunde stritt über Rabatte, doch eigentlich fürchtete er den Liefertermin. | Den Kernpunkt finden, dann lösen.
+
+#284 der Knackpunkt
+f: der Knackpunkt, die Knackpunkte
+m: die schwierigste Stelle, an der sich entscheidet, ob etwas gelingt.
+t: sticking point, crux
+c: der eigentliche Knackpunkt — the real sticking point | der Knackpunkt ist — the crux is | ein Knackpunkt bleiben — remain a sticking point
+e: Der Knackpunkt bei diesem Projekt ist die Datenmigration.
+x: The sticking point in this project is the data migration.
+a: Knackpunkt
+u: Umgangssprachlich bis neutral, sehr lebendig. Lockerer als „Kernpunkt“; betont das Problem.
+p: Jedes Projekt hat einen Knackpunkt. | Dort entscheidet sich Erfolg oder Verzögerung. | Die Software war fertig, aber die alten Kundendaten passten nicht ins neue Format. | Knackpunkte zuerst angehen.
+
+#285 die Tragweite
+f: die Tragweite, kein Plural
+m: wie weit die Folgen einer Entscheidung oder eines Ereignisses reichen.
+t: scope, implications, significance
+c: von großer Tragweite — of great significance | die Tragweite erkennen — grasp the implications | die volle Tragweite — the full implications
+e: Viele haben die Tragweite der neuen Datenschutzregeln unterschätzt.
+x: Many underestimated the implications of the new data protection rules.
+a: Tragweite
+u: Gehoben. Bild: wie weit ein Schuss trägt. Bezieht sich auf Folgen, nicht auf Größe.
+p: Vor großen Entscheidungen muss man die Tragweite kennen. | Manche Folgen zeigen sich erst Jahre später. | Ein billiger Lieferant spart heute Geld und kostet morgen den Ruf. | Erst die Tragweite, dann das Ja.
+
+#286 das Ausmaß
+f: das Ausmaß, die Ausmaße
+m: wie groß, stark oder weit etwas tatsächlich ist.
+t: extent, scale
+c: das ganze Ausmaß — the full extent | in diesem Ausmaß — to this extent | ungeahnte Ausmaße — unforeseen proportions
+e: Das Ausmaß des Schadens wurde erst nach dem Wochenende klar.
+x: The extent of the damage only became clear after the weekend.
+a: Ausmaß
+u: Neutral, oft bei Schäden und Problemen. „Tragweite“ meint Folgen, „Ausmaß“ die Größe selbst.
+p: Bei Problemen sollte man das Ausmaß schnell klären. | Erst dann kann man richtig reagieren. | Ein Serverausfall von fünf Minuten ist ärgerlich, einer von fünf Stunden eine Krise. | Ausmaß kennen, Antwort anpassen.
+
+#287 die Größenordnung
+f: die Größenordnung, die Größenordnungen
+m: der ungefähre Bereich, in dem eine Zahl oder Menge liegt.
+t: order of magnitude, ballpark
+c: in einer Größenordnung von — in the region of | eine andere Größenordnung — a different order of magnitude | grobe Größenordnung — rough ballpark
+e: Die Kosten liegen in einer Größenordnung von etwa 50.000 Euro.
+x: The costs are in the region of about 50,000 euros.
+a: Größenordnung
+u: Neutral, nützlich bei Schätzungen. Vorsichtiger als eine genaue Zahl; zeigt, dass es ungefähr ist.
+p: Früh im Projekt reicht eine Größenordnung. | Genaue Zahlen gibt es noch nicht. | „Eher 50.000 als 500.000“ hilft dem Chef mehr als Schweigen. | Größenordnung zuerst, Details später.
+
+#288 die Bandbreite
+f: die Bandbreite, die Bandbreiten
+m: die Spanne zwischen dem Kleinsten und Größten; auch die Vielfalt von etwas.
+t: range, spectrum
+c: eine große Bandbreite — a wide range | die ganze Bandbreite — the whole spectrum | Bandbreite an Aufgaben — range of tasks
+e: Die Stelle bietet eine große Bandbreite an Aufgaben.
+x: The position offers a wide range of tasks.
+a: Bandbreite
+u: Neutral, aus der Technik übernommen. Klingt professioneller als „viele verschiedene“.
+p: Gute Teams decken eine Bandbreite an Fähigkeiten ab. | Ein Problem hat selten nur eine Seite. | Die Designerin sah, was der Entwickler übersah, und umgekehrt. | Bandbreite macht stark.
+
+#289 die Fülle
+f: die Fülle, kein Plural
+m: eine sehr große, reiche Menge von etwas.
+t: abundance, wealth
+c: eine Fülle von Ideen — a wealth of ideas | in Hülle und Fülle — in abundance | die Fülle an Informationen — the abundance of information
+e: Nach dem Workshop hatten wir eine Fülle von Ideen, aber keinen Plan.
+x: After the workshop we had a wealth of ideas but no plan.
+a: Fülle
+u: Gehoben und positiv. „In Hülle und Fülle“ ist umgangssprachlich: mehr als genug.
+p: Eine Fülle an Ideen ist nur der Anfang. | Ohne Auswahl wird nichts umgesetzt. | Zwanzig Vorschläge an der Wand, drei Klebepunkte pro Person, fertig ist die Priorität. | Aus Fülle wird Fokus.
+
+#290 der Überschuss
+f: der Überschuss, die Überschüsse
+m: die Menge, die über das Nötige hinausgeht; im Geld: mehr Einnahmen als Ausgaben.
+t: surplus, excess
+c: einen Überschuss erzielen — generate a surplus | Überschuss an Personal — surplus of staff | im Überschuss — in surplus
+e: Im letzten Quartal haben wir einen kleinen Überschuss erwirtschaftet.
+x: Last quarter we generated a small surplus.
+a: Überschuss
+u: Neutral, Finanz- und Wirtschaftssprache. Gegenteil: „Defizit“; nicht ganz gleich wie „Gewinn“ (Unternehmen).
+p: Einen Überschuss sollte man klug einsetzen. | Gute Jahre bezahlen schlechte Jahre. | Die Rücklage aus dem starken Sommer rettete uns im ruhigen Winter. | Überschuss heute, Sicherheit morgen.
+
+#291 der Engpass
+f: der Engpass, die Engpässe
+m: eine Stelle, an der zu wenig da ist, sodass alles stockt; Mangel.
+t: bottleneck, shortage
+c: personeller Engpass — staff shortage | einen Engpass beseitigen — remove a bottleneck | Lieferengpass — supply shortage
+e: Die Freigabe durch die Rechtsabteilung ist unser größter Engpass.
+x: Approval by the legal department is our biggest bottleneck.
+a: Engpass
+u: Neutral, sehr häufig im Beruf. Bild: eine enge Stelle, durch die alles durch muss.
+p: Wer schneller werden will, muss den Engpass finden. | Die langsamste Stelle bestimmt das Tempo. | Fünf Entwickler nützen nichts, wenn eine Person alles freigeben muss. | Engpass lösen, Tempo gewinnen.
+
+#292 das Defizit
+f: das Defizit, die Defizite
+m: ein Fehlbetrag; allgemein: etwas, das fehlt oder zu schwach ist.
+t: deficit, shortfall
+c: ein Defizit ausgleichen — make up a deficit | ein Defizit von — a deficit of | Defizite aufarbeiten — work on shortcomings
+e: Das Projekt schloss mit einem Defizit von 20.000 Euro ab.
+x: The project closed with a deficit of 20,000 euros.
+a: Defizit
+u: Formell. Im Geld Gegenteil von „Überschuss“; im Personalgespräch höflicher als „Schwäche“.
+p: Ein Defizit sollte man offen ansprechen. | Versteckte Lücken werden größer. | Wer das fehlende Budget im März meldet, bekommt Hilfe, im Dezember nur Ärger. | Früh benannt, leichter gelöst.
+
+#293 die Diskrepanz
+f: die Diskrepanz, die Diskrepanzen
+m: ein auffälliger Unterschied zwischen zwei Dingen, die eigentlich übereinstimmen sollten.
+t: discrepancy, gap
+c: eine Diskrepanz zwischen — a discrepancy between | erhebliche Diskrepanz — considerable discrepancy | eine Diskrepanz aufklären — resolve a discrepancy
+e: Es gibt eine Diskrepanz zwischen den Zahlen im Bericht und im System.
+x: There is a discrepancy between the figures in the report and in the system.
+a: Diskrepanz
+u: Bildungssprache, Analyse und Controlling. Präziser als „Unterschied“: etwas passt nicht, obwohl es sollte.
+p: Eine Diskrepanz in den Zahlen ist ein Warnsignal. | Dahinter steckt oft ein Fehler im Prozess. | Zwei Lagerstände für dasselbe Produkt bedeuten: irgendwo wird falsch gebucht. | Diskrepanzen sofort klären.
+
+#294 die Ungereimtheit
+f: die Ungereimtheit, die Ungereimtheiten
+m: etwas, das nicht zusammenpasst und darum Zweifel weckt.
+t: inconsistency, discrepancy
+c: Ungereimtheiten aufdecken — uncover inconsistencies | kleinere Ungereimtheiten — minor inconsistencies | auf Ungereimtheiten stoßen — come across inconsistencies
+e: Bei der Prüfung fielen einige Ungereimtheiten in den Reisekosten auf.
+x: During the audit some inconsistencies in the travel expenses were noticed.
+a: Ungereimtheiten
+u: Neutral bis gehoben, meist im Plural. Weicher als „Fehler“; deutet Zweifel an, ohne zu beschuldigen.
+p: Kleine Ungereimtheiten sollte man nicht ignorieren. | Oft sind sie der Faden zu einem größeren Problem. | Ein Hotel an einem Sonntag ohne Termin führte zur Entdeckung doppelter Abrechnungen. | Ungereimtheiten verdienen Fragen.
+
+#295 das Paradoxon
+f: das Paradoxon, die Paradoxa
+m: etwas, das in sich widersprüchlich wirkt, aber trotzdem stimmt.
+t: paradox
+c: ein scheinbares Paradoxon — an apparent paradox | das Paradoxon der Wahl — the paradox of choice | ein klassisches Paradoxon — a classic paradox
+e: Es ist ein Paradoxon: Je mehr Optionen wir anbieten, desto weniger kaufen die Kunden.
+x: It's a paradox: the more options we offer, the less customers buy.
+a: Paradoxon
+u: Bildungssprache. Adjektiv „paradox“. Stärker als „Widerspruch“, weil beide Seiten wahr sind.
+p: Manche Paradoxa erklären menschliches Verhalten. | Unser Gehirn mag keine schwierigen Entscheidungen. | Bei 30 Marmeladensorten kaufen weniger Menschen als bei sechs. | Weniger Auswahl kann mehr verkaufen.
+
+#296 der Zwiespalt
+f: der Zwiespalt, die Zwiespalte
+m: ein innerer Konflikt zwischen zwei Wünschen oder Pflichten.
+t: inner conflict, dilemma
+c: in einem Zwiespalt stecken — be torn | innerer Zwiespalt — inner conflict | ein moralischer Zwiespalt — a moral dilemma
+e: Sie steckt in einem Zwiespalt zwischen Karriere und Familie.
+x: She is torn between career and family.
+a: Zwiespalt
+u: Gehoben und persönlich. Innerer als „Dilemma“; Adjektiv „zwiespältig“ (mixed feelings).
+p: Viele Führungskräfte kennen diesen Zwiespalt. | Sie wollen nah am Team und trotzdem objektiv sein. | Wer einen Freund aus dem Team bewerten muss, spürt das sofort. | Den Zwiespalt offen ansprechen hilft.
+
+#297 die Zwickmühle
+f: die Zwickmühle, die Zwickmühlen
+m: eine Lage, in der jede Entscheidung Nachteile hat.
+t: predicament, catch-22
+c: in einer Zwickmühle stecken — be in a predicament | aus der Zwickmühle — out of the bind | eine echte Zwickmühle — a real catch-22
+e: Wir stecken in einer Zwickmühle: Ohne Erfahrung keine Aufträge, ohne Aufträge keine Erfahrung.
+x: We're in a catch-22: no contracts without experience, no experience without contracts.
+a: Zwickmühle
+u: Umgangssprachlich bis neutral, bildhaft (aus dem Mühlespiel). Lockerer als „Dilemma“.
+p: Aus einer Zwickmühle hilft oft ein dritter Weg. | Beide Seiten zu wählen ist selten nötig. | Ein Gratis-Pilotprojekt brachte Erfahrung und den ersten zahlenden Kunden. | Kreativ aus der Zwickmühle.
+
+#298 die Hürde
+f: die Hürde, die Hürden
+m: ein Hindernis, das man überwinden muss, um weiterzukommen.
+t: hurdle, obstacle
+c: eine Hürde nehmen — clear a hurdle | bürokratische Hürden — bureaucratic hurdles | die letzte Hürde — the final hurdle
+e: Die Finanzierung war die letzte große Hürde vor dem Start.
+x: Financing was the last big hurdle before the launch.
+a: Hürde
+u: Neutral, bildhaft aus dem Sport. „Eine Hürde nehmen“ klingt positiver als „ein Problem lösen“.
+p: Jede neue Hürde ist ein Zeichen von Fortschritt. | Man stößt nur auf Hürden, wenn man läuft. | Die Genehmigung kam spät, aber sie kam, weil das Projekt schon weit war. | Hürde für Hürde ans Ziel.
+
+#299 das Hemmnis
+f: das Hemmnis, die Hemmnisse
+m: etwas, das eine Entwicklung bremst oder behindert.
+t: obstacle, impediment
+c: ein Hemmnis beseitigen — remove an obstacle | bürokratische Hemmnisse — bureaucratic obstacles | ein großes Hemmnis — a major impediment
+e: Die langsame Internetverbindung ist ein echtes Hemmnis für das Homeoffice.
+x: The slow internet connection is a real obstacle to working from home.
+a: Hemmnis
+u: Formell, Behörden- und Wirtschaftssprache. Abstrakter als „Hürde“; bremst eher, als dass es stoppt.
+p: Kleine Hemmnisse kosten mehr, als man denkt. | Sie bremsen jeden Tag ein bisschen. | Zwei Minuten Login, zehnmal am Tag, sind über ein Jahr mehrere Arbeitstage. | Hemmnisse lohnen sich zu beseitigen.
+
+#300 der Stolperstein
+f: der Stolperstein, die Stolpersteine
+m: eine unerwartete kleine Schwierigkeit, über die man leicht fällt.
+t: stumbling block, pitfall
+c: ein möglicher Stolperstein — a potential stumbling block | Stolpersteine aus dem Weg räumen — clear away stumbling blocks | zum Stolperstein werden — become a stumbling block
+e: Der größte Stolperstein war die unklare Zuständigkeit.
+x: The biggest stumbling block was the unclear responsibility.
+a: Stolperstein
+u: Neutral, bildhaft. Kleiner und unerwarteter als „Hürde“. Auch Name der Gedenksteine für NS-Opfer.
+p: Stolpersteine sieht man am besten vorher. | Hinterher ist man schon gefallen. | Eine Checkliste aus dem letzten Projekt zeigt, wo es geklemmt hat. | Vorher hinschauen, nicht stolpern.
+
+#301 der Fallstrick
+f: der Fallstrick, die Fallstricke
+m: eine versteckte Gefahr, die man leicht übersieht und die einem schadet.
+t: pitfall, trap
+c: rechtliche Fallstricke — legal pitfalls | Fallstricke vermeiden — avoid pitfalls | ein typischer Fallstrick — a typical pitfall
+e: Im Kleingedruckten des Vertrags lauern einige Fallstricke.
+x: There are a few pitfalls lurking in the small print of the contract.
+a: Fallstricke
+u: Neutral bis gehoben, oft im Plural. Versteckter als „Stolperstein“; man wird hineingelockt.
+p: Verträge haben oft versteckte Fallstricke. | Was klein gedruckt ist, wird selten gelesen. | Die automatische Verlängerung um drei Jahre stand auf Seite elf. | Fallstricke findet, wer liest.
+
+#302 der Rückschlag
+f: der Rückschlag, die Rückschläge
+m: eine plötzliche Verschlechterung, nachdem es gut voranging.
+t: setback
+c: einen Rückschlag erleiden — suffer a setback | ein herber Rückschlag — a severe setback | sich von einem Rückschlag erholen — recover from a setback
+e: Der Verlust des Großkunden war ein herber Rückschlag für das Team.
+x: Losing the major client was a severe setback for the team.
+a: Rückschlag
+u: Neutral. Ein Rückschlag ist vorübergehend; ein „Fehlschlag“ bedeutet, dass etwas gescheitert ist.
+p: Rückschläge gehören zu jedem Wachstum. | Wer nichts wagt, erlebt auch keine. | Das erste Produkt floppte, das zweite trug die Firma zehn Jahre. | Ein Rückschlag ist kein Ende.
+
+#303 der Fehlschlag
+f: der Fehlschlag, die Fehlschläge
+m: ein Versuch oder Vorhaben, das nicht gelungen ist.
+t: failure
+c: ein völliger Fehlschlag — a complete failure | sich als Fehlschlag erweisen — turn out to be a failure | aus Fehlschlägen lernen — learn from failures
+e: Die Werbeaktion war ein Fehlschlag, aber wir haben viel gelernt.
+x: The promotion was a failure, but we learned a lot.
+a: Fehlschlag
+u: Neutral. Endgültiger als „Rückschlag“; sachlicher als „Pleite“ oder „Flop“.
+p: Ein Fehlschlag ist teuer, wenn man nichts daraus lernt. | Dann zahlt man zweimal. | Nach der gescheiterten Kampagne fragten wir zehn Kunden und fanden den wahren Grund. | Fehlschläge sind Lehrgeld.
+
+#304 der Trugschluss
+f: der Trugschluss, die Trugschlüsse
+m: eine Schlussfolgerung, die richtig wirkt, aber falsch ist.
+t: fallacy, false conclusion
+c: einem Trugschluss erliegen — fall prey to a fallacy | ein gefährlicher Trugschluss — a dangerous fallacy | es ist ein Trugschluss zu glauben — it is a fallacy to believe
+e: Es ist ein Trugschluss zu glauben, dass mehr Stunden mehr Ergebnis bringen.
+x: It is a fallacy to believe that more hours bring more results.
+a: Trugschluss
+u: Gehoben, sehr nützlich in Diskussionen. Präziser als „Irrtum“: der Denkfehler steckt in der Logik.
+p: Viele Arbeitsgewohnheiten beruhen auf einem Trugschluss. | Anwesenheit wird mit Leistung verwechselt. | Wer bis 21 Uhr bleibt, macht nach 18 Uhr oft mehr Fehler als Fortschritt. | Den Trugschluss erkennen, klüger arbeiten.
+
+#305 die Fehleinschätzung
+f: die Fehleinschätzung, die Fehleinschätzungen
+m: eine falsche Beurteilung einer Lage, einer Person oder eines Risikos.
+t: misjudgement
+c: eine folgenschwere Fehleinschätzung — a serious misjudgement | auf einer Fehleinschätzung beruhen — be based on a misjudgement | eine Fehleinschätzung einräumen — admit a misjudgement
+e: Der Lieferengpass beruhte auf einer Fehleinschätzung der Nachfrage.
+x: The supply shortage was based on a misjudgement of demand.
+a: Fehleinschätzung
+u: Neutral bis formell. Sachlicher und weniger persönlich als „Fehler“; gut für Berichte.
+p: Eine Fehleinschätzung zuzugeben ist professionell. | Nur so wird die nächste Schätzung besser. | Wir rechneten mit 100 Bestellungen, es kamen 1.000, nächstes Mal planen wir Puffer ein. | Fehleinschätzungen sind Daten.
+
+#306 das Versäumnis
+f: das Versäumnis, die Versäumnisse
+m: etwas, das man hätte tun müssen, aber nicht getan hat.
+t: omission, failure, oversight
+c: ein schweres Versäumnis — a serious omission | Versäumnisse aufarbeiten — address past failures | durch ein Versäumnis — through an oversight
+e: Dass niemand den Kunden informiert hat, war ein klares Versäumnis.
+x: The fact that no one informed the client was a clear failure.
+a: Versäumnis
+u: Formell. Betont das Nicht-Handeln; „Fehler“ kann auch falsches Handeln sein.
+p: Die meisten Krisen beginnen mit einem Versäumnis. | Eine kleine Unterlassung wächst unbemerkt. | Eine vergessene Vertragsverlängerung kostete uns den besten Kunden. | Kleine Pflichten nicht versäumen.
+
+#307 die Nachlässigkeit
+f: die Nachlässigkeit, die Nachlässigkeiten
+m: fehlende Sorgfalt, weil man unaufmerksam oder bequem ist.
+t: negligence, carelessness
+c: aus Nachlässigkeit — through carelessness | grobe Nachlässigkeit — gross negligence | eine kleine Nachlässigkeit — a small lapse
+e: Durch eine kleine Nachlässigkeit wurde die falsche Version an den Kunden geschickt.
+x: Through a small lapse the wrong version was sent to the client.
+a: Nachlässigkeit
+u: Neutral bis formell, Vorwurf. Juristisch heißt es „Fahrlässigkeit“; „Schlamperei“ ist umgangssprachlich.
+p: Nachlässigkeit kostet mehr als Sorgfalt. | Fehler zu beheben dauert länger, als sie zu vermeiden. | Eine falsche Preisliste im Angebot führte zu zwei Wochen Nachverhandlung. | Sorgfalt spart Zeit.
+
+#308 die Sorgfalt
+f: die Sorgfalt, kein Plural
+m: genaues, aufmerksames Arbeiten, bei dem man Fehler vermeiden will.
+t: care, diligence
+c: mit großer Sorgfalt — with great care | die gebotene Sorgfalt — due diligence | Sorgfalt walten lassen — exercise care
+e: Diese Daten müssen mit besonderer Sorgfalt geprüft werden.
+x: This data must be checked with particular care.
+a: Sorgfalt
+u: Neutral bis formell. Adjektiv „sorgfältig“. Weniger extrem als „Akribie“.
+p: Bei Kundendaten ist Sorgfalt Pflicht. | Ein Fehler kann Vertrauen und Geld kosten. | Eine falsch adressierte E-Mail mit Gehaltslisten ist ein Albtraum. | Sorgfalt schützt alle.
+
+#309 die Gründlichkeit
+f: die Gründlichkeit, kein Plural
+m: die Eigenschaft, etwas vollständig und bis ins Detail zu erledigen.
+t: thoroughness
+c: mit deutscher Gründlichkeit — with German thoroughness | auf Gründlichkeit achten — pay attention to thoroughness | Gründlichkeit vor Schnelligkeit — thoroughness before speed
+e: Ihre Gründlichkeit hat uns vor einem teuren Fehler bewahrt.
+x: Her thoroughness saved us from a costly mistake.
+a: Gründlichkeit
+u: Neutral, meist positiv. Betont Vollständigkeit; „Sorgfalt“ betont Vorsicht.
+p: Gründlichkeit zahlt sich am Ende aus. | Halbe Arbeit muss man doppelt machen. | Wer den Test zu Ende fährt, findet den Fehler vor dem Kunden. | Gründlich ist schneller.
+
+#310 die Akribie
+f: die Akribie, kein Plural
+m: äußerste Genauigkeit und Sorgfalt bis ins kleinste Detail.
+t: meticulousness
+c: mit Akribie — meticulously | wissenschaftliche Akribie — scholarly precision | fast pedantische Akribie — almost pedantic meticulousness
+e: Mit großer Akribie hat er jede Zahl im Bericht überprüft.
+x: He checked every figure in the report with great meticulousness.
+a: Akribie
+u: Bildungssprache. Stärker als „Sorgfalt“; Adjektiv „akribisch“. Kann leicht übertrieben wirken.
+p: Akribie lohnt sich bei wichtigen Details. | Ein einziger Fehler kann alles entwerten. | Bei einer Ausschreibung reicht eine fehlende Unterschrift für die Absage. | Wo es zählt, akribisch sein.
+
+#311 die Präzision
+f: die Präzision, kein Plural
+m: große Genauigkeit, sodass nichts zu viel und nichts zu wenig ist.
+t: precision
+c: mit hoher Präzision — with high precision | sprachliche Präzision — linguistic precision | Präzision verlangen — demand precision
+e: In Verträgen ist sprachliche Präzision wichtiger als schöner Stil.
+x: In contracts linguistic precision matters more than beautiful style.
+a: Präzision
+u: Neutral, Technik und Sprache. Adjektiv „präzise“; das Verb dazu ist „präzisieren“.
+p: Präzision in der Sprache verhindert Streit. | Unklare Worte lassen Raum für Deutung. | „Zeitnah“ kann zwei Tage oder zwei Monate heißen, „bis 15. März“ nicht. | Präzise schreiben, ruhig schlafen.
+
+#312 die Beharrlichkeit
+f: die Beharrlichkeit, kein Plural
+m: die Fähigkeit, trotz Schwierigkeiten lange an einem Ziel dranzubleiben.
+t: perseverance, persistence
+c: mit Beharrlichkeit — with perseverance | durch Beharrlichkeit — through persistence | Beharrlichkeit zahlt sich aus — persistence pays off
+e: Erst durch ihre Beharrlichkeit bekamen wir einen Termin beim Vorstand.
+x: Only through her persistence did we get a meeting with the board.
+a: Beharrlichkeit
+u: Positiv, gehoben. Weniger negativ als „Hartnäckigkeit“, die auch stur klingen kann.
+p: Im Vertrieb entscheidet oft Beharrlichkeit. | Die meisten Abschlüsse kommen erst nach mehreren Kontakten. | Der fünfte Anruf brachte den Auftrag, den vier Kollegen aufgegeben hatten. | Beharrlichkeit schlägt Talent.
+
+#313 das Durchhaltevermögen
+f: das Durchhaltevermögen, kein Plural
+m: die Kraft, eine lange oder anstrengende Aufgabe bis zum Ende zu schaffen.
+t: stamina, staying power
+c: großes Durchhaltevermögen — great staying power | Durchhaltevermögen beweisen — show stamina | es braucht Durchhaltevermögen — it takes stamina
+e: Ein Studium neben dem Job erfordert viel Durchhaltevermögen.
+x: Studying alongside a job requires a lot of stamina.
+a: Durchhaltevermögen
+u: Neutral. Betont Ausdauer über Zeit; „Beharrlichkeit“ betont das Nicht-Aufgeben eines Ziels.
+p: Große Projekte brauchen Durchhaltevermögen. | Die Begeisterung des Anfangs verfliegt schnell. | Im dritten Monat zeigt sich, wer noch jeden Freitag die Zahlen pflegt. | Ausdauer bringt das Projekt nach Hause.
+
+#314 die Tatkraft
+f: die Tatkraft, kein Plural
+m: die Energie und der Wille, Dinge wirklich anzupacken und umzusetzen.
+t: drive, energy
+c: voller Tatkraft — full of energy | Tatkraft beweisen — show drive | mit neuer Tatkraft — with renewed energy
+e: Mit ihrer Tatkraft hat die neue Leiterin das Team schnell mitgerissen.
+x: With her drive the new head quickly carried the team along.
+a: Tatkraft
+u: Gehoben, positiv. Adjektiv „tatkräftig“ („tatkräftige Unterstützung“ ist sehr häufig).
+p: Ideen gibt es viele, Tatkraft ist selten. | Umsetzung entscheidet über Erfolg. | Sie redete nicht lange, sondern stellte am Montag den neuen Ablauf einfach auf. | Tatkraft verwandelt Pläne in Ergebnisse.
+
+#315 die Eigeninitiative
+f: die Eigeninitiative, kein Plural
+m: die Bereitschaft, selbst aktiv zu werden, ohne dass jemand es verlangt.
+t: initiative, self-motivation
+c: Eigeninitiative zeigen — show initiative | aus Eigeninitiative — on one's own initiative | Eigeninitiative fördern — encourage initiative
+e: Aus Eigeninitiative hat er eine Checkliste für neue Kollegen geschrieben.
+x: On his own initiative he wrote a checklist for new colleagues.
+a: Eigeninitiative
+u: Neutral, sehr häufig in Stellenanzeigen und Zeugnissen. Konkreter als „Engagement“.
+p: Eigeninitiative fällt Vorgesetzten auf. | Sie zeigt, dass man mitdenkt. | Eine kleine Vorlage, die allen Zeit spart, bleibt länger im Gedächtnis als Überstunden. | Selbst anfangen lohnt sich.
+
+#316 die Hingabe
+f: die Hingabe, kein Plural
+m: völliger Einsatz und tiefe innere Verbundenheit mit einer Aufgabe.
+t: dedication, devotion
+c: mit Hingabe — with dedication | voller Hingabe — full of devotion | Hingabe an den Beruf — dedication to the profession
+e: Sie pflegt die Kundenbeziehungen mit echter Hingabe.
+x: She looks after the client relationships with real dedication.
+a: Hingabe
+u: Gehoben, emotional. Stärker als „Engagement“; klingt nach Leidenschaft.
+p: Hingabe spüren Kunden sofort. | Menschen merken, ob jemand nur abarbeitet. | Der Handwerker, der nach getaner Arbeit noch den Boden fegt, wird weiterempfohlen. | Hingabe ist die beste Werbung.
+
+#317 die Zielsetzung
+f: die Zielsetzung, die Zielsetzungen
+m: das Festlegen eines Ziels; auch das Ziel selbst.
+t: objective, goal setting
+c: klare Zielsetzung — clear objective | die Zielsetzung des Projekts — the project's objective | ehrgeizige Zielsetzung — ambitious goal
+e: Ohne klare Zielsetzung wird das Meeting nur Zeit kosten.
+x: Without a clear objective the meeting will only waste time.
+a: Zielsetzung
+u: Formell, Management. Etwas förmlicher als „Ziel“; betont den Vorgang des Festlegens.
+p: Jedes Meeting braucht eine Zielsetzung. | Sonst redet man ohne Ergebnis. | „Heute entscheiden wir den Lieferanten“ macht aus einer Stunde zwanzig Minuten. | Ziel zuerst, dann reden.
+
+#318 das Vorhaben
+f: das Vorhaben, die Vorhaben
+m: etwas, das man plant und tun will.
+t: plan, project, undertaking
+c: ein Vorhaben umsetzen — carry out a plan | ein ehrgeiziges Vorhaben — an ambitious project | von seinem Vorhaben abrücken — abandon one's plan
+e: Für dieses Vorhaben brauchen wir die Zustimmung der Geschäftsleitung.
+x: For this project we need the approval of management.
+a: Vorhaben
+u: Neutral bis formell. Allgemeiner als „Projekt“; passt auch für private Pläne.
+p: Große Vorhaben sollte man in Etappen teilen. | Ein ganzer Berg schreckt ab, ein Weg nicht. | Statt „Wir digitalisieren alles“ beginnt man mit der Rechnungsstellung. | Ein Schritt macht ein Vorhaben real.
+
+#319 das Unterfangen
+f: das Unterfangen, die Unterfangen
+m: ein schwieriges oder riskantes Vorhaben.
+t: undertaking, venture
+c: ein schwieriges Unterfangen — a difficult undertaking | ein gewagtes Unterfangen — a risky venture | ein aussichtsloses Unterfangen — a hopeless undertaking
+e: Eine Firma mitten in der Krise zu gründen war ein gewagtes Unterfangen.
+x: Founding a company in the middle of the crisis was a risky venture.
+a: Unterfangen
+u: Gehoben. Anders als „Vorhaben“ schwingt immer Schwierigkeit oder Risiko mit.
+p: Jedes große Unterfangen beginnt mit Zweifeln. | Sicher ist nur, was schon jemand gemacht hat. | Unsere erste Messe kostete die halbe Rücklage und brachte den wichtigsten Kunden. | Wagnis kann sich lohnen.
+
+#320 die Vorgehensweise
+f: die Vorgehensweise, die Vorgehensweisen
+m: die Art und Reihenfolge, in der man eine Aufgabe erledigt.
+t: approach, procedure
+c: die übliche Vorgehensweise — the usual procedure | eine Vorgehensweise abstimmen — agree on an approach | systematische Vorgehensweise — systematic approach
+e: Lassen Sie uns die Vorgehensweise kurz abstimmen, bevor wir anfangen.
+x: Let's briefly agree on the approach before we start.
+a: Vorgehensweise
+u: Neutral, sehr häufig im Beruf. Betont die Schritte; „Herangehensweise“ betont die Haltung.
+p: Eine abgestimmte Vorgehensweise spart Doppelarbeit. | Jeder weiß, wer was wann macht. | Zwei Kollegen schrieben dasselbe Angebot, weil niemand den Ablauf geklärt hatte. | Erst Vorgehen klären, dann loslegen.
+
+#321 die Herangehensweise
+f: die Herangehensweise, die Herangehensweisen
+m: die grundsätzliche Art, wie man ein Problem angeht oder betrachtet.
+t: approach
+c: eine neue Herangehensweise — a new approach | pragmatische Herangehensweise — pragmatic approach | die Herangehensweise ändern — change the approach
+e: Ihre Herangehensweise ist ungewöhnlich, aber sie funktioniert.
+x: Her approach is unusual, but it works.
+a: Herangehensweise
+u: Neutral. Persönlicher als „Vorgehensweise“: wie jemand denkt und ein Problem anpackt.
+p: Manchmal braucht ein altes Problem eine neue Herangehensweise. | Wer immer gleich denkt, findet immer dasselbe. | Statt Kunden zu befragen, schaute das Team ihnen einen Tag lang über die Schulter. | Neue Sicht, neue Lösung.
+
+#322 die Methodik
+f: die Methodik, die Methodiken
+m: die Gesamtheit der Methoden und Regeln, mit denen man systematisch arbeitet.
+t: methodology
+c: eine klare Methodik — a clear methodology | wissenschaftliche Methodik — scientific methodology | die Methodik erläutern — explain the methodology
+e: Bevor wir die Ergebnisse diskutieren, erläutere ich kurz die Methodik.
+x: Before we discuss the results, I'll briefly explain the methodology.
+a: Methodik
+u: Bildungs- und Fachsprache. Umfassender als „Methode“: das ganze System des Vorgehens.
+p: Wer Ergebnisse präsentiert, sollte die Methodik nennen. | Erst sie macht Zahlen vertrauenswürdig. | Eine Umfrage unter fünf Freunden ist keine Marktforschung. | Gute Methodik, glaubwürdige Ergebnisse.
+
+#323 der Leitfaden
+f: der Leitfaden, die Leitfäden
+m: eine Anleitung, die Schritt für Schritt durch eine Aufgabe führt.
+t: guide, guideline
+c: ein praktischer Leitfaden — a practical guide | einen Leitfaden erstellen — create a guide | als Leitfaden dienen — serve as a guide
+e: Für neue Mitarbeiter gibt es einen Leitfaden mit allen wichtigen Abläufen.
+x: There is a guide with all important processes for new employees.
+a: Leitfaden
+u: Neutral. Praktischer als „Richtlinie“, die eher eine Regel vorgibt.
+p: Ein guter Leitfaden ersetzt viele Rückfragen. | Neue Kollegen trauen sich oft nicht zu fragen. | Eine Seite mit „Wer macht was“ sparte dem Team jede Woche eine Stunde. | Leitfaden schreiben, Zeit gewinnen.

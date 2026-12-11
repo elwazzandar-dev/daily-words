@@ -1,0 +1,560 @@
+#572 viable
+f: viable, viables (igual en masculino y femenino)
+m: que puede llevarse a cabo y funcionar con éxito, sobre todo a largo plazo.
+t: machbar, tragfähig
+c: económicamente viable — wirtschaftlich tragfähig | una alternativa viable — eine echte Alternative | solución viable — tragfähige Lösung
+e: El proyecto solo es viable si conseguimos financiación externa.
+x: Das Projekt ist nur tragfähig, wenn wir externe Finanzierung bekommen.
+a: viable
+u: Formal. Más amplio que «factible»: no solo se puede hacer, también puede sostenerse.
+p: Una idea brillante no siempre es viable. | El entusiasmo no paga las facturas. | El restaurante con buena cocina pero sin clientes cerró en un año. | Compruebe la viabilidad.
+
+#573 factible
+f: factible, factibles (invariable en género)
+m: que se puede hacer con los medios disponibles.
+t: durchführbar
+c: técnicamente factible — technisch machbar | perfectamente factible — durchaus machbar | estudio de factibilidad — Machbarkeitsstudie
+e: Entregarlo el viernes es factible si recibimos hoy los datos.
+x: Es bis Freitag zu liefern ist machbar, wenn wir heute die Daten bekommen.
+a: factible
+u: Formal. Se centra en la posibilidad práctica; «viable» añade la idea de que funcionará.
+p: Prometa solo lo factible. | Las promesas incumplidas cuestan clientes. | Decir «jueves» y entregar el miércoles vale más que lo contrario. | Factible y cumplido.
+
+#574 plausible
+f: plausible, plausibles (invariable en género)
+m: que parece razonable y digno de ser creído.
+t: einleuchtend, plausibel
+c: una explicación plausible — eine plausible Erklärung | parece plausible — es klingt einleuchtend | poco plausible — wenig glaubhaft
+e: Su explicación es plausible, pero conviene comprobarla.
+x: Seine Erklärung ist plausibel, aber man sollte sie überprüfen.
+a: plausible
+u: Formal. «Plausible» = razonable; «verosímil» = parecido a la verdad. Ambos sin pruebas.
+p: Lo plausible no siempre es cierto. | Muchas explicaciones falsas suenan lógicas. | «Es por el tiempo», decían; era un error en la web. | Compruebe lo plausible.
+
+#575 verosímil
+f: verosímil, verosímiles (invariable en género)
+m: que parece verdadero y se puede creer.
+t: glaubhaft
+c: una historia verosímil — eine glaubhafte Geschichte | poco verosímil — unglaubwürdig | resultar verosímil — glaubhaft wirken
+e: La excusa del proveedor no resultaba muy verosímil.
+x: Die Ausrede des Lieferanten wirkte nicht sehr glaubhaft.
+a: verosímil
+u: Formal, también literario. Contrario: «inverosímil».
+p: Para ser creíble, un plan debe ser verosímil. | Las cifras exageradas generan desconfianza. | Una previsión del 15 % convenció; la del 200 % provocó risas. | Verosímil antes que espectacular.
+
+#576 inviable
+f: inviable, inviables (invariable en género)
+m: que no puede realizarse o no puede funcionar.
+t: undurchführbar
+c: económicamente inviable — wirtschaftlich nicht tragfähig | resultar inviable — sich als undurchführbar erweisen | un plan inviable — ein undurchführbarer Plan
+e: Con este presupuesto, el lanzamiento en marzo es inviable.
+x: Mit diesem Budget ist der Start im März undurchführbar.
+a: inviable
+u: Formal. Contrario de «viable». Más contundente que «difícil».
+p: Diga a tiempo que algo es inviable. | Callar solo retrasa el fracaso. | Avisar en enero permitió mover la fecha sin perder al cliente. | Lo inviable, dicho pronto.
+
+#577 rentable
+f: rentable, rentables (invariable en género)
+m: que produce beneficios suficientes en relación con lo invertido.
+t: rentabel
+c: muy rentable — sehr rentabel | ser rentable — sich rechnen | un negocio rentable — ein rentables Geschäft
+e: La segunda tienda tardó tres años en ser rentable.
+x: Die zweite Filiale brauchte drei Jahre, um rentabel zu werden.
+a: rentable
+u: Neutro, económico. Sustantivo: «rentabilidad».
+p: Crecer no es lo mismo que ser rentable. | Más volumen trae más costes. | El cliente grande con descuentos enormes no era rentable. | Rentable antes que grande.
+
+#578 sostenible
+f: sostenible, sostenibles (invariable en género)
+m: que puede mantenerse en el tiempo sin agotar recursos ni personas.
+t: nachhaltig
+c: desarrollo sostenible — nachhaltige Entwicklung | crecimiento sostenible — nachhaltiges Wachstum | un ritmo sostenible — ein durchhaltbares Tempo
+e: Trabajar sesenta horas semanales no es sostenible.
+x: Sechzig Stunden pro Woche zu arbeiten ist nicht nachhaltig.
+a: sostenible
+u: Neutro, muy frecuente. Ecológico y también «que se puede mantener».
+p: Un ritmo sostenible rinde más a largo plazo. | El agotamiento cuesta talento. | El equipo con horario razonable perdió menos gente en un año. | Crecer de forma sostenible.
+
+#579 eficaz
+f: eficaz, eficaces (invariable en género)
+m: que consigue el efecto o resultado que se busca.
+t: wirksam
+c: una medida eficaz — eine wirksame Maßnahme | muy eficaz — sehr wirksam | eficaz contra — wirksam gegen
+e: Las reuniones cortas han sido la medida más eficaz del año.
+x: Die kurzen Meetings waren die wirksamste Maßnahme des Jahres.
+a: eficaz
+u: Neutro. «Eficaz» = consigue el resultado; «eficiente» = lo consigue con pocos recursos.
+p: Lo eficaz suele ser sencillo. | Lo complicado no se aplica. | Una lista de tres puntos fue más eficaz que el manual de cien páginas. | Sencillo y eficaz.
+
+#580 eficiente
+f: eficiente, eficientes (invariable en género)
+m: que consigue buenos resultados usando pocos recursos.
+t: effizient
+c: energéticamente eficiente — energieeffizient | un uso eficiente — eine effiziente Nutzung | más eficiente — effizienter
+e: El nuevo sistema es más eficiente: hace lo mismo en la mitad de tiempo.
+x: Das neue System ist effizienter: Es macht dasselbe in der halben Zeit.
+a: eficiente
+u: Neutro. Se refiere al uso de recursos; ver «eficaz».
+p: Primero sea eficaz, luego eficiente. | Hacer rápido lo incorrecto no sirve. | Automatizar un informe que nadie leía solo ahorró la pérdida, no creó valor. | Eficacia antes que eficiencia.
+
+#581 idóneo
+f: idóneo, idónea, idóneos, idóneas
+m: muy adecuado para algo concreto.
+t: geeignet, ideal
+c: el candidato idóneo — der ideale Kandidat | el momento idóneo — der richtige Zeitpunkt | idóneo para — geeignet für
+e: Ella es la persona idónea para dirigir el proyecto.
+x: Sie ist die ideale Person, um das Projekt zu leiten.
+a: idónea
+u: Formal. Más preciso que «adecuado»: el más apropiado.
+p: Busque al perfil idóneo, no al disponible. | Un mal encaje cuesta más que esperar. | Esperar un mes por la candidata adecuada ahorró un año de problemas. | Lo idóneo vale la espera.
+
+#582 pertinente
+f: pertinente, pertinentes (invariable en género)
+m: que viene a propósito y tiene relación con el asunto.
+t: zutreffend, angebracht
+c: una pregunta pertinente — eine berechtigte Frage | los datos pertinentes — die relevanten Daten | las medidas pertinentes — die entsprechenden Maßnahmen
+e: Es una pregunta muy pertinente; la responderé al final.
+x: Das ist eine sehr berechtigte Frage; ich beantworte sie am Ende.
+a: pertinente
+u: Formal. «Tomar las medidas pertinentes» es muy común en textos oficiales.
+p: En una reunión, haga preguntas pertinentes. | Las preguntas irrelevantes alargan todo. | «¿Cuál es el plazo real?» ahorró media hora de discusión. | Sea pertinente.
+
+#583 oportuno
+f: oportuno, oportuna, oportunos, oportunas
+m: que llega en el momento adecuado o conviene en ese momento.
+t: passend, rechtzeitig
+c: en el momento oportuno — im richtigen Moment | me parece oportuno — ich halte es für angebracht | un comentario oportuno — eine passende Bemerkung
+e: No me parece oportuno hablar de aumentos ahora.
+x: Ich halte es nicht für angebracht, jetzt über Gehaltserhöhungen zu sprechen.
+a: oportuno
+u: Neutro a formal. Contrario: «inoportuno». Se centra en el momento.
+p: El momento oportuno multiplica el efecto. | La misma idea puede fracasar o triunfar. | Proponer el cambio justo después del buen trimestre consiguió el sí. | Elija el momento oportuno.
+
+#584 acertado
+f: acertado, acertada, acertados, acertadas
+m: correcto y adecuado; que resulta ser una buena decisión.
+t: treffend, richtig
+c: una decisión acertada — eine richtige Entscheidung | muy acertado — sehr treffend | poco acertado — unglücklich
+e: Contratar a un segundo técnico fue una decisión muy acertada.
+x: Einen zweiten Techniker einzustellen war eine sehr richtige Entscheidung.
+a: acertada
+u: Neutro, muy frecuente. Viene de «acertar».
+p: Reconozca las decisiones acertadas de su equipo. | El reconocimiento refuerza el buen juicio. | Decir «fue acertado elegir ese proveedor» animó a decidir más. | Reconocer lo acertado.
+
+#585 certero
+f: certero, certera, certeros, certeras
+m: que da exactamente en el blanco; preciso y seguro.
+t: treffsicher
+c: un diagnóstico certero — eine treffsichere Diagnose | un análisis certero — eine präzise Analyse | golpe certero — gezielter Schlag
+e: Su análisis del mercado fue certero: acertó todas las tendencias.
+x: Seine Marktanalyse war treffsicher: Er lag bei allen Trends richtig.
+a: certero
+u: Formal. Más enfático que «acertado»; resalta precisión.
+p: Un diagnóstico certero vale más que diez soluciones. | Si el problema está mal definido, todo falla. | Identificar la falta de stock como causa real resolvió las quejas. | Primero, certero.
+
+#586 atinado
+f: atinado, atinada, atinados, atinadas
+m: oportuno y acertado, sobre todo en comentarios o elecciones.
+t: zutreffend
+c: un comentario atinado — eine treffende Bemerkung | muy atinado — sehr treffend | poco atinado — wenig passend
+e: Fue un comentario muy atinado; nadie había visto ese riesgo.
+x: Das war eine sehr treffende Bemerkung; niemand hatte dieses Risiko gesehen.
+a: atinado
+u: Neutro. Casi sinónimo de «acertado», algo más coloquial y ligado a comentarios.
+p: Un comentario atinado puede salvar un proyecto. | Una mirada externa ve lo que otros no ven. | La becaria notó que la fecha coincidía con la feria. | Escuche lo atinado.
+
+#587 erróneo
+f: erróneo, errónea, erróneos, erróneas
+m: que contiene errores o no es correcto.
+t: irrig, falsch
+c: dato erróneo — falsche Angabe | interpretación errónea — Fehlinterpretation | de forma errónea — fälschlicherweise
+e: La factura tenía un importe erróneo y el cliente la devolvió.
+x: Die Rechnung hatte einen falschen Betrag, und der Kunde schickte sie zurück.
+a: erróneo
+u: Formal. Más técnico que «equivocado»; se usa para datos e interpretaciones.
+p: Un dato erróneo arruina un informe entero. | La confianza se pierde en un número. | El error en una cifra hizo dudar al jefe de todo lo demás. | Verificar cada dato.
+
+#588 fallido
+f: fallido, fallida, fallidos, fallidas
+m: que no ha tenido éxito.
+t: gescheitert
+c: un intento fallido — ein gescheiterter Versuch | lanzamiento fallido — missglückter Start | llamada fallida — fehlgeschlagener Anruf
+e: Tras dos intentos fallidos, por fin cerramos el acuerdo.
+x: Nach zwei gescheiterten Versuchen schlossen wir endlich die Vereinbarung ab.
+a: fallidos
+u: Neutro. Casi siempre delante de «intento», «proyecto», «lanzamiento».
+p: Cada intento fallido enseña algo. | El error muestra lo que no funciona. | El tercer intento funcionó porque corregimos lo que falló en los dos primeros. | Aprender del fallo.
+
+#589 exhaustivo
+f: exhaustivo, exhaustiva, exhaustivos, exhaustivas
+m: que trata algo de forma completa, sin dejar nada.
+t: erschöpfend, gründlich
+c: un análisis exhaustivo — eine gründliche Analyse | revisión exhaustiva — umfassende Prüfung | lista exhaustiva — vollständige Liste
+e: Hicimos una revisión exhaustiva del contrato antes de firmar.
+x: Wir haben den Vertrag vor der Unterschrift gründlich geprüft.
+a: exhaustiva
+u: Formal. Más amplio que «minucioso»: abarca todo, no solo los detalles.
+p: Sea exhaustivo donde un error cuesta caro. | En contratos, cada palabra importa. | Una cláusula leída a tiempo evitó una penalización enorme. | Exhaustivo donde importa.
+
+#590 minucioso
+f: minucioso, minuciosa, minuciosos, minuciosas
+m: que presta mucha atención a cada pequeño detalle.
+t: akribisch
+c: un trabajo minucioso — eine akribische Arbeit | análisis minucioso — genaue Analyse | de forma minuciosa — bis ins Detail
+e: Gracias a su trabajo minucioso, la auditoría duró un solo día.
+x: Dank ihrer akribischen Arbeit dauerte die Prüfung nur einen Tag.
+a: minucioso
+u: Neutro, positivo. Se centra en el detalle; «riguroso» en el método.
+p: Lo minucioso ahorra tiempo al final. | Los errores pequeños se corrigen tarde y caro. | Revisar cada factura evitó semanas de reclamaciones. | Minucioso hoy, tranquilo mañana.
+
+#591 riguroso
+f: riguroso, rigurosa, rigurosos, rigurosas
+m: muy exacto y estricto en el método o en las normas.
+t: streng, präzise
+c: un control riguroso — eine strenge Kontrolle | análisis riguroso — präzise Analyse | en riguroso orden — in strenger Reihenfolge
+e: Cada lote pasa un control riguroso antes de salir del almacén.
+x: Jede Charge durchläuft eine strenge Kontrolle, bevor sie das Lager verlässt.
+a: riguroso
+u: Formal. Indica disciplina y exactitud; puede sonar duro aplicado a personas.
+p: Sea riguroso con la calidad. | Un fallo en el cliente cuesta diez veces más. | El control final detectó un lote defectuoso antes del envío. | Riguroso protege la marca.
+
+#592 somero
+f: somero, somera, someros, someras
+m: hecho de forma breve y sin profundizar.
+t: oberflächlich, knapp
+c: un análisis somero — eine oberflächliche Analyse | una descripción somera — eine knappe Beschreibung | de forma somera — kurz
+e: Hizo una revisión somera del informe y no vio el error.
+x: Er sah den Bericht nur oberflächlich durch und bemerkte den Fehler nicht.
+a: somera
+u: Formal. Neutro («una explicación somera» = breve) o crítico (poco profundo).
+p: Una lectura somera no basta para firmar. | Los detalles peligrosos están escondidos. | La penalización estaba en la página nueve. | Nada de somero en contratos.
+
+#593 superficial
+f: superficial, superficiales (invariable en género)
+m: que solo toca la superficie, sin profundizar.
+t: oberflächlich
+c: cambios superficiales — oberflächliche Änderungen | análisis superficial — oberflächliche Analyse | una herida superficial — eine oberflächliche Wunde
+e: Los cambios fueron superficiales; el problema de fondo sigue igual.
+x: Die Änderungen waren oberflächlich; das Grundproblem bleibt dasselbe.
+a: superficiales
+u: Neutro, a menudo crítico. Puede referirse a personas (frívolas) o a cambios.
+p: Las soluciones superficiales no duran. | La causa sigue ahí. | Un logo nuevo no arregló los retrasos en las entregas. | Ir al fondo.
+
+#594 escueto
+f: escueto, escueta, escuetos, escuetas
+m: breve y sin adornos; con lo justo.
+t: knapp, schlicht
+c: una respuesta escueta — eine knappe Antwort | un comunicado escueto — eine knappe Mitteilung | escueto y claro — knapp und klar
+e: Su respuesta fue tan escueta que el cliente pensó que estaba molesto.
+x: Seine Antwort war so knapp, dass der Kunde dachte, er sei verärgert.
+a: escueta
+u: Neutro. Puede ser positivo (directo) o negativo (frío), según el contexto.
+p: Escueto no debe sonar frío. | Por escrito, lo breve parece enfado. | Añadir «gracias por avisar» cambió el tono del mismo mensaje. | Escueto pero amable.
+
+#595 conciso
+f: conciso, concisa, concisos, concisas
+m: que expresa las ideas con pocas palabras y de forma clara.
+t: prägnant
+c: un resumen conciso — eine prägnante Zusammenfassung | sea conciso — fassen Sie sich kurz | claro y conciso — klar und prägnant
+e: Por favor, sea conciso: tenemos solo diez minutos.
+x: Bitte fassen Sie sich kurz: Wir haben nur zehn Minuten.
+a: conciso
+u: Positivo. Claro y breve; «escueto» puede ser seco.
+p: Los mensajes concisos se leen. | La gente ocupada solo hojea. | Un correo de tres líneas con una pregunta recibió respuesta en minutos. | Sea conciso.
+
+#596 sucinto
+f: sucinto, sucinta, sucintos, sucintas
+m: breve y resumido, con lo esencial.
+t: knapp, gedrängt
+c: un informe sucinto — ein knapper Bericht | de forma sucinta — in knapper Form | una explicación sucinta — eine knappe Erklärung
+e: Le pido un informe sucinto para la junta, de dos páginas como máximo.
+x: Ich bitte Sie um einen knappen Bericht für den Vorstand, höchstens zwei Seiten.
+a: sucinto
+u: Formal, escrito. Muy parecido a «conciso»; algo más culto.
+p: A la dirección, informes sucintos. | El tiempo de los directivos es escaso. | La versión de dos páginas se leyó; la de veinte, se archivó. | Sucinto para ser leído.
+
+#597 extenso
+f: extenso, extensa, extensos, extensas
+m: que ocupa mucho espacio o tiene mucho contenido.
+t: ausführlich, umfangreich
+c: un informe extenso — ein umfangreicher Bericht | de forma extensa — ausführlich | una zona extensa — ein weites Gebiet
+e: El manual es muy extenso, pero el resumen tiene solo dos páginas.
+x: Das Handbuch ist sehr umfangreich, aber die Zusammenfassung hat nur zwei Seiten.
+a: extenso
+u: Neutro. Describe tamaño; no siempre negativo. «Prolijo» sí es crítico.
+p: Acompañe todo texto extenso con un resumen. | Nadie lee cien páginas. | El resumen de una página fue lo que realmente usó el equipo. | Extenso, pero resumido.
+
+#598 prolijo
+f: prolijo, prolija, prolijos, prolijas
+m: demasiado largo y detallado, hasta cansar.
+t: weitschweifig
+c: una explicación prolija — eine weitschweifige Erklärung | un estilo prolijo — ein umständlicher Stil | resultar prolijo — langatmig wirken
+e: La presentación fue tan prolija que la gente dejó de escuchar.
+x: Die Präsentation war so weitschweifig, dass die Leute nicht mehr zuhörten.
+a: prolija
+u: Formal y crítico en España. En algunos países de América significa «ordenado, cuidadoso»: ojo al contexto.
+p: Evite ser prolijo en presentaciones. | La atención dura poco. | Diez diapositivas claras ganaron a cuarenta detalladas. | Corte lo prolijo.
+
+#599 farragoso
+f: farragoso, farragosa, farragosos, farragosas
+m: confuso y pesado por tener demasiadas cosas desordenadas.
+t: verworren, umständlich
+c: un texto farragoso — ein verworrener Text | trámite farragoso — umständliches Verfahren | lenguaje farragoso — schwerfällige Sprache
+e: El formulario de la administración es tan farragoso que nadie lo entiende.
+x: Das Formular der Behörde ist so verworren, dass niemand es versteht.
+a: farragoso
+u: Culto y crítico. Más fuerte que «complicado»: además de difícil, desordenado.
+p: Los textos farragosos generan errores. | La gente rellena lo que no entiende. | Simplificar el formulario redujo las consultas a la mitad. | Nada farragoso.
+
+#600 enrevesado
+f: enrevesado, enrevesada, enrevesados, enrevesadas
+m: muy complicado y difícil de entender o resolver.
+t: verzwickt
+c: un problema enrevesado — ein verzwicktes Problem | una frase enrevesada — ein verschachtelter Satz | proceso enrevesado — umständlicher Prozess
+e: El sistema de bonos es tan enrevesado que nadie sabe cuánto cobrará.
+x: Das Bonussystem ist so verzwickt, dass niemand weiß, wie viel er bekommt.
+a: enrevesado
+u: Neutro a coloquial, crítico. Sugiere vueltas innecesarias.
+p: Un sistema enrevesado desmotiva. | Si no se entiende, no motiva. | Un bono con una sola regla clara mejoró más el rendimiento. | Simplifique lo enrevesado.
+
+#601 intrincado
+f: intrincado, intrincada, intrincados, intrincadas
+m: formado por muchas partes enredadas; difícil de entender.
+t: verwickelt
+c: un asunto intrincado — eine verwickelte Angelegenheit | intrincada red — verzweigtes Netz | diseño intrincado — kunstvolles Design
+e: La normativa fiscal es intrincada; mejor consultar a un experto.
+x: Die Steuervorschriften sind verwickelt; besser einen Experten fragen.
+a: intrincada
+u: Formal. Puede ser neutro o admirativo (un diseño intrincado); «enrevesado» es más crítico.
+p: Ante lo intrincado, pida ayuda. | Ahorrar en asesoría sale caro. | Un error fiscal costó más que diez años de gestor. | Experto para lo intrincado.
+
+#602 llano
+f: llano, llana, llanos, llanas
+m: sencillo y fácil de entender; también, sin desniveles.
+t: schlicht, einfach; flach
+c: lenguaje llano — einfache Sprache | en palabras llanas — schlicht gesagt | terreno llano — flaches Gelände
+e: Explíquelo en lenguaje llano para que lo entienda todo el mundo.
+x: Erklären Sie es in einfacher Sprache, damit es alle verstehen.
+a: llano
+u: Neutro. «Lisa y llanamente» = simplemente. También de personas: sencillas, cercanas.
+p: El lenguaje llano llega a más gente. | La jerga excluye. | «Es como un atasco» explicó el problema mejor que cualquier término técnico. | Hable llano.
+
+#603 asequible
+f: asequible, asequibles (invariable en género)
+m: que tiene un precio que se puede pagar; también, que se puede alcanzar.
+t: erschwinglich; erreichbar
+c: un precio asequible — ein erschwinglicher Preis | una meta asequible — ein erreichbares Ziel | asequible para todos — für alle erschwinglich
+e: Queremos que el curso tenga un precio asequible para estudiantes.
+x: Wir wollen, dass der Kurs einen für Studierende erschwinglichen Preis hat.
+a: asequible
+u: Neutro. Ojo: no confundir con «accesible» (de fácil acceso). La RAE admite ambos en sentido de «alcanzable».
+p: Fije metas asequibles para empezar. | El primer éxito motiva el siguiente. | El equipo que logró su primera meta pequeña superó la siguiente grande. | Asequible primero.
+
+#604 accesible
+f: accesible, accesibles (invariable en género)
+m: al que se puede llegar o entrar fácilmente; también, fácil de entender o de tratar.
+t: zugänglich
+c: accesible para todos — für alle zugänglich | lenguaje accesible — verständliche Sprache | una persona accesible — eine zugängliche Person
+e: La web debe ser accesible también para personas con discapacidad visual.
+x: Die Website muss auch für sehbehinderte Menschen zugänglich sein.
+a: accesible
+u: Neutro. Se refiere al acceso; «asequible», sobre todo, al precio.
+p: Un jefe accesible se entera antes de los problemas. | La gente cuenta lo que pasa a quien escucha. | La puerta abierta de la directora evitó una crisis con un cliente. | Sea accesible.
+
+#605 arduo
+f: arduo, ardua, arduos, arduas
+m: que exige mucho esfuerzo; muy difícil.
+t: mühsam
+c: una tarea ardua — eine mühsame Aufgabe | un trabajo arduo — harte Arbeit | tras arduas negociaciones — nach zähen Verhandlungen
+e: Tras arduas negociaciones, firmamos el contrato.
+x: Nach zähen Verhandlungen haben wir den Vertrag unterschrieben.
+a: arduas
+u: Formal. Más fuerte que «difícil»: exige esfuerzo prolongado.
+p: Las tareas arduas se dividen en pasos. | Un gran bloque desanima. | Migrar los datos por departamentos lo hizo manejable. | Lo arduo, paso a paso.
+
+#770 no obstante
+f: conector; suele ir entre comas o tras punto
+m: sin embargo; a pesar de lo dicho.
+t: dennoch, jedoch
+c: no obstante, — dennoch | no obstante lo anterior — ungeachtet des Vorstehenden | sí, no obstante — ja, jedoch
+e: El presupuesto es ajustado; no obstante, mantendremos la formación.
+x: Das Budget ist knapp; dennoch behalten wir die Weiterbildung bei.
+a: no obstante
+u: Formal, escrito. Equivale a «sin embargo»; más elegante en informes.
+p: Hay costes; no obstante, la inversión compensa. | Un inconveniente no anula todo. | La formación costó dinero, pero redujo errores un 40 %. | Vale la pena, no obstante.
+
+#771 ahora bien
+f: conector; al inicio de oración, seguido de coma
+m: introduce una objeción o un matiz importante a lo dicho.
+t: allerdings, nun aber
+c: ahora bien, — allerdings | ahora bien, si — wenn aber | ahora bien, conviene — allerdings sollte man
+e: El plan es bueno. Ahora bien, necesitamos más personal.
+x: Der Plan ist gut. Allerdings brauchen wir mehr Personal.
+a: Ahora bien
+u: Neutro a formal, muy frecuente en argumentaciones orales y escritas.
+p: Reconozca lo bueno y luego diga «ahora bien». | Así la crítica se escucha. | «Gran propuesta. Ahora bien, falta el coste» llevó a mejorarla sin tensión. | Elogio, ahora bien, mejora.
+
+#772 con todo
+f: conector; al inicio, seguido de coma
+m: a pesar de todo lo dicho.
+t: trotz allem
+c: con todo, — trotz allem | y con todo — und trotzdem | con todo y con eso — bei alledem
+e: Hubo muchos problemas; con todo, el cliente quedó satisfecho.
+x: Es gab viele Probleme; trotz allem war der Kunde zufrieden.
+a: con todo
+u: Formal, algo literario. Equivale a «aun así», más culto.
+p: Con todo, lo importante es el resultado. | El cliente recuerda el final. | El proyecto accidentado, pero bien terminado, nos trajo otro encargo. | Terminar bien, con todo.
+
+#773 aun así
+f: conector (sin tilde en «aun» = incluso)
+m: a pesar de eso; incluso así.
+t: trotzdem
+c: aun así, — trotzdem | pero aun así — aber trotzdem | aun así, es — dennoch ist es
+e: Es caro. Aun así, nos ahorra contratar a otra persona.
+x: Es ist teuer. Trotzdem erspart es uns, eine weitere Person einzustellen.
+a: Aun así
+u: Neutro, oral y escrito. «Aun» sin tilde porque significa «incluso».
+p: Admita la desventaja y diga «aun así». | La honestidad refuerza el argumento. | «Es caro. Aun así, se amortiza en cuatro meses.» | Aun así convence.
+
+#774 si bien
+f: conjunción concesiva + indicativo
+m: aunque; introduce algo que se reconoce, pero no cambia la idea principal.
+t: obwohl, wenngleich
+c: si bien es cierto — es stimmt zwar | si bien es verdad que — zwar ist es wahr, dass | si bien hubo — obwohl es gab
+e: Si bien el plazo es corto, creemos que podemos cumplirlo.
+x: Obwohl die Frist kurz ist, glauben wir, dass wir sie einhalten können.
+a: Si bien
+u: Formal. Va con indicativo. Más elegante que «aunque».
+p: Si bien hay riesgos, la oportunidad es clara. | Ignorar riesgos parece ingenuo. | Mencionar el riesgo primero hizo creíble la propuesta. | Si bien, adelante.
+
+#775 pese a
+f: preposición; «pese a + sustantivo/infinitivo» o «pese a que + verbo»
+m: a pesar de; aunque exista algo en contra.
+t: trotz
+c: pese a todo — trotz allem | pese a que — obwohl | pese a los problemas — trotz der Probleme
+e: Pese a la crisis, la empresa no despidió a nadie.
+x: Trotz der Krise entließ das Unternehmen niemanden.
+a: Pese a
+u: Formal y periodístico. Equivale a «a pesar de».
+p: Pese a las dificultades, mantenga sus valores. | Las crisis prueban la palabra. | La empresa que no despidió en la crisis tuvo la plantilla más fiel después. | Valores, pese a todo.
+
+#776 en cambio
+f: conector; puede ir al inicio o en medio, entre comas
+m: por el contrario; introduce una diferencia.
+t: hingegen
+c: en cambio, — hingegen | yo, en cambio — ich hingegen | en cambio ahora — jetzt dagegen
+e: El proveedor antiguo tardaba una semana; el nuevo, en cambio, entrega en dos días.
+x: Der alte Lieferant brauchte eine Woche; der neue hingegen liefert in zwei Tagen.
+a: en cambio
+u: Neutro. Para contrastes claros; «por el contrario» es más fuerte.
+p: Use el contraste para que la elección sea evidente. | Lado a lado, las diferencias saltan. | Siete días frente a dos no necesitaron más argumentos. | Contraste, en cambio, claridad.
+
+#777 por el contrario
+f: conector; suele ir entre comas
+m: de forma opuesta a lo dicho.
+t: im Gegenteil
+c: por el contrario, — im Gegenteil | muy al contrario — ganz im Gegenteil | todo lo contrario — ganz im Gegenteil
+e: El cambio no redujo las ventas; por el contrario, las aumentó.
+x: Die Änderung senkte den Umsatz nicht; im Gegenteil, sie erhöhte ihn.
+a: por el contrario
+u: Neutro a formal. Más fuerte que «en cambio»: niega lo anterior y dice lo opuesto.
+p: Los miedos al cambio suelen ser exagerados. | Imaginamos lo peor. | Subir el precio no espantó clientes; por el contrario, atrajo a otros. | Pruebe y vea.
+
+#778 por ende
+f: conector; formal
+m: por lo tanto; en consecuencia.
+t: folglich, daher
+c: y, por ende — und folglich | por ende, es — daher ist es | y por ende más — und somit mehr
+e: Faltan datos y, por ende, no podemos decidir hoy.
+x: Es fehlen Daten, und folglich können wir heute nicht entscheiden.
+a: por ende
+u: Muy formal, escrito. En la conversación suena pedante; mejor «por eso».
+p: Sin datos, no hay análisis y, por ende, no hay decisión. | Cada paso depende del anterior. | La encuesta tardía retrasó toda la planificación. | Datos pronto, por ende.
+
+#779 por consiguiente
+f: conector; formal
+m: como consecuencia de lo anterior.
+t: folglich
+c: por consiguiente, — folglich | y, por consiguiente — und infolgedessen | por consiguiente, debemos — daher müssen wir
+e: La demanda ha crecido; por consiguiente, necesitamos más personal.
+x: Die Nachfrage ist gestiegen; folglich brauchen wir mehr Personal.
+a: por consiguiente
+u: Formal, informes. Similar a «en consecuencia».
+p: Las decisiones deben seguir a los datos. | La intuición sola es arriesgada. | La espera de diez minutos llevó, por consiguiente, a contratar dos personas. | Datos, por consiguiente, acción.
+
+#780 de ahí que
+f: conjunción + subjuntivo
+m: por eso; introduce la consecuencia de algo dicho antes.
+t: daher (+ Subjuntivo)
+c: de ahí que sea — daher ist es | de ahí que haya — deshalb gibt es | de ahí la importancia — daher die Bedeutung
+e: El cliente cambió los requisitos; de ahí que el proyecto se haya retrasado.
+x: Der Kunde änderte die Anforderungen; daher hat sich das Projekt verzögert.
+a: de ahí que
+u: Formal. ¡Siempre con subjuntivo! «De ahí que sea», no «de ahí que es».
+p: Explique causa y efecto con claridad. | La gente acepta lo que entiende. | «Faltaron dos personas; de ahí que el informe llegue tarde» cerró el tema. | Muestre el «de ahí que».
+
+#781 así pues
+f: conector; al inicio, seguido de coma
+m: por tanto; introduce una conclusión.
+t: also, somit
+c: así pues, — somit | así pues, queda — somit bleibt | así pues, podemos — also können wir
+e: Todos están de acuerdo; así pues, empezamos el lunes.
+x: Alle sind einverstanden; somit beginnen wir am Montag.
+a: así pues
+u: Formal. Ideal para cerrar un punto y pasar a la acción.
+p: Cierre cada tema con una conclusión. | Sin ella, la reunión no avanza. | «Así pues, María se encarga del pedido» evitó confusiones. | Así pues, decidido.
+
+#782 en consecuencia
+f: conector; puede ir al inicio o al final
+m: como resultado de lo anterior; de acuerdo con ello.
+t: demzufolge
+c: en consecuencia, — demzufolge | actuar en consecuencia — entsprechend handeln | y, en consecuencia — und folglich
+e: Los costes han subido y, en consecuencia, ajustaremos los precios.
+x: Die Kosten sind gestiegen, und demzufolge werden wir die Preise anpassen.
+a: en consecuencia
+u: Formal. «Actuar en consecuencia» = actuar de manera coherente con algo.
+p: Si conoce un riesgo, actúe en consecuencia. | Saber y no actuar es peor que no saber. | Conocer la escasez y comprar antes nos salvó la temporada. | Actuar en consecuencia.
+
+#783 dado que
+f: conjunción causal + indicativo
+m: puesto que; ya que; introduce una causa conocida.
+t: da, angesichts dessen dass
+c: dado que es — da es ist | dado que no hay — da es keine gibt | dado que usted — da Sie
+e: Dado que el cliente no ha respondido, enviaremos otro recordatorio.
+x: Da der Kunde nicht geantwortet hat, schicken wir eine weitere Erinnerung.
+a: Dado que
+u: Formal. Introduce una causa que el oyente ya conoce o acepta.
+p: Empiece con el hecho conocido, luego la decisión. | Así la decisión parece lógica. | «Dado que el plazo vence el viernes, priorizamos esto» no tuvo discusión. | Dado que, entonces.
+
+#784 puesto que
+f: conjunción causal + indicativo
+m: porque; ya que.
+t: da, weil
+c: puesto que es — da es ist | puesto que no — da nicht | puesto que ya — da bereits
+e: Puesto que ya tenemos los datos, podemos empezar hoy.
+x: Da wir die Daten schon haben, können wir heute anfangen.
+a: Puesto que
+u: Formal. Muy similar a «dado que» y «ya que».
+p: Justifique sus pasos con «puesto que». | La razón da seguridad al equipo. | «Puesto que el cliente lo pidió, adelantamos la entrega» calmó las quejas. | Dé la razón.
+
+#796 asimismo
+f: adverbio; formal
+m: también; además; de la misma manera.
+t: ebenso, außerdem
+c: asimismo, — außerdem | asimismo es necesario — ebenso ist es nötig | y asimismo — und ebenso
+e: El curso es gratuito. Asimismo, incluye un certificado oficial.
+x: Der Kurs ist kostenlos. Außerdem beinhaltet er ein offizielles Zertifikat.
+a: Asimismo
+u: Formal, escrito. Añade un punto; distinto de «a sí mismo» (sich selbst).
+p: Sume argumentos para convencer. | Varias razones pesan más que una. | «Es más barato. Asimismo, entrega antes» cerró la elección. | Asimismo suma.
+
+#797 igualmente
+f: adverbio
+m: de la misma manera; también.
+t: gleichermaßen
+c: igualmente importante — gleichermaßen wichtig | ¡igualmente! — gleichfalls! | igualmente, conviene — ebenso sollte man
+e: El precio importa, pero el servicio es igualmente importante.
+x: Der Preis ist wichtig, aber der Service ist gleichermaßen wichtig.
+a: igualmente
+u: Neutro. Como respuesta, «¡Igualmente!» = gleichfalls (a un «buen fin de semana»).
+p: Valore igualmente lo visible y lo invisible. | El trabajo de fondo sostiene lo visible. | El técnico que nadie veía era igualmente clave que el vendedor estrella. | Reconocer igualmente.

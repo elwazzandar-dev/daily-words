@@ -1,0 +1,560 @@
+#0 abordar
+f: abordo, abordé (regular)
+m: empezar a tratar un tema o un problema para buscarle solución.
+t: (ein Thema) angehen, behandeln
+c: abordar un tema — ein Thema angehen | abordar un problema — ein Problem anpacken | abordar con calma — in Ruhe angehen
+e: En la reunión de mañana abordaremos el retraso del proyecto.
+x: Im Meeting morgen werden wir die Verzögerung des Projekts besprechen.
+a: abordaremos
+u: Formal y muy frecuente en el trabajo. Más activo que «tratar»: implica enfrentarse al asunto. También «abordar a alguien» = acercarse para hablarle.
+p: Conviene abordar los conflictos pronto. | Los problemas pequeños crecen si nadie los toca. | Una charla de diez minutos evitó que dos compañeros dejaran de hablarse. | Abordar a tiempo ahorra disgustos.
+
+#1 plantear
+f: planteo, planteé (regular)
+m: presentar una pregunta, una idea o un problema para que se discuta.
+t: aufwerfen, vorbringen
+c: plantear una pregunta — eine Frage aufwerfen | plantear una propuesta — einen Vorschlag machen | plantear dudas — Zweifel äußern
+e: Me gustaría plantear una propuesta para reducir las reuniones.
+x: Ich möchte einen Vorschlag machen, um die Meetings zu reduzieren.
+a: plantear
+u: Muy frecuente en contextos profesionales. «Plantearse algo» = considerarlo. Más neutro que «proponer».
+p: Antes de quejarse, conviene plantear una alternativa. | Una crítica sin propuesta no avanza. | «Propongo hacer la reunión los lunes en quince minutos» cambió el ambiente. | Plantear soluciones, no solo problemas.
+
+#2 destacar
+f: destaco, destaqué (regular, c→qu)
+m: hacer que algo se note más; también, sobresalir entre otros.
+t: hervorheben; herausragen
+c: cabe destacar que — es ist hervorzuheben, dass | destacar por — sich auszeichnen durch | destacar un dato — eine Zahl hervorheben
+e: Cabe destacar que las ventas online han crecido un 30 %.
+x: Es ist hervorzuheben, dass der Onlineumsatz um 30 % gestiegen ist.
+a: destacar
+u: Neutro y muy útil en informes. «Cabe destacar» es una fórmula elegante. Intransitivo: «destaca por su precisión».
+p: En una presentación, destaque solo un dato clave. | El público recuerda una cifra, no diez. | «El 70 % de los clientes vuelve» fue lo único que la junta recordó. | Destacar es elegir.
+
+#3 fomentar
+f: fomento, fomenté (regular)
+m: ayudar a que algo crezca o se desarrolle.
+t: fördern, anregen
+c: fomentar la participación — die Beteiligung fördern | fomentar el diálogo — den Dialog fördern | fomentar la innovación — Innovation anregen
+e: Queremos fomentar que los empleados compartan sus ideas.
+x: Wir wollen fördern, dass die Mitarbeiter ihre Ideen teilen.
+a: fomentar
+u: Formal. Similar a «promover», pero sugiere un apoyo continuo. Con «que» va con subjuntivo.
+p: Para fomentar ideas, hay que premiar el intento. | Si se castiga el error, nadie arriesga. | Un buzón de propuestas con respuesta en una semana triplicó las ideas. | Fomentar es responder.
+
+#4 desempeñar
+f: desempeño, desempeñé (regular)
+m: realizar una función, un cargo o un papel.
+t: ausüben (Rolle, Funktion)
+c: desempeñar un papel — eine Rolle spielen | desempeñar un cargo — ein Amt ausüben | desempeñar funciones — Aufgaben wahrnehmen
+e: Ella desempeña un papel clave en la relación con los clientes.
+x: Sie spielt eine Schlüsselrolle in der Kundenbeziehung.
+a: desempeña
+u: Formal, típico de currículos y entrevistas. Más preciso que «hacer»: se refiere a funciones o papeles.
+p: Cada miembro del equipo desempeña un papel visible. | Saber para qué sirve uno motiva. | La recepcionista que entendió su impacto en las ventas cambió su trato con los clientes. | Dar sentido al papel.
+
+#5 señalar
+f: señalo, señalé (regular)
+m: indicar algo para que se note o se tenga en cuenta.
+t: hinweisen auf, anmerken
+c: señalar un error — auf einen Fehler hinweisen | como señaló — wie er/sie anmerkte | cabe señalar que — es ist darauf hinzuweisen, dass
+e: El auditor señaló dos errores en las facturas de marzo.
+x: Der Prüfer wies auf zwei Fehler in den Rechnungen vom März hin.
+a: señaló
+u: Neutro y frecuente. Literal: indicar con el dedo. «Destacar» enfatiza; «señalar» solo indica.
+p: Señalar un problema es el primer paso para resolverlo. | Lo que nadie dice, nadie arregla. | Un aviso sobre un cable suelto evitó un apagón en la oficina. | Señale lo que vea.
+
+#6 suponer
+f: supongo, supuse (irregular, como poner)
+m: significar o traer como consecuencia; también, creer algo sin pruebas.
+t: bedeuten, mit sich bringen; annehmen
+c: suponer un reto — eine Herausforderung darstellen | suponer un ahorro — eine Ersparnis bedeuten | supongo que sí — ich nehme an, ja
+e: El nuevo sistema supone un ahorro de diez horas semanales.
+x: Das neue System bedeutet eine Ersparnis von zehn Stunden pro Woche.
+a: supone
+u: Muy frecuente con dos sentidos. En informes, «suponer» = implicar; en conversación, «suponer» = creer.
+p: Todo cambio supone un coste inicial. | Aprender algo nuevo lleva tiempo. | La primera semana con el programa nuevo fue lenta; la segunda, el doble de rápida. | Suponer el coste, ganar después.
+
+#7 conllevar
+f: conllevo, conllevé (regular)
+m: tener algo como consecuencia o efecto inevitable.
+t: mit sich bringen
+c: conllevar riesgos — Risiken mit sich bringen | conllevar costes — Kosten verursachen | conllevar responsabilidad — Verantwortung mit sich bringen
+e: Ampliar el equipo conlleva más gastos de gestión.
+x: Das Team zu vergrößern bringt höhere Verwaltungskosten mit sich.
+a: conlleva
+u: Formal. Más técnico que «suponer»; casi siempre con sustantivos como riesgo, coste, cambio.
+p: Toda decisión conlleva renuncias. | No se puede tenerlo todo. | Elegir el proveedor barato conllevó retrasos en cada pedido. | Ver lo que conlleva antes de decidir.
+
+#8 afrontar
+f: afronto, afronté (regular)
+m: hacer frente a una dificultad con decisión.
+t: sich stellen (Herausforderung), bewältigen
+c: afrontar un reto — sich einer Herausforderung stellen | afrontar las consecuencias — die Folgen tragen | afrontar una crisis — eine Krise bewältigen
+e: La empresa afrontó la crisis sin despedir a nadie.
+x: Das Unternehmen bewältigte die Krise, ohne jemanden zu entlassen.
+a: afrontó
+u: Formal. Más valiente que «abordar»: se trata de dificultades. «Enfrentar» es muy similar, más común en América.
+p: Los problemas se afrontan mejor en equipo. | Solo, uno ve menos salidas. | Al compartir la caída de ventas, el equipo propuso tres ideas nuevas. | Afrontar juntos.
+
+#9 gestionar
+f: gestiono, gestioné (regular)
+m: organizar y llevar adelante un asunto, un recurso o un trámite.
+t: verwalten, abwickeln
+c: gestionar un proyecto — ein Projekt leiten | gestionar el tiempo — die Zeit managen | gestionar un trámite — einen Behördengang erledigen
+e: ¿Quién gestiona las reclamaciones de los clientes?
+x: Wer bearbeitet die Reklamationen der Kunden?
+a: gestiona
+u: Muy frecuente en el trabajo. Más amplio que «administrar»; incluye resolver trámites.
+p: Gestionar bien el tiempo es elegir. | No todo cabe en un día. | Tres tareas importantes por la mañana rinden más que veinte pequeñas. | Gestionar es priorizar.
+
+#10 asumir
+f: asumo, asumí (regular)
+m: aceptar una responsabilidad o una consecuencia; también, dar algo por cierto.
+t: übernehmen (Verantwortung); annehmen
+c: asumir la responsabilidad — die Verantwortung übernehmen | asumir un error — einen Fehler eingestehen | asumir riesgos — Risiken eingehen
+e: El director asumió la responsabilidad por el retraso.
+x: Der Direktor übernahm die Verantwortung für die Verspätung.
+a: asumió
+u: Formal. Cuidado: «asumir» como «suponer» es un anglicismo frecuente; mejor «suponer» en ese sentido.
+p: Asumir un error genera respeto. | Las excusas restan credibilidad. | El jefe que dijo «fue mi culpa» recuperó la confianza del cliente en una llamada. | Asumir es liderar.
+
+#11 aportar
+f: aporto, aporté (regular)
+m: dar o añadir algo valioso a un grupo o proyecto.
+t: beitragen, einbringen
+c: aportar ideas — Ideen einbringen | aportar valor — Mehrwert schaffen | aportar experiencia — Erfahrung einbringen
+e: Cada uno aporta una perspectiva distinta al proyecto.
+x: Jeder bringt eine andere Perspektive in das Projekt ein.
+a: aporta
+u: Neutro y muy frecuente. Más concreto que «contribuir»; también para dinero o datos.
+p: En una reunión, aporte algo o escuche. | Hablar sin aportar alarga todo. | Una sola pregunta precisa cambió el rumbo de la discusión. | Aportar, no repetir.
+
+#12 abarcar
+f: abarco, abarqué (regular, c→qu)
+m: incluir o cubrir algo en su totalidad.
+t: umfassen
+c: abarcar varios temas — mehrere Themen umfassen | abarcar demasiado — sich zu viel vornehmen | abarcar un periodo — einen Zeitraum umfassen
+e: El informe abarca los resultados de los últimos tres años.
+x: Der Bericht umfasst die Ergebnisse der letzten drei Jahre.
+a: abarca
+u: Neutro. Refrán: «Quien mucho abarca, poco aprieta» (wer zu viel will, erreicht wenig).
+p: Un proyecto no debe abarcar demasiado. | Quien mucho abarca, poco aprieta. | El equipo que se centró en un mercado lo conquistó; el que fue a tres, ninguno. | Abarcar menos, lograr más.
+
+#13 contemplar
+f: contemplo, contemplé (regular)
+m: tener algo en cuenta como posibilidad; también, mirar algo con atención.
+t: vorsehen, berücksichtigen; betrachten
+c: contemplar una opción — eine Option in Betracht ziehen | la ley contempla — das Gesetz sieht vor | contemplar el paisaje — die Landschaft betrachten
+e: El contrato no contempla penalizaciones por retraso.
+x: Der Vertrag sieht keine Strafen für Verspätungen vor.
+a: contempla
+u: Formal con documentos: «la ley contempla» = prevé. En sentido literal, mirar con calma.
+p: Un buen plan contempla lo que puede fallar. | Los imprevistos siempre llegan. | El presupuesto con un 10 % de reserva cubrió la avería del servidor. | Contemplar lo imprevisto.
+
+#14 impulsar
+f: impulso, impulsé (regular)
+m: dar fuerza a algo para que avance o crezca.
+t: vorantreiben, ankurbeln
+c: impulsar las ventas — den Absatz ankurbeln | impulsar un proyecto — ein Projekt vorantreiben | impulsar el cambio — den Wandel vorantreiben
+e: La nueva campaña impulsó las ventas en un 15 %.
+x: Die neue Kampagne kurbelte den Umsatz um 15 % an.
+a: impulsó
+u: Formal y frecuente. Más dinámico que «fomentar»: sugiere un empujón concreto.
+p: Las buenas ideas necesitan alguien que las impulse. | Sin dueño, nada avanza. | El proyecto con una responsable clara terminó en dos meses; el otro sigue en el cajón. | Impulsar es comprometerse.
+
+#15 potenciar
+f: potencio, potencié (regular)
+m: aumentar la fuerza o el efecto de algo que ya existe.
+t: stärken, steigern
+c: potenciar el talento — Talente fördern | potenciar las ventas — den Absatz steigern | potenciar los puntos fuertes — die Stärken ausbauen
+e: Queremos potenciar los puntos fuertes de cada empleado.
+x: Wir wollen die Stärken jedes Mitarbeiters ausbauen.
+a: potenciar
+u: Formal, lenguaje empresarial. Se refiere a reforzar algo que ya está; «impulsar» puede iniciar algo nuevo.
+p: Es más rentable potenciar fortalezas que corregir todo. | Cada uno rinde más en lo que hace bien. | El analista tímido brilló cuando dejó las ventas y se dedicó a los datos. | Potencie lo fuerte.
+
+#16 optimizar
+f: optimizo, optimicé (regular, z→c)
+m: hacer que algo funcione de la mejor manera posible.
+t: optimieren
+c: optimizar procesos — Prozesse optimieren | optimizar recursos — Ressourcen optimal nutzen | optimizar costes — Kosten optimieren
+e: Optimizamos la ruta de reparto y ahorramos dos horas diarias.
+x: Wir haben die Lieferroute optimiert und täglich zwei Stunden gespart.
+a: Optimizamos
+u: Técnico y empresarial. A veces abusado; conviene concretar qué mejora y cuánto.
+p: Antes de optimizar, mida. | Sin datos no se sabe qué mejorar. | Medir los tiempos mostró que el cuello de botella era la firma, no el envío. | Medir para optimizar.
+
+#17 agilizar
+f: agilizo, agilicé (regular, z→c)
+m: hacer que un proceso sea más rápido y sencillo.
+t: beschleunigen, vereinfachen
+c: agilizar trámites — Verfahren beschleunigen | agilizar el proceso — den Ablauf vereinfachen | agilizar la respuesta — schneller antworten
+e: La firma digital agilizó mucho los trámites con los clientes.
+x: Die digitale Unterschrift hat die Abläufe mit den Kunden stark beschleunigt.
+a: agilizó
+u: Frecuente en administración y empresa. Sugiere eliminar pasos innecesarios, no solo correr más.
+p: Agilizar no es trabajar más rápido, sino quitar pasos. | Muchos pasos no aportan nada. | Eliminar dos firmas redujo la aprobación de cinco días a uno. | Quitar para agilizar.
+
+#18 priorizar
+f: priorizo, prioricé (regular, z→c)
+m: decidir qué es más importante y hacerlo primero.
+t: priorisieren
+c: priorizar tareas — Aufgaben priorisieren | saber priorizar — Prioritäten setzen können | priorizar al cliente — den Kunden in den Vordergrund stellen
+e: Hoy priorizamos el pedido urgente y dejamos el informe para mañana.
+x: Heute priorisieren wir den Eilauftrag und lassen den Bericht für morgen.
+a: priorizamos
+u: Neutro y muy frecuente. Implica renunciar a algo; «organizar» no siempre.
+p: Priorizar es decir que no. | El tiempo no alcanza para todo. | Rechazar dos reuniones permitió terminar la oferta clave a tiempo. | Priorizar con valentía.
+
+#19 subrayar
+f: subrayo, subrayé (regular)
+m: destacar algo con fuerza para que se note; literalmente, trazar una línea debajo.
+t: unterstreichen, betonen
+c: subrayar la importancia — die Bedeutung unterstreichen | subrayar que — betonen, dass | conviene subrayar — es ist hervorzuheben
+e: La directora subrayó que nadie perderá su puesto.
+x: Die Direktorin betonte, dass niemand seine Stelle verlieren wird.
+a: subrayó
+u: Formal. Más fuerte que «señalar»; similar a «recalcar», pero algo menos insistente.
+p: Subraye lo que no puede malentenderse. | En momentos de cambio, la gente oye lo peor. | Repetir «no habrá despidos» calmó a toda la plantilla. | Subrayar tranquiliza.
+
+#20 recalcar
+f: recalco, recalqué (regular, c→qu)
+m: decir algo con insistencia para que quede claro.
+t: nachdrücklich betonen
+c: recalcar la idea — den Gedanken betonen | quiero recalcar — ich möchte betonen | recalcar una y otra vez — immer wieder betonen
+e: Quiero recalcar que la fecha de entrega no se puede mover.
+x: Ich möchte nachdrücklich betonen, dass der Liefertermin nicht verschoben werden kann.
+a: recalcar
+u: Neutro y algo enfático. Implica repetir o insistir; «subrayar» puede ser una sola vez.
+p: Recalque lo esencial al final. | La última frase es la que se recuerda. | «Recuerden: entrega el viernes, sin excepción» evitó cualquier retraso. | Recalcar cierra bien.
+
+#21 matizar
+f: matizo, maticé (regular, z→c)
+m: añadir un detalle que precisa o suaviza lo que se ha dicho.
+t: präzisieren, nuancieren
+c: matizar una afirmación — eine Aussage relativieren | quisiera matizar — ich möchte präzisieren | matizar la crítica — die Kritik abschwächen
+e: Quisiera matizar lo que dije: el problema no es el precio, sino el plazo.
+x: Ich möchte präzisieren, was ich gesagt habe: Das Problem ist nicht der Preis, sondern die Frist.
+a: matizar
+u: Formal y diplomático. Muy útil para corregir sin contradecir. Viene de «matiz».
+p: Matizar evita conflictos innecesarios. | Las afirmaciones absolutas provocan rechazo. | «En parte tiene razón, pero…» abrió una discusión mejor que un «no». | Matice en vez de negar.
+
+#22 precisar
+f: preciso, precisé (regular)
+m: decir algo de forma exacta; también, necesitar.
+t: genau angeben; benötigen
+c: precisar la fecha — das Datum genau angeben | sin precisar — ohne genaue Angabe | se precisa experiencia — Erfahrung erforderlich
+e: ¿Puede precisar cuántas unidades necesita?
+x: Können Sie genau angeben, wie viele Einheiten Sie brauchen?
+a: precisar
+u: Formal. Dos sentidos: concretar y necesitar (anuncios: «se precisa camarero»).
+p: Precise los encargos antes de empezar. | «Pronto» significa cosas distintas para cada uno. | «Para el jueves a las 12» evitó una semana de malentendidos. | Precisar ahorra tiempo.
+
+#23 puntualizar
+f: puntualizo, puntualicé (regular, z→c)
+m: aclarar un detalle concreto para evitar errores o malentendidos.
+t: klarstellen
+c: me gustaría puntualizar — ich möchte klarstellen | puntualizar un detalle — ein Detail klarstellen | conviene puntualizar — es ist klarzustellen
+e: Me gustaría puntualizar que el presupuesto no incluye el transporte.
+x: Ich möchte klarstellen, dass der Kostenvoranschlag den Transport nicht enthält.
+a: puntualizar
+u: Formal, para corregir o añadir un detalle concreto. Más específico que «aclarar».
+p: Puntualice lo que puede generar sorpresas. | Las sorpresas en el precio rompen la confianza. | Mencionar el coste de envío desde el inicio evitó una discusión al facturar. | Puntualizar protege.
+
+#24 esclarecer
+f: esclarezco, esclarecí (irregular en presente: -zco)
+m: aclarar algo confuso o descubrir la verdad sobre un hecho.
+t: aufklären, erhellen
+c: esclarecer los hechos — den Sachverhalt aufklären | esclarecer las causas — die Ursachen klären | sin esclarecer — ungeklärt
+e: La investigación interna esclareció las causas del fallo.
+x: Die interne Untersuchung klärte die Ursachen des Fehlers auf.
+a: esclareció
+u: Formal, periodístico y jurídico. Más fuerte que «aclarar»: se trata de descubrir la verdad.
+p: Antes de culpar, hay que esclarecer los hechos. | Las primeras impresiones engañan. | El «error del becario» resultó ser un fallo del sistema. | Esclarecer antes de juzgar.
+
+#25 detallar
+f: detallo, detallé (regular)
+m: explicar algo con todos sus detalles.
+t: im Einzelnen darlegen
+c: detallar los costes — die Kosten aufschlüsseln | detallar los pasos — die Schritte erläutern | como se detalla — wie im Einzelnen dargelegt
+e: En el anexo detallamos todos los costes del proyecto.
+x: Im Anhang schlüsseln wir alle Kosten des Projekts auf.
+a: detallamos
+u: Neutro. Más exhaustivo que «explicar»; típico de documentos y presupuestos.
+p: Detalle lo que el cliente pagará. | La transparencia evita reclamaciones. | Un presupuesto desglosado se aprobó sin preguntas. | Detallar da confianza.
+
+#26 esbozar
+f: esbozo, esbocé (regular, z→c)
+m: presentar una idea o un plan solo en sus líneas principales.
+t: skizzieren, umreißen
+c: esbozar un plan — einen Plan skizzieren | esbozar una sonrisa — ein Lächeln andeuten | esbozar las ideas — die Ideen umreißen
+e: En la primera reunión solo esbozamos el plan general.
+x: Im ersten Meeting haben wir nur den groben Plan skizziert.
+a: esbozamos
+u: Neutro. Viene de «esbozo» (boceto). Contrario de «detallar».
+p: Esboce primero, detalle después. | Discutir detalles sin rumbo es perder el tiempo. | Un esquema de una página alineó al equipo antes de escribir veinte. | Del esbozo al detalle.
+
+#27 exponer
+f: expongo, expuse (irregular, como poner)
+m: presentar ideas o información de forma ordenada ante otros; también, dejar algo sin protección.
+t: darlegen, vortragen; aussetzen
+c: exponer los motivos — die Gründe darlegen | exponer un proyecto — ein Projekt vorstellen | exponerse a riesgos — sich Risiken aussetzen
+e: Expuso sus argumentos con calma y sin interrupciones.
+x: Er legte seine Argumente ruhig und ohne Unterbrechungen dar.
+a: Expuso
+u: Formal. «Exponer» presenta de forma ordenada; «exponerse» = arriesgarse.
+p: Exponga primero el problema, luego la solución. | Sin problema, la solución no convence. | «Perdemos clientes por los plazos; propongo un segundo almacén» funcionó. | Exponer en orden.
+
+#28 argumentar
+f: argumento, argumenté (regular)
+m: dar razones para defender o explicar una idea.
+t: argumentieren, begründen
+c: argumentar a favor — dafür argumentieren | argumentar que — argumentieren, dass | bien argumentado — gut begründet
+e: Argumentó que el cambio reduciría los errores a la mitad.
+x: Er argumentierte, dass die Änderung die Fehler halbieren würde.
+a: Argumentó
+u: Neutro. Más centrado en la lógica que «defender».
+p: Argumente con el interés del otro. | La gente se convence por sus propios motivos. | «Esto le ahorra horas extra» funcionó mejor que «esto es moderno». | Argumentar es ponerse en su lugar.
+
+#29 sostener
+f: sostengo, sostuve (irregular, como tener)
+m: defender una opinión con firmeza; también, sujetar algo para que no caiga.
+t: vertreten (Meinung); stützen
+c: sostener una opinión — eine Meinung vertreten | sostener que — behaupten, dass | difícil de sostener — schwer zu halten
+e: El analista sostiene que el mercado se recuperará en otoño.
+x: Der Analyst vertritt die Ansicht, dass sich der Markt im Herbst erholt.
+a: sostiene
+u: Formal en sentido de opinión. Más firme que «opinar»; sugiere mantener la postura.
+p: Sostener una opinión exige datos. | Sin pruebas, la firmeza parece terquedad. | Con tres cifras sobre la mesa, su postura convenció a todos. | Sostenga con hechos.
+
+#30 alegar
+f: alego, alegué (regular, g→gu)
+m: presentar razones o pruebas para justificar algo, sobre todo en defensa propia.
+t: vorbringen, geltend machen
+c: alegar motivos — Gründe anführen | alegar falta de tiempo — Zeitmangel geltend machen | alegar que — vorbringen, dass
+e: El proveedor alegó problemas de transporte para justificar el retraso.
+x: Der Lieferant führte Transportprobleme an, um die Verspätung zu rechtfertigen.
+a: alegó
+u: Formal y jurídico. A menudo implica que la razón podría ser una excusa.
+p: Quien siempre alega excusas pierde credibilidad. | La gente nota los patrones. | Tras la tercera «avería», el cliente cambió de proveedor. | Menos alegar, más cumplir.
+
+#31 aducir
+f: aduzco, aduje (irregular, como conducir)
+m: presentar razones o pruebas para apoyar una postura.
+t: (Gründe) anführen
+c: aducir razones — Gründe anführen | aducir motivos de salud — gesundheitliche Gründe anführen | aducir pruebas — Beweise vorbringen
+e: La empresa adujo motivos económicos para cerrar la sucursal.
+x: Das Unternehmen führte wirtschaftliche Gründe für die Schließung der Filiale an.
+a: adujo
+u: Muy formal, escrito. Similar a «alegar», pero más neutro.
+p: Las razones que se aducen deben ser verificables. | Si no, parecen pretextos. | Publicar los números del cierre calmó las críticas. | Aducir con transparencia.
+
+#32 respaldar
+f: respaldo, respaldé (regular)
+m: apoyar a una persona o una idea, o confirmarla con datos.
+t: unterstützen, untermauern
+c: respaldar una propuesta — einen Vorschlag unterstützen | respaldado por datos — durch Daten gestützt | respaldar al equipo — hinter dem Team stehen
+e: Los datos de ventas respaldan nuestra propuesta.
+x: Die Verkaufszahlen untermauern unseren Vorschlag.
+a: respaldan
+u: Neutro. Literal: «respaldo» de una silla. Sirve para personas y argumentos.
+p: Un jefe debe respaldar a su equipo en público. | La lealtad se devuelve. | El equipo defendido ante el cliente trabajó el doble la semana siguiente. | Respaldar crea compromiso.
+
+#33 avalar
+f: avalo, avalé (regular)
+m: garantizar o confirmar el valor de algo; también, responder por una deuda.
+t: bürgen für, bestätigen
+c: avalado por — bestätigt durch | avalar un préstamo — für einen Kredit bürgen | avalar la calidad — für die Qualität bürgen
+e: Veinte años de experiencia avalan nuestro servicio.
+x: Zwanzig Jahre Erfahrung bürgen für unseren Service.
+a: avalan
+u: Formal. Más fuerte que «respaldar»: implica garantía. En finanzas, «aval» = Bürgschaft.
+p: Deje que los resultados avalen su trabajo. | Los hechos pesan más que las promesas. | Tres casos de éxito convencieron más que diez folletos. | Que los resultados avalen.
+
+#34 fundamentar
+f: fundamento, fundamenté (regular)
+m: dar bases sólidas a una idea o una decisión.
+t: begründen, untermauern
+c: fundamentar una decisión — eine Entscheidung begründen | bien fundamentado — gut begründet | fundamentar con datos — mit Daten untermauern
+e: Fundamente su solicitud con cifras del último trimestre.
+x: Begründen Sie Ihren Antrag mit Zahlen aus dem letzten Quartal.
+a: Fundamente
+u: Formal. Más profundo que «justificar»: construye la base del argumento.
+p: Las decisiones grandes se fundamentan en datos. | La intuición sola es arriesgada. | El estudio de mercado evitó abrir una tienda en la calle equivocada. | Fundamentar antes de invertir.
+
+#35 sustentar
+f: sustento, sustenté (regular)
+m: mantener o apoyar algo para que no caiga; también, dar base a una idea.
+t: stützen, tragen
+c: sustentar una teoría — eine Theorie stützen | sustentar a la familia — die Familie ernähren | sustentar el crecimiento — das Wachstum tragen
+e: Las exportaciones sustentan casi la mitad de nuestros ingresos.
+x: Die Exporte tragen fast die Hälfte unserer Einnahmen.
+a: sustentan
+u: Formal. Similar a «sostener»; también, mantener económicamente.
+p: Ningún negocio debe sustentarse en un solo cliente. | Si se va, todo cae. | Diversificar a cinco clientes nos salvó cuando el mayor se marchó. | Sustentar en varios pilares.
+
+#36 radicar en
+f: radica, radicó (regular; casi siempre en 3.ª persona)
+m: tener su causa o su base en algo.
+t: liegen in, beruhen auf
+c: el problema radica en — das Problem liegt in | radicar en la falta de — am Mangel an liegen | su éxito radica en — sein Erfolg beruht auf
+e: El problema radica en la falta de comunicación entre los departamentos.
+x: Das Problem liegt im Mangel an Kommunikation zwischen den Abteilungen.
+a: radica en
+u: Formal y muy útil en análisis. Casi siempre en tercera persona: «radica en».
+p: Busque dónde radica el problema, no quién. | Culpar no resuelve nada. | El fallo radicaba en un formulario confuso, no en el empleado. | Buscar la raíz.
+
+#37 residir en
+f: reside, residió (regular)
+m: consistir en algo o tener en ello su esencia; también, vivir en un lugar.
+t: liegen in (Kern, Problem); wohnen
+c: la clave reside en — der Schlüssel liegt in | la dificultad reside en — die Schwierigkeit liegt in | residir en Madrid — in Madrid wohnen
+e: La clave del éxito reside en escuchar al cliente.
+x: Der Schlüssel zum Erfolg liegt darin, dem Kunden zuzuhören.
+a: reside en
+u: Formal. Muy similar a «radicar en», pero algo más elegante y positivo.
+p: La fuerza de un equipo reside en la confianza. | Sin confianza, nadie arriesga. | El grupo que compartía errores aprendía el doble de rápido. | Confianza ante todo.
+
+#38 corroborar
+f: corroboro, corroboré (regular)
+m: confirmar algo con nuevos datos o pruebas.
+t: bestätigen, erhärten
+c: corroborar los datos — die Daten bestätigen | corroborar una sospecha — einen Verdacht erhärten | corroborar con fuentes — mit Quellen belegen
+e: Otro estudio corroboró los resultados de la encuesta.
+x: Eine weitere Studie bestätigte die Ergebnisse der Umfrage.
+a: corroboró
+u: Formal. Implica una segunda fuente independiente; «confirmar» es más general.
+p: Corrobore antes de compartir una cifra. | Un dato falso circula rápido. | Comprobar el número con contabilidad evitó un error en la presentación. | Corroborar es profesional.
+
+#39 constatar
+f: constato, constaté (regular)
+m: comprobar y dejar claro que algo es cierto.
+t: feststellen
+c: constatar un hecho — eine Tatsache feststellen | se constata que — es wird festgestellt, dass | constatar mejoras — Verbesserungen feststellen
+e: Hemos constatado una mejora clara en los tiempos de entrega.
+x: Wir haben eine deutliche Verbesserung der Lieferzeiten festgestellt.
+a: constatado
+u: Formal, informes y actas. Más objetivo que «ver»: implica verificación.
+p: Constate los avances con cifras. | Las impresiones no convencen a nadie. | «Las quejas bajaron un 40 %» demostró el éxito del cambio. | Constatar es medir.
+
+#40 cuestionar
+f: cuestiono, cuestioné (regular)
+m: poner en duda algo o plantear preguntas críticas sobre ello.
+t: in Frage stellen
+c: cuestionar una decisión — eine Entscheidung in Frage stellen | cuestionar los datos — die Daten anzweifeln | sin cuestionar — ohne zu hinterfragen
+e: Nadie cuestionó el plan hasta que empezaron los problemas.
+x: Niemand stellte den Plan in Frage, bis die Probleme anfingen.
+a: cuestionó
+u: Neutro a formal. Puede ser constructivo (preguntar) o crítico (dudar).
+p: Cuestionar las rutinas mejora los procesos. | Muchas cosas se hacen solo por costumbre. | Preguntar «¿quién lee este informe?» eliminó dos horas semanales. | Cuestione lo habitual.
+
+#41 refutar
+f: refuto, refuté (regular)
+m: demostrar con argumentos que algo es falso.
+t: widerlegen
+c: refutar una teoría — eine Theorie widerlegen | refutar las críticas — die Kritik widerlegen | difícil de refutar — schwer zu widerlegen
+e: Los resultados refutan la idea de que el teletrabajo baja la productividad.
+x: Die Ergebnisse widerlegen die Annahme, dass Homeoffice die Produktivität senkt.
+a: refutan
+u: Formal. Más fuerte que «rebatir»: implica demostrar la falsedad.
+p: Los mitos se refutan con datos. | Las opiniones contrarias no bastan. | Las cifras de un año de teletrabajo acabaron con el debate. | Refutar con pruebas.
+
+#42 rebatir
+f: rebato, rebatí (regular)
+m: responder con argumentos a lo que otro dice para contradecirlo.
+t: entkräften, widersprechen
+c: rebatir un argumento — ein Argument entkräften | rebatir punto por punto — Punkt für Punkt widerlegen | rebatir las críticas — der Kritik entgegentreten
+e: Rebatió cada objeción con ejemplos concretos.
+x: Er entkräftete jeden Einwand mit konkreten Beispielen.
+a: Rebatió
+u: Neutro a formal. El acto de contraargumentar; «refutar» es conseguir demostrar que es falso.
+p: Rebata las ideas, no a las personas. | Atacar a alguien cierra la conversación. | «El dato no cuadra» funcionó mejor que «te equivocas». | Rebatir con respeto.
+
+#43 discrepar
+f: discrepo, discrepé (regular)
+m: tener una opinión distinta a la de otra persona.
+t: anderer Meinung sein
+c: discrepar de — nicht übereinstimmen mit | discrepar en — sich unterscheiden in | permítame discrepar — erlauben Sie mir zu widersprechen
+e: Permítame discrepar: creo que el plazo es demasiado corto.
+x: Erlauben Sie mir zu widersprechen: Ich halte die Frist für zu kurz.
+a: discrepar
+u: Formal y educado. Más suave que «no estar de acuerdo»; «permítame discrepar» es muy diplomático.
+p: Discrepar a tiempo evita errores caros. | El silencio se toma como acuerdo. | Una objeción en la reunión salvó un lanzamiento mal planificado. | Discrepar es colaborar.
+
+#44 objetar
+f: objeto, objeté (regular)
+m: presentar una razón en contra de algo.
+t: einwenden
+c: objetar algo — etwas einwenden | no tener nada que objetar — nichts einzuwenden haben | objetar que — einwenden, dass
+e: Nadie objetó nada a la nueva política de vacaciones.
+x: Niemand hatte etwas gegen die neue Urlaubsregelung einzuwenden.
+a: objetó
+u: Formal. «No tengo nada que objetar» = estoy de acuerdo.
+p: Invite a objetar antes de decidir. | Las dudas ocultas aparecen después. | Preguntar «¿qué podría fallar?» reveló un problema legal a tiempo. | Mejor objetar ahora.
+
+#45 coincidir
+f: coincido, coincidí (regular)
+m: tener la misma opinión que otro; también, ocurrir al mismo tiempo.
+t: übereinstimmen; zusammenfallen
+c: coincidir con alguien — mit jemandem übereinstimmen | coincidir en que — sich einig sein, dass | coincidir las fechas — die Termine überschneiden sich
+e: Coincido con usted en que el precio es razonable.
+x: Ich stimme Ihnen zu, dass der Preis angemessen ist.
+a: Coincido
+u: Neutro y elegante. «Coincido» es más formal que «estoy de acuerdo». También: «la reunión coincide con la feria».
+p: Empiece una negociación por lo que coincide. | El acuerdo crea un clima positivo. | Reconocer tres puntos comunes hizo fácil discutir el cuarto. | Coincidir abre puertas.
+
+#46 consensuar
+f: consensúo, consensué (regular, acento en la u)
+m: llegar a un acuerdo aceptado por todas las partes.
+t: einvernehmlich festlegen
+c: consensuar una solución — eine Lösung einvernehmlich finden | consensuar con el equipo — mit dem Team abstimmen | medidas consensuadas — einvernehmliche Maßnahmen
+e: Consensuamos el calendario con todos los departamentos.
+x: Wir haben den Zeitplan mit allen Abteilungen abgestimmt.
+a: Consensuamos
+u: Formal, política y empresa. Más participativo que «acordar»: todos aceptan.
+p: Lo consensuado se cumple mejor. | La gente defiende lo que ayudó a decidir. | El horario votado por el equipo no tuvo ninguna queja. | Consensuar compromete.
+
+#47 pactar
+f: pacto, pacté (regular)
+m: llegar a un acuerdo formal con otra parte, con condiciones.
+t: vereinbaren
+c: pactar un precio — einen Preis vereinbaren | pactar condiciones — Bedingungen aushandeln | lo pactado — das Vereinbarte
+e: Pactamos un descuento a cambio de un contrato de dos años.
+x: Wir vereinbarten einen Rabatt im Austausch für einen Zweijahresvertrag.
+a: Pactamos
+u: Formal. Implica negociación y compromiso de ambas partes; «acordar» es más general.
+p: Pacte por escrito lo importante. | La memoria de cada parte es distinta. | Un correo con lo pactado evitó una disputa meses después. | Lo pactado, escrito.
+
+#48 ceder
+f: cedo, cedí (regular)
+m: dejar de oponerse y aceptar algo; también, dar algo a otro.
+t: nachgeben; abtreten
+c: ceder ante la presión — dem Druck nachgeben | ceder el paso — Vorfahrt gewähren | ceder terreno — an Boden verlieren
+e: Al final cedimos en el precio, pero no en el plazo.
+x: Am Ende gaben wir beim Preis nach, aber nicht bei der Frist.
+a: cedimos
+u: Neutro. En negociaciones, saber en qué ceder es estratégico.
+p: Ceda en lo secundario, no en lo esencial. | Cada concesión debe tener sentido. | Bajar el precio un 3 % aseguró el contrato sin tocar la calidad. | Ceder con estrategia.
+
+#49 propiciar
+f: propicio, propicié (regular)
+m: crear las condiciones para que algo ocurra.
+t: begünstigen, ermöglichen
+c: propiciar el diálogo — den Dialog begünstigen | propiciar un cambio — einen Wandel ermöglichen | propiciar un ambiente — ein Klima schaffen
+e: Las comidas de equipo propician conversaciones más abiertas.
+x: Gemeinsame Mittagessen begünstigen offenere Gespräche.
+a: propician
+u: Formal. Más indirecto que «causar»: facilita, no obliga.
+p: Un buen líder propicia, no impone. | La gente participa cuando se siente segura. | Una sala sin mesas propició ideas que nunca salían en reuniones. | Propiciar el clima.
+
+#50 desencadenar
+f: desencadeno, desencadené (regular)
+m: provocar el inicio de algo, a menudo una serie de hechos negativos.
+t: auslösen
+c: desencadenar una crisis — eine Krise auslösen | desencadenar una reacción — eine Reaktion auslösen | desencadenar un conflicto — einen Konflikt auslösen
+e: Un pequeño error en el pedido desencadenó una cadena de retrasos.
+x: Ein kleiner Fehler in der Bestellung löste eine Kette von Verzögerungen aus.
+a: desencadenó
+u: Formal. Imagen de soltar cadenas: algo empieza y ya no se para. Suele ser negativo.
+p: Pequeños fallos pueden desencadenar grandes crisis. | Los efectos se acumulan. | Una dirección mal escrita causó tres reenvíos y un cliente perdido. | Cuidar los detalles.

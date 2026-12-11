@@ -1,0 +1,549 @@
+#548 compelling
+f: more compelling, most compelling
+m: so strong or interesting that it convinces you or holds your attention.
+t: überzeugend, fesselnd
+c: a compelling argument — ein überzeugendes Argument | compelling evidence — zwingende Beweise | a compelling story — eine fesselnde Geschichte
+e: She made a compelling case for hiring two more people.
+x: Sie lieferte ein überzeugendes Argument für zwei weitere Einstellungen.
+a: compelling
+u: Neutral to formal. Stronger than "convincing": it almost forces agreement or attention.
+p: Make your case compelling with one strong example. | Emotion plus evidence moves people. | The story of one customer waiting three days for help won the budget. | Be compelling, not just correct.
+
+#549 cogent
+f: more cogent, most cogent
+m: clear, logical and convincing.
+t: stichhaltig, schlüssig
+c: a cogent argument — ein stichhaltiges Argument | cogent reasons — triftige Gründe | cogently argued — schlüssig begründet
+e: He gave a cogent explanation of why the project ran over budget.
+x: Er gab eine schlüssige Erklärung, warum das Projekt das Budget überschritt.
+a: cogent
+u: Formal, written. "Cogent" stresses logic; "compelling" stresses force and emotional pull.
+p: A cogent argument needs no volume. | Logic convinces quietly. | Three numbers on one slide ended a debate that shouting couldn't. | Be cogent.
+
+#550 persuasive
+f: more persuasive, most persuasive
+m: good at making people believe or do something.
+t: überzeugend
+c: a persuasive argument — ein überzeugendes Argument | highly persuasive — sehr überzeugend | persuasive evidence — überzeugende Belege
+e: Her pitch was persuasive because it focused on the client's problem, not our product.
+x: Ihre Präsentation war überzeugend, weil sie sich auf das Problem des Kunden konzentrierte, nicht auf unser Produkt.
+a: persuasive
+u: Neutral, everyday. Describes people or arguments; "compelling" is stronger.
+p: The most persuasive pitches talk about the listener. | People care about their own problems. | "This saves your team ten hours a week" beat "Our tool has fifty features". | Persuade with their world.
+
+#551 plausible
+f: more plausible, most plausible
+m: seeming likely to be true or reasonable.
+t: plausibel, glaubhaft
+c: a plausible explanation — eine plausible Erklärung | perfectly plausible — durchaus plausibel | sound plausible — plausibel klingen
+e: It's plausible that the drop in sales is seasonal, but we should check.
+x: Es ist plausibel, dass der Umsatzrückgang saisonal ist, aber wir sollten es prüfen.
+a: plausible
+u: Neutral. Means "could be true", not "is true". Opposite: implausible.
+p: Plausible is not proven. | Many false explanations sound reasonable. | "It's the weather" was plausible, but a broken checkout was the real cause. | Test plausible ideas.
+
+#552 viable
+f: more viable, most viable
+m: able to work successfully, especially in the long term or financially.
+t: tragfähig, realisierbar
+c: commercially viable — wirtschaftlich tragfähig | a viable alternative — eine echte Alternative | viable option — realisierbare Option
+e: Is the plan financially viable without outside investment?
+x: Ist der Plan ohne externe Investition finanziell tragfähig?
+a: viable
+u: Formal, business. Stresses long-term survival; "feasible" only means it can be done.
+p: An idea must be viable, not just exciting. | Excitement doesn't pay salaries. | The café with great coffee but too few seats closed within a year. | Check viability early.
+
+#553 feasible
+f: more feasible, most feasible
+m: possible to do or achieve with the time, money and skills available.
+t: machbar, durchführbar
+c: technically feasible — technisch machbar | feasibility study — Machbarkeitsstudie | economically feasible — wirtschaftlich machbar
+e: A launch in March is feasible if we get the designs by January.
+x: Ein Start im März ist machbar, wenn wir die Entwürfe bis Januar bekommen.
+a: feasible
+u: Neutral to formal. "Feasible" = can be done; "viable" = will survive and work over time.
+p: Check if a deadline is feasible before agreeing. | Impossible promises damage trust. | Asking the team first turned a broken promise into an on-time delivery. | Feasible first.
+
+#554 tenable
+f: more tenable, most tenable
+m: able to be defended against criticism; reasonable to hold.
+t: haltbar, vertretbar
+c: no longer tenable — nicht mehr haltbar | a tenable position — eine vertretbare Position | hardly tenable — kaum haltbar
+e: After the audit, his position was no longer tenable.
+x: Nach der Prüfung war seine Position nicht mehr haltbar.
+a: tenable
+u: Formal. Often negative: "no longer tenable" (about positions, theories, jobs).
+p: Keep only tenable positions in a negotiation. | Weak claims undermine strong ones. | Dropping one exaggerated demand made the rest more credible. | Hold what's tenable.
+
+#555 untenable
+f: (not usually graded)
+m: impossible to defend or continue, because it is clearly wrong or unacceptable.
+t: unhaltbar
+c: an untenable position — eine unhaltbare Position | the situation became untenable — die Lage wurde unhaltbar | morally untenable — moralisch unhaltbar
+e: Working sixty hours a week has become untenable for the team.
+x: Sechzig Stunden pro Woche zu arbeiten ist für das Team unhaltbar geworden.
+a: untenable
+u: Formal. Stronger than "difficult": something must change. Opposite of "tenable".
+p: Name an untenable situation before people quit. | Silence makes it worse. | Raising the overtime issue led to two hires instead of two resignations. | Speak up when it's untenable.
+
+#556 far-fetched
+f: more far-fetched, most far-fetched
+m: very unlikely to be true; hard to believe.
+t: weit hergeholt
+c: sound far-fetched — weit hergeholt klingen | a far-fetched idea — eine abwegige Idee | not so far-fetched — gar nicht so abwegig
+e: It sounds far-fetched, but a four-day week could actually raise output.
+x: Es klingt weit hergeholt, aber eine Viertagewoche könnte die Leistung tatsächlich steigern.
+a: far-fetched
+u: Neutral to informal. Often used to admit an idea seems strange: "It may sound far-fetched, but…".
+p: Some far-fetched ideas deserve a test. | Many great changes once sounded absurd. | Working from home seemed far-fetched until it suddenly worked for millions. | Test before you dismiss.
+
+#557 robust
+f: more robust, most robust
+m: strong and unlikely to fail or break under pressure.
+t: robust, belastbar, stabil
+c: robust evidence — belastbare Belege | a robust system — ein stabiles System | robust growth — kräftiges Wachstum
+e: We need a robust backup system before we move all files to the cloud.
+x: Wir brauchen ein stabiles Backup-System, bevor wir alle Dateien in die Cloud verschieben.
+a: robust
+u: Neutral, tech and business. Also for arguments and data ("robust evidence"). Stronger than "strong" for systems.
+p: Build robust processes, not heroic people. | People get sick, systems don't. | Our checklist meant work went on smoothly while the lead was on holiday. | Robust beats heroic.
+
+#558 sound
+f: sounder, soundest
+m: based on good judgement or reliable facts; in good condition.
+t: fundiert, solide
+c: sound advice — guter Rat | financially sound — finanziell solide | sound judgement — gutes Urteilsvermögen
+e: Her advice was sound: wait until the contract is signed.
+x: Ihr Rat war vernünftig: Warten, bis der Vertrag unterschrieben ist.
+a: sound
+u: Neutral. Different from the noun "sound" (noise). "Safe and sound" = unharmed.
+p: Sound decisions rest on sound information. | Bad data leads to bad choices. | Checking the figures twice saved us from hiring for demand that didn't exist. | Keep it sound.
+
+#559 rigorous
+f: more rigorous, most rigorous
+m: very careful, thorough and exact.
+t: gründlich, streng
+c: rigorous testing — gründliche Tests | rigorous analysis — strenge Analyse | rigorous standards — strenge Maßstäbe
+e: Every update goes through rigorous testing before release.
+x: Jedes Update durchläuft vor der Veröffentlichung gründliche Tests.
+a: rigorous
+u: Formal. Stresses strict method and standards; "thorough" stresses completeness.
+p: Be rigorous where mistakes are costly. | Speed matters less than safety there. | Rigorous checks on payroll prevented a costly error last quarter. | Rigour where it counts.
+
+#560 exhaustive
+f: (not usually graded)
+m: including every possible part or detail; complete.
+t: erschöpfend, umfassend
+c: an exhaustive list — eine vollständige Liste | exhaustive research — umfassende Recherche | not exhaustive — nicht abschließend
+e: This list isn't exhaustive, but it covers the main risks.
+x: Diese Liste ist nicht vollständig, aber sie deckt die wichtigsten Risiken ab.
+a: exhaustive
+u: Formal. Not "exhausting" (tiring). "Non-exhaustive list" is common in contracts.
+p: Exhaustive isn't always better. | Readers need the key points. | A top-five risk list got discussed; the exhaustive one got ignored. | Choose wisely over exhaustively.
+
+#561 meticulous
+f: more meticulous, most meticulous
+m: very careful and paying great attention to every detail.
+t: akribisch, sorgfältig
+c: meticulous planning — akribische Planung | meticulous attention to detail — größte Sorgfalt | meticulous records — genaue Aufzeichnungen
+e: Thanks to her meticulous records, the audit took only one day.
+x: Dank ihrer akribischen Aufzeichnungen dauerte die Prüfung nur einen Tag.
+a: meticulous
+u: Neutral to formal, positive. Describes people and work; "rigorous" describes methods and standards.
+p: Be meticulous with anything legal or financial. | Small errors there grow expensive. | One wrong date in a contract cost us a month's rent. | Meticulous saves money.
+
+#562 cursory
+f: (not usually graded)
+m: done quickly and without attention to detail.
+t: flüchtig, oberflächlich
+c: a cursory glance — ein flüchtiger Blick | a cursory check — eine oberflächliche Prüfung | cursory reading — flüchtiges Lesen
+e: A cursory glance at the report showed several errors.
+x: Schon ein flüchtiger Blick auf den Bericht zeigte mehrere Fehler.
+a: cursory
+u: Formal. Neutral or critical. Opposite of "thorough". Mostly before nouns like glance, check, look.
+p: A cursory review misses what matters. | Problems hide in details. | The contract looked fine at a glance; page nine had the penalty clause. | Never cursory on contracts.
+
+#563 superficial
+f: more superficial, most superficial
+m: only on the surface, without looking deeper or understanding fully.
+t: oberflächlich
+c: superficial changes — oberflächliche Änderungen | a superficial understanding — ein oberflächliches Verständnis | superficial damage — oberflächlicher Schaden
+e: The redesign was only superficial; the real problems stayed the same.
+x: Die Neugestaltung war nur oberflächlich; die eigentlichen Probleme blieben dieselben.
+a: superficial
+u: Neutral, often critical. Can describe people (shallow) or changes and damage.
+p: Superficial fixes bring problems back. | The cause stays untouched. | A new logo didn't fix slow delivery, so customers kept leaving. | Go below the surface.
+
+#564 succinct
+f: more succinct, most succinct
+m: expressed clearly in few words.
+t: prägnant, knapp
+c: a succinct summary — eine prägnante Zusammenfassung | succinct and clear — knapp und klar | put it succinctly — es knapp ausdrücken
+e: Please keep your update succinct: three points, no more.
+x: Bitte halte dein Update knapp: drei Punkte, nicht mehr.
+a: succinct
+u: Positive. Short and clear; "terse" can be short and unfriendly.
+p: Succinct emails get answered faster. | Busy people skim. | A three-line email with one question got a reply in ten minutes. | Be succinct.
+
+#565 terse
+f: terser, tersest
+m: using very few words, sometimes in a way that seems rude.
+t: knapp, kurz angebunden
+c: a terse reply — eine knappe Antwort | terse statement — kurze Erklärung | sound terse — kurz angebunden wirken
+e: His terse reply made the client think he was annoyed.
+x: Seine knappe Antwort ließ den Kunden denken, er sei verärgert.
+a: terse
+u: Often negative: short and cold. Compare "succinct" (short and clear, positive).
+p: Avoid terse replies to clients. | Short can sound angry in writing. | Adding "Thanks for flagging this" changed how the same answer felt. | Short, but warm.
+
+#566 verbose
+f: more verbose, most verbose
+m: using more words than needed.
+t: wortreich, weitschweifig
+c: overly verbose — zu wortreich | a verbose report — ein langatmiger Bericht | verbose style — weitschweifiger Stil
+e: The first draft was too verbose, so we cut it by half.
+x: Der erste Entwurf war zu wortreich, also haben wir ihn um die Hälfte gekürzt.
+a: verbose
+u: Formal, critical. Describes writing or people. "Wordy" is the informal equivalent.
+p: Verbose writing hides good ideas. | Readers give up before the point. | Cutting the report from ten pages to four got it read by the board. | Cut the verbose.
+
+#567 long-winded
+f: more long-winded, most long-winded
+m: speaking or writing for too long in a boring way.
+t: langatmig
+c: a long-winded explanation — eine langatmige Erklärung | long-winded meeting — ausuferndes Meeting | get long-winded — ausschweifend werden
+e: Sorry for the long-winded email; here's the short version.
+x: Entschuldigung für die langatmige E-Mail; hier ist die Kurzfassung.
+a: long-winded
+u: Informal to neutral, critical. Used more in speech than "verbose"; describes talks, emails and people.
+p: Long-winded updates lose people. | Attention drops after a minute. | A two-minute stand-up beat our old half-hour status rounds. | Get to the point.
+
+#568 convoluted
+f: more convoluted, most convoluted
+m: very complicated and hard to follow.
+t: verschachtelt, verworren
+c: a convoluted process — ein umständlicher Prozess | convoluted logic — verworrene Logik | a convoluted sentence — ein verschachtelter Satz
+e: The approval process is so convoluted that people avoid it.
+x: Der Freigabeprozess ist so umständlich, dass ihn alle meiden.
+a: convoluted
+u: Formal, critical. Suggests unnecessary twists; "complex" can be neutral.
+p: Convoluted processes invite shortcuts. | People avoid what's painful. | Simplifying approval to one click ended all the side deals. | Untangle the convoluted.
+
+#569 intricate
+f: more intricate, most intricate
+m: having many small parts or details that are connected in a complicated way.
+t: kompliziert, verwickelt, kunstvoll
+c: intricate details — komplizierte Details | an intricate design — ein kunstvolles Design | intricate relationships — verwickelte Beziehungen
+e: The tax rules for cross-border work are intricate, so ask an expert.
+x: Die Steuerregeln für grenzüberschreitende Arbeit sind kompliziert, also frag einen Experten.
+a: intricate
+u: Neutral, often admiring (intricate patterns). "Convoluted" is critical; "intricate" can be beautiful.
+p: Respect intricate systems before changing them. | Hidden links break easily. | Removing one "useless" field crashed three reports downstream. | Map the intricate first.
+
+#570 elaborate
+f: more elaborate, most elaborate (adjective; stress on -rate: i-LAB-or-ut)
+m: having many detailed parts; carefully planned and complicated.
+t: aufwendig, ausgefeilt
+c: an elaborate plan — ein ausgeklügelter Plan | elaborate preparations — aufwendige Vorbereitungen | an elaborate system — ein aufwendiges System
+e: We don't need an elaborate dashboard, just three key numbers.
+x: Wir brauchen kein aufwendiges Dashboard, nur drei wichtige Zahlen.
+a: elaborate
+u: Neutral; can be admiring or critical (too much). Different pronunciation from the verb "to elaborate".
+p: Simple tools beat elaborate ones nobody uses. | Complexity reduces adoption. | The team used a shared spreadsheet daily but ignored the elaborate app. | Skip the elaborate.
+
+#571 nuanced
+f: more nuanced, most nuanced
+m: showing awareness of small differences; not simple or extreme.
+t: differenziert, nuanciert
+c: a nuanced view — eine differenzierte Sicht | nuanced approach — differenzierter Ansatz | more nuanced — differenzierter
+e: The issue needs a more nuanced answer than yes or no.
+x: Die Frage braucht eine differenziertere Antwort als ja oder nein.
+a: nuanced
+u: Positive, formal. Very useful to avoid black-and-white positions in discussions.
+p: Nuanced answers build trust. | People know reality is rarely simple. | "It works well for small teams, less for large ones" sounded more honest than "It's great". | Be nuanced.
+
+#572 granular
+f: more granular, most granular
+m: very detailed, broken down into small parts.
+t: kleinteilig, detailliert
+c: granular data — detaillierte Daten | a granular level — eine detaillierte Ebene | get granular — ins Detail gehen
+e: We need more granular data to see which region is losing money.
+x: Wir brauchen detailliertere Daten, um zu sehen, welche Region Geld verliert.
+a: granular
+u: Business and tech jargon. "Get granular" = go into fine detail. Opposite: high-level.
+p: Go granular when averages hide problems. | An average can look fine while parts fail. | Overall sales were steady, but region-level data showed one shop losing heavily. | Get granular.
+
+#573 holistic
+f: more holistic, most holistic
+m: looking at the whole of something and how its parts connect, not just single parts.
+t: ganzheitlich
+c: a holistic approach — ein ganzheitlicher Ansatz | holistic view — Gesamtbetrachtung | holistic health — ganzheitliche Gesundheit
+e: We need a holistic approach to customer service, not quick fixes.
+x: Wir brauchen einen ganzheitlichen Ansatz für den Kundenservice, keine schnellen Lösungen.
+a: holistic
+u: Formal; sometimes empty buzzword. Make it concrete with an example of how parts connect.
+p: Look at problems holistically. | Fixing one part can break another. | Faster sales without more support staff created angry customers. | See the whole.
+
+#574 overarching
+f: (not usually graded)
+m: covering or connecting everything; the most important and general.
+t: übergreifend, übergeordnet
+c: an overarching goal — ein übergeordnetes Ziel | overarching theme — durchgehendes Thema | overarching strategy — Gesamtstrategie
+e: Our overarching goal is to make the product easier to use.
+x: Unser übergeordnetes Ziel ist, das Produkt einfacher zu machen.
+a: overarching
+u: Formal. Useful in strategy talk: one goal that connects many smaller ones.
+p: Give every project one overarching goal. | It settles small arguments. | "Easier to use" decided between two features in five minutes. | One overarching aim.
+
+#575 pivotal
+f: more pivotal, most pivotal
+m: extremely important, because other things depend on it.
+t: entscheidend, zentral
+c: a pivotal role — eine entscheidende Rolle | pivotal moment — Wendepunkt | pivotal decision — Schlüsselentscheidung
+e: She played a pivotal role in winning the contract.
+x: Sie spielte eine entscheidende Rolle beim Gewinn des Auftrags.
+a: pivotal
+u: Formal. Stronger than "important": everything turns on it (from "pivot").
+p: Recognize pivotal people publicly. | Recognition keeps key talent. | The engineer thanked by name in the all-hands turned down a competitor's offer. | Honour pivotal work.
+
+#576 paramount
+f: (not usually graded)
+m: more important than anything else.
+t: vorrangig, von größter Bedeutung
+c: of paramount importance — von größter Wichtigkeit | safety is paramount — Sicherheit hat Vorrang | paramount concern — oberstes Anliegen
+e: In this project, data security is paramount.
+x: In diesem Projekt hat Datensicherheit oberste Priorität.
+a: paramount
+u: Formal, strong. Usually after the verb ("is paramount"). Use it for one thing only, or it loses force.
+p: Only one thing can be paramount. | If everything is top priority, nothing is. | Declaring safety paramount made the late delivery decision easy. | Choose your paramount.
+
+#577 instrumental
+f: (not usually graded)
+m: very important in helping something happen.
+t: maßgeblich, ausschlaggebend
+c: instrumental in — maßgeblich beteiligt an | play an instrumental role — eine maßgebliche Rolle spielen | be instrumental to — entscheidend sein für
+e: His contacts were instrumental in opening the Asian market.
+x: Seine Kontakte waren maßgeblich für die Erschließung des asiatischen Marktes.
+a: instrumental
+u: Formal, usually "instrumental in". Also means "without singing" for music.
+p: Name who was instrumental in a success. | Credit motivates future effort. | Thanking the intern who found the key data made her the most engaged person on the team. | Credit the instrumental.
+
+#578 integral
+f: (not usually graded)
+m: necessary and important as a part of a whole.
+t: wesentlich, integral
+c: an integral part — ein fester Bestandteil | integral to — wesentlich für | integral role — zentrale Rolle
+e: Customer feedback is an integral part of our design process.
+x: Kundenfeedback ist ein fester Bestandteil unseres Designprozesses.
+a: integral
+u: Formal. "Integral part" is the most common phrase. Stress: IN-tegral (UK) or in-TEG-ral.
+p: Make quality integral, not an extra step. | Extra steps get skipped under pressure. | Tests written with the code caught bugs that end-of-project checks missed. | Build it in.
+
+#731 nonetheless
+f: adverb; often at the start or end of a clause
+m: despite what has just been said.
+t: nichtsdestotrotz, dennoch
+c: but nonetheless — aber dennoch | nonetheless important — dennoch wichtig | it was nonetheless — es war dennoch
+e: The budget is tight; nonetheless, we'll keep the training programme.
+x: Das Budget ist knapp; dennoch behalten wir das Schulungsprogramm bei.
+a: nonetheless
+u: Formal. Same as "nevertheless"; "still" or "even so" are more informal.
+p: Some investments are worth it nonetheless. | Cutting them costs more later. | We kept training in the crisis year, and those staff led the recovery. | Invest nonetheless.
+
+#732 notwithstanding
+f: preposition or adverb; can come before or after its noun
+m: despite something; without being prevented by it.
+t: ungeachtet, trotz
+c: notwithstanding the above — ungeachtet des Vorstehenden | notwithstanding the costs — trotz der Kosten | these problems notwithstanding — trotz dieser Probleme
+e: Notwithstanding the delays, the client was happy with the result.
+x: Trotz der Verzögerungen war der Kunde mit dem Ergebnis zufrieden.
+a: Notwithstanding
+u: Very formal, legal. Can follow the noun ("the delays notwithstanding"). "Despite" is the everyday word.
+p: Quality can win, delays notwithstanding. | Clients remember the result longest. | The late but excellent report earned us the next contract. | Deliver quality, notwithstanding pressure.
+
+#733 albeit
+f: conjunction; used before an adjective, adverb or phrase, not a full clause
+m: although; used to add a limiting point.
+t: wenn auch
+c: albeit slowly — wenn auch langsam | albeit briefly — wenn auch kurz | albeit with difficulty — wenn auch mit Mühe
+e: Sales are growing, albeit more slowly than we hoped.
+x: Der Umsatz wächst, wenn auch langsamer als erhofft.
+a: albeit
+u: Formal. Followed by a short phrase, not a full sentence: "albeit slowly", not "albeit it is slow".
+p: Progress counts, albeit small. | Small gains compound. | One percent better each week was a thirty percent gain by spring. | Keep going, albeit slowly.
+
+#734 conversely
+f: adverb; usually at the start of a sentence
+m: in an opposite way; looking at it from the other direction.
+t: umgekehrt
+c: and conversely — und umgekehrt | conversely, if — umgekehrt, wenn | conversely, a drop — umgekehrt ein Rückgang
+e: Higher prices may reduce demand; conversely, discounts may raise it.
+x: Höhere Preise können die Nachfrage senken; umgekehrt können Rabatte sie steigern.
+a: conversely
+u: Formal. Introduces the reverse of a relationship, not just a different fact; "by contrast" is for differences.
+p: Look at a rule conversely to test it. | The reverse often reveals hidden assumptions. | If fast replies please clients, then conversely slow ones may be why they leave. | Turn it around.
+
+#735 by contrast
+f: adverbial phrase; also "in contrast"
+m: used to show a clear difference between two things.
+t: im Gegensatz dazu
+c: by contrast with — im Gegensatz zu | in stark contrast — in starkem Gegensatz | by contrast, our — im Gegensatz dazu, unser
+e: Our old supplier took a week; by contrast, the new one delivers in two days.
+x: Unser alter Lieferant brauchte eine Woche; im Gegensatz dazu liefert der neue in zwei Tagen.
+a: by contrast
+u: Neutral to formal. Shows difference; "conversely" shows a reversed relationship.
+p: Use contrast to make a choice obvious. | Side by side, differences jump out. | Two days by contrast with seven needed no further argument. | Let contrast speak.
+
+#736 that said
+f: phrase; at the start of a sentence, followed by a comma
+m: used to add a point that limits or balances what you just said.
+t: allerdings, das heißt aber auch
+c: that said, — allerdings | having said that — dennoch | that being said — davon abgesehen
+e: The new tool is great. That said, it takes a week to learn.
+x: Das neue Tool ist großartig. Allerdings braucht man eine Woche, um es zu lernen.
+a: That said
+u: Neutral, spoken and written. Very natural way to add balance; "having said that" is similar.
+p: Balanced feedback is heard better. | Pure praise or pure criticism sounds biased. | "Great draft. That said, the intro is too long" got a quick fix without hurt feelings. | Praise, that said, improve.
+
+#737 even so
+f: phrase; usually at the start of a sentence
+m: despite what has just been said.
+t: trotzdem, dennoch
+c: even so, — trotzdem | but even so — aber trotzdem | even so, it's — dennoch ist es
+e: The price is high. Even so, it's cheaper than hiring someone.
+x: Der Preis ist hoch. Trotzdem ist es billiger, als jemanden einzustellen.
+a: Even so
+u: Neutral, spoken. Less formal than "nonetheless"; same meaning as "still".
+p: Admit the downside, then say "even so". | Honesty makes the argument stronger. | "It's expensive. Even so, it pays for itself in four months." | Even so wins trust.
+
+#738 hence
+f: adverb; formal; often without a verb ("hence the delay")
+m: for this reason; as a result.
+t: daher, deshalb
+c: hence the delay — daher die Verzögerung | and hence — und daher | hence the need for — daher der Bedarf an
+e: The supplier closed for a week, hence the delay.
+x: Der Lieferant hatte eine Woche geschlossen, daher die Verzögerung.
+a: hence
+u: Formal. Can stand without a verb: "hence the name". "So" is the everyday word.
+p: Link cause and effect clearly. | People accept results they can trace. | "Two staff were ill, hence the late report" ended the questions. | Show the hence.
+
+#739 thereby
+f: adverb; formal; usually before an -ing form
+m: as a result of this action.
+t: dadurch, somit
+c: thereby reducing — wodurch sich verringert | thereby ensuring — somit sicherstellen | thereby avoiding — dadurch vermeiden
+e: We automated invoicing, thereby saving ten hours a week.
+x: Wir haben die Rechnungsstellung automatisiert und dadurch zehn Stunden pro Woche gespart.
+a: thereby
+u: Formal, writing. Usually followed by an -ing verb that names the result.
+p: Name the result of every change. | Benefits not stated are not noticed. | "We moved meetings online, thereby saving two travel days a month." | Say what it thereby achieves.
+
+#740 thus
+f: adverb; formal
+m: as a result; also, in this way.
+t: somit, so
+c: and thus — und somit | thus far — bisher | thus ensuring — womit sichergestellt wird
+e: All tests passed; thus, we can release the update today.
+x: Alle Tests sind bestanden; somit können wir das Update heute veröffentlichen.
+a: thus
+u: Formal. "Thus far" = so far. In speech "so" is more natural.
+p: End analysis with a clear conclusion. | Facts without a conclusion leave people unsure. | "Costs fell, quality held; thus, we'll keep the new supplier." | State what thus follows.
+
+#741 whereby
+f: conjunction; formal
+m: by which; through which.
+t: wodurch, wobei
+c: a system whereby — ein System, bei dem | an agreement whereby — eine Vereinbarung, wonach | a process whereby — ein Verfahren, wodurch
+e: We have a system whereby every new hire gets a mentor.
+x: Wir haben ein System, bei dem jeder Neue einen Mentor bekommt.
+a: whereby
+u: Formal. Often after "a system", "a scheme", "an arrangement". Explains how something works.
+p: Describe processes with whereby. | It explains the mechanism in one sentence. | "A rule whereby nobody books meetings on Friday" was easy to understand. | Show the whereby.
+
+#742 insofar as
+f: conjunction; formal (also "in so far as")
+m: to the extent that.
+t: insofern als
+c: insofar as possible — soweit möglich | insofar as it concerns — soweit es betrifft | only insofar as — nur insofern als
+e: I agree with the plan insofar as it doesn't affect the launch date.
+x: Ich stimme dem Plan zu, soweit er das Startdatum nicht beeinflusst.
+a: insofar as
+u: Formal. Limits agreement or a statement to a certain degree.
+p: Agree insofar as you can. | Partial agreement keeps the talk going. | "I support it insofar as the budget holds" kept both sides at the table. | Agree insofar as possible.
+
+#743 inasmuch as
+f: conjunction; formal
+m: to the extent that; also, because.
+t: insofern als; da
+c: inasmuch as possible — soweit möglich | only inasmuch as — nur insoweit, als | inasmuch as it — da es
+e: The project was a success inasmuch as it taught us what customers really want.
+x: Das Projekt war insofern ein Erfolg, als es uns zeigte, was Kunden wirklich wollen.
+a: inasmuch as
+u: Very formal, rare in speech. Like "insofar as", but can also mean "because".
+p: Even failures succeed inasmuch as they teach. | Lessons are a return on the cost. | The failed product showed us the feature that later sold best. | Count what it taught.
+
+#744 provided that
+f: conjunction; also "provided" alone
+m: only if a certain condition is met.
+t: vorausgesetzt, dass
+c: provided that you — vorausgesetzt, dass du | provided that it — sofern es | provided all goes well — wenn alles gut geht
+e: We can deliver by Friday, provided that we get the files today.
+x: Wir können bis Freitag liefern, vorausgesetzt, wir bekommen die Dateien heute.
+a: provided that
+u: Neutral to formal. Stronger than "if": it sets a clear condition. "Providing that" is also used.
+p: Make promises with clear conditions. | Conditions protect both sides. | "Friday, provided the files arrive today" kept us honest when they arrived Wednesday. | Promise, provided that.
+
+#745 granted
+f: adverb or conjunction; usually at the start
+m: used to admit that something is true before making another point.
+t: zugegeben
+c: granted, — zugegeben | granted that — zugegeben, dass | take for granted — für selbstverständlich halten
+e: Granted, the new system is slower, but it's far more secure.
+x: Zugegeben, das neue System ist langsamer, aber es ist viel sicherer.
+a: Granted
+u: Neutral, spoken and written. Concedes a point to strengthen yours. "Take for granted" is different: assume without thanks.
+p: Grant the other side's point first. | People listen when they feel heard. | "Granted, it costs more. But it lasts three times longer." | Concede, then convince.
+
+#746 admittedly
+f: adverb
+m: used when you accept that something is true, especially something against your view.
+t: zugegebenermaßen
+c: admittedly small — zugegebenermaßen klein | admittedly, it's — zugegeben, es ist | although admittedly — obwohl zugegebenermaßen
+e: The sample was admittedly small, but the trend is clear.
+x: Die Stichprobe war zugegebenermaßen klein, aber der Trend ist klar.
+a: admittedly
+u: Neutral to formal. Similar to "granted", but fits inside a sentence more easily.
+p: Admit weaknesses before others find them. | It makes the rest believable. | "Admittedly, we're new; that's why we offer a free trial" won the client. | Admittedly is a strength.
+
+#747 arguably
+f: adverb
+m: used to say that something can reasonably be claimed, though not everyone may agree.
+t: wohl, man könnte sagen
+c: arguably the best — wohl der Beste | arguably more important — wohl wichtiger | arguably the most — vermutlich der/die/das meiste
+e: She is arguably the best negotiator in the company.
+x: Sie ist wohl die beste Verhandlerin in der Firma.
+a: arguably
+u: Neutral to formal. Softens a strong claim while still making it.
+p: Use arguably for bold but fair claims. | It invites agreement instead of resistance. | "Arguably our biggest risk is staff burnout" started a real discussion. | Claim, arguably.
+
+#748 ostensibly
+f: adverb; formal
+m: seeming to be true on the surface, though perhaps not really true.
+t: vorgeblich, angeblich
+c: ostensibly because — angeblich weil | ostensibly to — vorgeblich um | ostensibly simple — scheinbar einfach
+e: The meeting was ostensibly about budgets, but it was really about who leads the team.
+x: Das Meeting ging vorgeblich um Budgets, aber eigentlich darum, wer das Team führt.
+a: ostensibly
+u: Formal. Suggests a hidden real reason. "Supposedly" and "apparently" are less formal.
+p: Look past what a conflict is ostensibly about. | The real issue is often personal. | The "font debate" ostensibly about design was about who got credit. | Ask what's really going on.
+
+#797 in light of
+f: prepositional phrase (also "in the light of", UK)
+m: because of; taking into account.
+t: angesichts, im Hinblick auf
+c: in light of recent events — angesichts der jüngsten Ereignisse | in light of this — vor diesem Hintergrund | in light of the feedback — angesichts des Feedbacks
+e: In light of the feedback, we've changed the onboarding process.
+x: Angesichts des Feedbacks haben wir den Onboarding-Prozess geändert.
+a: In light of
+u: Formal, very common in business emails. Shows a decision is a reaction to new information.
+p: Explain changes in light of new facts. | It shows the decision is reasoned. | "In light of rising costs, we're changing suppliers" met little resistance. | Changes need context.

@@ -1,0 +1,494 @@
+#306 el enfoque
+f: el enfoque, los enfoques
+m: la manera de ver o tratar un asunto; el punto en que se centra la atención.
+t: Ansatz, Fokus
+c: un enfoque distinto — ein anderer Ansatz | cambiar de enfoque — den Ansatz ändern | enfoque práctico — praktischer Ansatz
+e: Necesitamos un enfoque más práctico para formar a los nuevos.
+x: Wir brauchen einen praktischeren Ansatz, um die Neuen einzuarbeiten.
+a: enfoque
+u: Neutro y muy frecuente. «Enfoque» es la manera de abordar; «planteamiento» incluye cómo se formula el problema.
+p: A veces el problema no es el esfuerzo, sino el enfoque. | Trabajar más en la dirección equivocada no ayuda. | Pasar de manuales a prácticas reales redujo la formación de un mes a una semana. | Revise el enfoque.
+
+#307 el planteamiento
+f: el planteamiento, los planteamientos
+m: la forma de presentar o estructurar un problema o un plan.
+t: Ansatz, Fragestellung
+c: el planteamiento inicial — der ursprüngliche Ansatz | un planteamiento claro — eine klare Darstellung | replantear el planteamiento — den Ansatz überdenken
+e: El planteamiento del proyecto era bueno, pero el presupuesto no alcanzaba.
+x: Der Ansatz des Projekts war gut, aber das Budget reichte nicht.
+a: planteamiento
+u: Formal. Viene de «plantear». Se refiere a cómo se concibe y organiza algo.
+p: Un buen planteamiento ahorra la mitad del trabajo. | Si la pregunta es mala, la respuesta también. | Preguntar «¿por qué se van los clientes?» en vez de «¿cómo vender más?» cambió todo. | Plantear bien es resolver.
+
+#308 la perspectiva
+f: la perspectiva, las perspectivas
+m: el punto de vista desde el que se mira algo; también, lo que se espera del futuro.
+t: Sichtweise; Aussicht
+c: desde mi perspectiva — aus meiner Sicht | perspectivas de futuro — Zukunftsaussichten | con perspectiva — mit Abstand
+e: Desde la perspectiva del cliente, el proceso es demasiado largo.
+x: Aus Sicht des Kunden ist der Prozess zu lang.
+a: perspectiva
+u: Neutro. Dos sentidos: punto de vista y expectativas («buenas perspectivas»).
+p: Mire su producto desde la perspectiva del usuario. | Lo obvio para usted no lo es para él. | Ver a un cliente usar la web reveló tres pasos inútiles. | Cambiar de perspectiva aclara.
+
+#309 la óptica
+f: la óptica, las ópticas
+m: la manera particular de ver o analizar un asunto.
+t: Blickwinkel
+c: desde esta óptica — aus diesem Blickwinkel | una óptica diferente — ein anderer Blickwinkel | bajo la óptica de — unter dem Gesichtspunkt
+e: Desde una óptica financiera, el proyecto no es rentable.
+x: Aus finanzieller Sicht ist das Projekt nicht rentabel.
+a: óptica
+u: Formal. Casi sinónimo de «perspectiva», más técnico. También tienda de gafas.
+p: Analice cada decisión desde varias ópticas. | Lo rentable puede ser injusto, lo justo caro. | El cierre ahorraba dinero, pero bajo la óptica del equipo era una traición. | Varias ópticas, mejor decisión.
+
+#310 el matiz
+f: el matiz, los matices
+m: una pequeña diferencia de significado, tono o color.
+t: Nuance
+c: con matices — mit Einschränkungen | un matiz importante — eine wichtige Nuance | sin matices — undifferenziert
+e: Estoy de acuerdo, con un matiz: el plazo debe ser realista.
+x: Ich stimme zu, mit einer Einschränkung: Die Frist muss realistisch sein.
+a: matiz
+u: Neutro. Verbo: «matizar». «Con matices» = no del todo.
+p: Los matices evitan malentendidos. | Un sí rotundo puede crear expectativas falsas. | «Sí, con un matiz» protegió al equipo de un plazo imposible. | Matice su sí.
+
+#311 el pormenor
+f: el pormenor, los pormenores
+m: un detalle o aspecto secundario de un asunto.
+t: Einzelheit
+c: los pormenores del acuerdo — die Einzelheiten der Vereinbarung | con todo pormenor — bis ins Einzelne | entrar en pormenores — ins Detail gehen
+e: Le enviaré los pormenores del contrato por correo.
+x: Ich schicke Ihnen die Einzelheiten des Vertrags per E-Mail.
+a: pormenores
+u: Formal, casi siempre en plural. Sinónimo culto de «detalles».
+p: Deje los pormenores para el correo, no para la reunión. | La reunión es para decidir. | Una reunión de quince minutos y un correo detallado funcionaron mejor que una hora. | Pormenores por escrito.
+
+#312 la salvedad
+f: la salvedad, las salvedades
+m: una excepción o una advertencia que limita lo que se dice.
+t: Vorbehalt, Ausnahme
+c: con la salvedad de — mit Ausnahme von | hacer una salvedad — einen Vorbehalt machen | sin salvedades — ohne Einschränkung
+e: El informe es positivo, con la salvedad de los costes de envío.
+x: Der Bericht ist positiv, mit Ausnahme der Versandkosten.
+a: salvedad
+u: Formal. Muy útil para valoraciones equilibradas.
+p: Haga salvedades claras en sus compromisos. | Protegen ante imprevistos. | «Entrega el lunes, con la salvedad de festivos» evitó una queja. | Salvedad a tiempo.
+
+#313 la premisa
+f: la premisa, las premisas
+m: una idea que se da por cierta y sirve de base a un razonamiento.
+t: Prämisse
+c: partir de la premisa — von der Prämisse ausgehen | una premisa falsa — eine falsche Prämisse | bajo la premisa de que — unter der Voraussetzung, dass
+e: Partimos de la premisa de que la demanda seguirá creciendo.
+x: Wir gehen von der Prämisse aus, dass die Nachfrage weiter steigt.
+a: premisa
+u: Formal. Similar a «supuesto», pero más ligado a la lógica.
+p: Revise la premisa antes que el plan. | Si la base falla, todo falla. | Creíamos que los mayores no comprarían online; fueron nuestros mejores clientes. | Premisas a prueba.
+
+#314 el supuesto
+f: el supuesto, los supuestos
+m: algo que se acepta como cierto sin comprobarlo; también, un caso posible.
+t: Annahme, Fall
+c: en el supuesto de que — für den Fall, dass | partir de un supuesto — von einer Annahme ausgehen | supuestos prácticos — Fallbeispiele
+e: En el supuesto de que el proveedor falle, tenemos un plan B.
+x: Für den Fall, dass der Lieferant ausfällt, haben wir einen Plan B.
+a: supuesto
+u: Formal. «En el supuesto de que» + subjuntivo. «Por supuesto» = claro.
+p: Prepare respuestas para cada supuesto razonable. | La improvisación cuesta cara. | Tener un segundo proveedor salvó la temporada alta. | Pensar en supuestos.
+
+#315 la hipótesis
+f: la hipótesis, las hipótesis (igual en plural)
+m: una suposición que se formula para comprobarla después.
+t: Hypothese
+c: plantear una hipótesis — eine Hypothese aufstellen | confirmar la hipótesis — die Hypothese bestätigen | en la hipótesis de — angenommen, dass
+e: Nuestra hipótesis es que los clientes abandonan por el precio del envío.
+x: Unsere Hypothese ist, dass Kunden wegen der Versandkosten abspringen.
+a: hipótesis
+u: Formal, científico. Más precisa que «idea»: se puede comprobar.
+p: Trate sus ideas como hipótesis. | Así se atreve a comprobarlas. | Probar el envío gratis una semana confirmó la hipótesis con datos. | Hipótesis, prueba, decisión.
+
+#316 el fundamento
+f: el fundamento, los fundamentos
+m: la base o razón en la que se apoya algo.
+t: Grundlage
+c: sin fundamento — grundlos | los fundamentos — die Grundlagen | tener fundamento — begründet sein
+e: Esas críticas no tienen ningún fundamento.
+x: Diese Kritik entbehrt jeder Grundlage.
+a: fundamento
+u: Formal. «Sin fundamento» = sin base. En plural, conocimientos básicos.
+p: Domine los fundamentos antes de innovar. | Lo avanzado se apoya en lo básico. | El vendedor que conocía bien el producto cerraba más que el más simpático. | Fundamentos primero.
+
+#317 el pilar
+f: el pilar, los pilares
+m: un elemento esencial que sostiene un sistema u organización.
+t: Grundpfeiler
+c: un pilar fundamental — ein Grundpfeiler | los tres pilares — die drei Säulen | pilar de la empresa — Stütze des Unternehmens
+e: La atención al cliente es un pilar de nuestra estrategia.
+x: Der Kundenservice ist ein Grundpfeiler unserer Strategie.
+a: pilar
+u: Neutro, figurado. También para personas: «es un pilar del equipo».
+p: Defina pocos pilares, pero claros. | Demasiadas prioridades confunden. | Tres pilares cupieron en una diapositiva y todos los recordaron. | Pocos pilares, firmes.
+
+#318 el eje
+f: el eje, los ejes
+m: la idea o el elemento central alrededor del cual gira algo.
+t: Achse; Kernpunkt
+c: eje central — zentrale Achse | girar en torno a un eje — sich um eine Achse drehen | eje del debate — Kernpunkt der Debatte
+e: La sostenibilidad será el eje de nuestra próxima campaña.
+x: Nachhaltigkeit wird der Kernpunkt unserer nächsten Kampagne sein.
+a: eje
+u: Neutro, figurado. Estructura: todo lo demás gira en torno al eje.
+p: Una campaña necesita un solo eje. | Varios mensajes se anulan. | «Hecho para durar» fue el eje que unió producto, precio y publicidad. | Un eje claro.
+
+#319 el núcleo
+f: el núcleo, los núcleos
+m: la parte central y más importante de algo.
+t: Kern
+c: el núcleo del problema — der Kern des Problems | núcleo duro — harter Kern | núcleo familiar — Familienkern
+e: El núcleo del problema está en la planificación, no en las personas.
+x: Der Kern des Problems liegt in der Planung, nicht bei den Personen.
+a: núcleo
+u: Neutro a formal. Más técnico que «centro».
+p: Vaya al núcleo antes que a los síntomas. | Tratar síntomas no cura. | Las horas extra eran síntoma; el núcleo era una mala planificación. | Al núcleo.
+
+#320 el meollo
+f: el meollo (casi siempre singular)
+m: la parte esencial y más importante de un asunto.
+t: Kern (der Sache)
+c: el meollo del asunto — der Kern der Sache | ir al meollo — zum Kern kommen | entrar en el meollo — zum Wesentlichen kommen
+e: Vamos al meollo del asunto: necesitamos más presupuesto.
+x: Kommen wir zum Kern der Sache: Wir brauchen mehr Budget.
+a: meollo
+u: Coloquial a neutro. «El meollo del asunto/de la cuestión» es la expresión típica.
+p: En reuniones largas, vaya al meollo. | La atención se pierde rápido. | «El meollo: o contratamos o retrasamos» desbloqueó la decisión. | Al meollo.
+
+#321 el quid
+f: el quid (sin plural)
+m: el punto clave o la causa principal de algo.
+t: springender Punkt
+c: el quid de la cuestión — der springende Punkt | ahí está el quid — da liegt der Hase im Pfeffer | dar con el quid — den Kern treffen
+e: El quid de la cuestión es quién paga el transporte.
+x: Der springende Punkt ist, wer den Transport bezahlt.
+a: quid
+u: Culto, del latín. Casi siempre «el quid de la cuestión».
+p: Encuentre el quid y el resto se simplifica. | Muchas discusiones giran alrededor de él sin nombrarlo. | Nombrar «quién paga el transporte» cerró el acuerdo en minutos. | Diga el quid.
+
+#322 el trasfondo
+f: el trasfondo, los trasfondos
+m: lo que hay detrás de algo y lo explica, aunque no se vea a primera vista.
+t: Hintergrund
+c: trasfondo político — politischer Hintergrund | el trasfondo del conflicto — der Hintergrund des Konflikts | con un trasfondo de — vor dem Hintergrund von
+e: Detrás de la queja había un trasfondo de cansancio acumulado.
+x: Hinter der Beschwerde steckte ein Hintergrund aufgestauter Müdigkeit.
+a: trasfondo
+u: Formal. Más profundo que «contexto»: lo que no se dice abiertamente.
+p: Escuche el trasfondo de cada queja. | La queja visible no siempre es la real. | La pelea por la sala de reuniones escondía la falta de espacio para todos. | Escuchar el trasfondo.
+
+#323 la coyuntura
+f: la coyuntura, las coyunturas
+m: la situación del momento, sobre todo la económica.
+t: Lage; Konjunktur
+c: la coyuntura económica — die Wirtschaftslage | en la coyuntura actual — in der aktuellen Lage | aprovechar la coyuntura — die Gelegenheit nutzen
+e: En la coyuntura actual, no conviene subir los precios.
+x: In der aktuellen Lage ist es nicht ratsam, die Preise zu erhöhen.
+a: coyuntura
+u: Formal, económico y periodístico. Se refiere a la situación temporal.
+p: Adapte la estrategia a la coyuntura. | Lo que funcionó ayer puede fallar hoy. | En plena inflación, la oferta de pago a plazos aumentó las ventas. | Leer la coyuntura.
+
+#324 la tesitura
+f: la tesitura, las tesituras
+m: una situación, normalmente difícil, en la que hay que decidir.
+t: (schwierige) Lage
+c: en esta tesitura — in dieser Lage | una tesitura difícil — eine schwierige Lage | ante esta tesitura — angesichts dieser Lage
+e: En esta tesitura, lo mejor es hablar claro con el cliente.
+x: In dieser Lage ist es das Beste, offen mit dem Kunden zu sprechen.
+a: tesitura
+u: Formal, algo culto. Casi siempre una situación complicada.
+p: En una tesitura difícil, la transparencia ayuda. | La incertidumbre genera rumores. | Explicar el retraso con honestidad mantuvo al cliente. | Claridad en la tesitura.
+
+#325 la encrucijada
+f: la encrucijada, las encrucijadas
+m: un momento en que hay que elegir entre caminos muy distintos.
+t: Scheideweg
+c: estar en una encrucijada — am Scheideweg stehen | una encrucijada histórica — ein historischer Wendepunkt | salir de la encrucijada — einen Ausweg finden
+e: La empresa está en una encrucijada: crecer o especializarse.
+x: Das Unternehmen steht am Scheideweg: wachsen oder sich spezialisieren.
+a: encrucijada
+u: Neutro, figurado. Literal: cruce de caminos.
+p: En una encrucijada, vuelva a sus valores. | Los valores orientan cuando faltan datos. | Elegir la calidad sobre el volumen nos dio los clientes más fieles. | Valores en la encrucijada.
+
+#326 la disyuntiva
+f: la disyuntiva, las disyuntivas
+m: una situación en la que hay que elegir entre dos opciones.
+t: Entweder-oder
+c: ante la disyuntiva — vor der Wahl | una disyuntiva difícil — eine schwierige Wahl | plantear una disyuntiva — vor die Wahl stellen
+e: Nos enfrentamos a la disyuntiva de bajar precios o perder clientes.
+x: Wir stehen vor der Wahl, die Preise zu senken oder Kunden zu verlieren.
+a: disyuntiva
+u: Formal. Más precisa que «dilema»: exactamente dos opciones.
+p: Muchas disyuntivas son falsas. | Casi siempre hay una tercera vía. | En vez de bajar precios, añadimos un servicio y mantuvimos a los clientes. | Busque la tercera opción.
+
+#327 la paradoja
+f: la paradoja, las paradojas
+m: una situación que parece contradictoria pero es real.
+t: Paradox
+c: la paradoja es que — das Paradoxe ist, dass | una paradoja aparente — ein scheinbares Paradox | paradoja de la elección — Paradox der Wahl
+e: La paradoja es que, con más opciones, los clientes compran menos.
+x: Das Paradoxe ist, dass Kunden mit mehr Auswahl weniger kaufen.
+a: paradoja
+u: Formal. Adjetivo: «paradójico».
+p: Algunas paradojas explican el comportamiento humano. | Decidir cansa. | Reducir el menú de treinta a diez platos aumentó las ventas. | Menos puede ser más.
+
+#328 la incongruencia
+f: la incongruencia, las incongruencias
+m: falta de coherencia entre cosas que deberían encajar.
+t: Widersprüchlichkeit
+c: una incongruencia evidente — ein offensichtlicher Widerspruch | detectar incongruencias — Unstimmigkeiten entdecken | incongruencia entre — Widerspruch zwischen
+e: Hay una incongruencia entre lo que prometemos y lo que entregamos.
+x: Es gibt einen Widerspruch zwischen dem, was wir versprechen, und dem, was wir liefern.
+a: incongruencia
+u: Formal. Más fuerte que «diferencia»: algo no encaja lógicamente.
+p: Las incongruencias destruyen la confianza. | La gente cree lo que ve, no lo que oye. | Hablar de equilibrio y escribir correos a medianoche no convence. | Sea congruente.
+
+#329 la discrepancia
+f: la discrepancia, las discrepancias
+m: una diferencia entre datos u opiniones que deberían coincidir.
+t: Abweichung; Meinungsverschiedenheit
+c: discrepancia de cifras — Zahlenabweichung | discrepancias de opinión — Meinungsverschiedenheiten | resolver la discrepancia — die Abweichung klären
+e: Hay una discrepancia entre el inventario y el sistema.
+x: Es gibt eine Abweichung zwischen dem Lagerbestand und dem System.
+a: discrepancia
+u: Formal. Sirve para datos y para opiniones. Verbo: «discrepar».
+p: Investigue cada discrepancia en los datos. | Suele esconder un error de proceso. | Dos cifras distintas de stock revelaron un registro duplicado. | Aclarar discrepancias.
+
+#330 el desfase
+f: el desfase, los desfases
+m: una falta de correspondencia en el tiempo o entre dos cosas.
+t: Diskrepanz, Verzögerung
+c: desfase horario — Zeitverschiebung | desfase entre — Lücke zwischen | un desfase de — eine Verzögerung von
+e: Hay un desfase de dos semanas entre la venta y el cobro.
+x: Zwischen Verkauf und Zahlungseingang liegt eine Verzögerung von zwei Wochen.
+a: desfase
+u: Neutro, técnico. Puede ser temporal o de ajuste («desfase entre oferta y demanda»).
+p: Vigile el desfase entre ingresos y gastos. | Una empresa rentable puede quedarse sin caja. | Cobrar a 60 días y pagar a 30 casi nos hundió en verano. | Controlar el desfase.
+
+#331 la brecha
+f: la brecha, las brechas
+m: una diferencia grande entre dos grupos o situaciones; también, una abertura.
+t: Kluft, Lücke
+c: brecha salarial — Lohnlücke | brecha digital — digitale Kluft | cerrar la brecha — die Lücke schließen
+e: Queremos cerrar la brecha salarial entre hombres y mujeres.
+x: Wir wollen die Lohnlücke zwischen Männern und Frauen schließen.
+a: brecha
+u: Neutro, frecuente en temas sociales. También «brecha de seguridad».
+p: Mida una brecha antes de prometer cerrarla. | Sin datos no hay progreso visible. | Publicar las cifras salariales forzó cambios reales en un año. | Medir para cerrar.
+
+#332 la laguna
+f: la laguna, las lagunas
+m: un hueco o falta en conocimientos, leyes o información.
+t: Lücke
+c: laguna legal — Gesetzeslücke | lagunas de conocimiento — Wissenslücken | tener lagunas — Lücken haben
+e: El contrato tiene una laguna sobre quién paga los daños.
+x: Der Vertrag hat eine Lücke, wer die Schäden bezahlt.
+a: laguna
+u: Neutro, figurado. Literal: lago pequeño.
+p: Revise los contratos buscando lagunas. | Lo no escrito se discute después. | Una cláusula sobre daños nos ahorró una disputa larga. | Cerrar las lagunas.
+
+#333 la carencia
+f: la carencia, las carencias
+m: la falta de algo necesario.
+t: Mangel
+c: carencia de recursos — Ressourcenmangel | carencias formativas — Ausbildungsdefizite | suplir carencias — Mängel ausgleichen
+e: La principal carencia del equipo es la experiencia en ventas.
+x: Der größte Mangel des Teams ist die Vertriebserfahrung.
+a: carencia
+u: Formal. Más abstracto que «falta».
+p: Identifique carencias antes de contratar. | Así contrata lo que realmente falta. | Buscar un perfil comercial, no otro técnico, duplicó las ventas. | Cubrir carencias reales.
+
+#334 la escasez
+f: la escasez (sin plural habitual)
+m: la falta o poca cantidad de algo que se necesita.
+t: Knappheit
+c: escasez de agua — Wasserknappheit | escasez de personal — Personalmangel | escasez de materias primas — Rohstoffknappheit
+e: La escasez de chips retrasó la entrega de los portátiles.
+x: Die Chipknappheit verzögerte die Lieferung der Laptops.
+a: escasez
+u: Neutro. Más concreto y material que «carencia».
+p: Prepare alternativas ante la escasez. | Depender de una sola fuente es arriesgado. | Un segundo proveedor nos mantuvo activos durante la crisis. | Anticipar la escasez.
+
+#335 el déficit
+f: el déficit, los déficits
+m: lo que falta para llegar a lo necesario, sobre todo en dinero.
+t: Defizit
+c: déficit presupuestario — Haushaltsdefizit | cerrar con déficit — mit Defizit abschließen | déficit de atención — Aufmerksamkeitsdefizit
+e: El proyecto cerró con un déficit de 20.000 euros.
+x: Das Projekt schloss mit einem Defizit von 20.000 Euro ab.
+a: déficit
+u: Formal, económico. Contrario: «superávit» o «excedente».
+p: Un déficit detectado pronto se corrige. | Tarde, solo se lamenta. | Avisar en marzo permitió ajustar gastos; en diciembre ya no se podía. | Alertar a tiempo.
+
+#336 el excedente
+f: el excedente, los excedentes
+m: la cantidad que sobra por encima de lo necesario.
+t: Überschuss
+c: excedente de producción — Produktionsüberschuss | excedente de stock — Lagerüberschuss | excedente de personal — Personalüberhang
+e: Vendimos el excedente de stock con un descuento del 30 %.
+x: Wir verkauften den Lagerüberschuss mit 30 % Rabatt.
+a: excedente
+u: Neutro, económico. Más general que «superávit», que se usa sobre todo en presupuestos.
+p: Un excedente parado es dinero dormido. | El almacén también cuesta. | Liquidar el stock sobrante financió la nueva colección. | Mover el excedente.
+
+#337 el superávit
+f: el superávit, los superávits
+m: la diferencia positiva cuando los ingresos superan a los gastos.
+t: Überschuss (Haushalt)
+c: superávit comercial — Handelsbilanzüberschuss | cerrar con superávit — mit Überschuss abschließen | un ligero superávit — ein leichter Überschuss
+e: Por primera vez, el departamento cerró el año con superávit.
+x: Zum ersten Mal schloss die Abteilung das Jahr mit einem Überschuss ab.
+a: superávit
+u: Formal, económico. Contrario exacto de «déficit».
+p: Use el superávit para crear reservas. | Los años buenos pagan los malos. | El colchón del año próximo evitó despidos en la crisis. | Superávit es seguridad.
+
+#338 el auge
+f: el auge (casi siempre singular)
+m: el momento de mayor crecimiento o éxito de algo.
+t: Aufschwung, Boom
+c: en pleno auge — im vollen Aufschwung | el auge de — der Boom von | estar en auge — boomen
+e: El comercio electrónico vive un auge sin precedentes.
+x: Der Onlinehandel erlebt einen beispiellosen Boom.
+a: auge
+u: Neutro, periodístico. Indica crecimiento rápido; «apogeo» es el punto más alto.
+p: Aproveche el auge, pero prepárese para el final. | Ningún boom dura para siempre. | La empresa que ahorró en el auge sobrevivió a la caída. | Auge con prudencia.
+
+#339 el apogeo
+f: el apogeo (casi siempre singular)
+m: el punto más alto de desarrollo, éxito o intensidad.
+t: Höhepunkt
+c: en su apogeo — auf seinem Höhepunkt | alcanzar el apogeo — den Höhepunkt erreichen | el apogeo de su carrera — der Höhepunkt seiner Karriere
+e: La marca alcanzó su apogeo a principios de los años noventa.
+x: Die Marke erreichte Anfang der Neunzigerjahre ihren Höhepunkt.
+a: apogeo
+u: Formal. Después del apogeo suele venir el declive.
+p: En el apogeo es cuando hay que innovar. | La comodidad del éxito frena el cambio. | La marca que cambió en su mejor momento siguió viva; la otra desapareció. | Innovar en el apogeo.
+
+#340 el declive
+f: el declive, los declives
+m: un proceso de pérdida gradual de fuerza, valor o importancia.
+t: Niedergang
+c: en declive — im Niedergang | declive económico — wirtschaftlicher Niedergang | frenar el declive — den Niedergang bremsen
+e: Las ventas en tienda física están en claro declive.
+x: Der Verkauf im Ladengeschäft ist deutlich rückläufig.
+a: declive
+u: Neutro a formal. Gradual; «caída» puede ser repentina.
+p: Detecte el declive cuando aún es lento. | Al principio, es fácil ignorarlo. | Notar la bajada del 2 % anual nos dio tiempo para abrir la tienda online. | Actuar ante el declive.
+
+#341 el retroceso
+f: el retroceso, los retrocesos
+m: una vuelta atrás o un empeoramiento después de haber avanzado.
+t: Rückschritt
+c: un retroceso importante — ein deutlicher Rückschritt | sufrir un retroceso — einen Rückschlag erleiden | supone un retroceso — ist ein Rückschritt
+e: Volver al papel sería un retroceso para la empresa.
+x: Zum Papier zurückzukehren wäre ein Rückschritt für das Unternehmen.
+a: retroceso
+u: Neutro. Implica perder lo ganado; «declive» es una tendencia.
+p: Un retroceso no anula todo el camino. | Lo aprendido se queda. | Tras perder el cliente, documentamos el proceso y no volvió a pasar. | Aprender del retroceso.
+
+#342 el estancamiento
+f: el estancamiento, los estancamientos
+m: una situación en la que algo deja de avanzar.
+t: Stillstand
+c: estancamiento económico — wirtschaftlicher Stillstand | salir del estancamiento — den Stillstand überwinden | un periodo de estancamiento — eine Phase der Stagnation
+e: Tras años de estancamiento, las ventas volvieron a crecer.
+x: Nach Jahren des Stillstands stiegen die Verkäufe wieder.
+a: estancamiento
+u: Formal. Imagen del agua estancada: sin movimiento.
+p: El estancamiento pide un cambio de enfoque. | Repetir lo mismo da lo mismo. | Un nuevo canal de venta sacó a la empresa de tres años planos. | Moverse ante el estancamiento.
+
+#343 el repunte
+f: el repunte, los repuntes
+m: una subida después de un periodo de bajada o estancamiento.
+t: Wiederanstieg
+c: un ligero repunte — ein leichter Anstieg | repunte de las ventas — Wiederanstieg der Verkäufe | experimentar un repunte — wieder ansteigen
+e: En otoño hubo un repunte de los pedidos.
+x: Im Herbst gab es einen Wiederanstieg der Bestellungen.
+a: repunte
+u: Neutro, económico y periodístico. Puede ser leve o temporal.
+p: No confunda un repunte con una recuperación. | Un mes no es una tendencia. | Esperamos tres meses de subida antes de contratar, y acertamos. | Confirme el repunte.
+
+#344 el incremento
+f: el incremento, los incrementos
+m: un aumento de cantidad, valor o intensidad.
+t: Zunahme
+c: incremento salarial — Gehaltserhöhung | un incremento del 10 % — eine Zunahme um 10 % | incremento de costes — Kostenanstieg
+e: Este año hemos tenido un incremento del 12 % en las ventas.
+x: Dieses Jahr hatten wir eine Zunahme der Verkäufe um 12 %.
+a: incremento
+u: Formal. Sinónimo culto de «aumento». Verbo: «incrementar».
+p: Explique cada incremento con su causa. | Los números solos no dicen nada. | «Subimos un 12 % gracias al nuevo canal» dio sentido a la cifra. | Incremento con explicación.
+
+#345 la merma
+f: la merma, las mermas
+m: una reducción o pérdida, sobre todo de cantidad o calidad.
+t: Verringerung, Schwund
+c: merma de ingresos — Einnahmeverlust | sin merma de — ohne Einbuße an | merma de calidad — Qualitätsverlust
+e: Redujimos costes sin merma de calidad.
+x: Wir senkten die Kosten ohne Qualitätseinbußen.
+a: merma
+u: Formal. «Sin merma de» es muy frecuente. En comercio, también «mermas» = pérdidas de mercancía.
+p: Recortar sin merma de calidad es posible. | Muchos costes no aportan valor. | Eliminar envases innecesarios ahorró sin que el cliente lo notara. | Ahorrar sin merma.
+
+#346 el recorte
+f: el recorte, los recortes
+m: una reducción de gastos, personal o presupuesto.
+t: Kürzung
+c: recortes presupuestarios — Haushaltskürzungen | recorte de plantilla — Personalabbau | aplicar recortes — Kürzungen vornehmen
+e: Los recortes afectaron sobre todo al presupuesto de formación.
+x: Die Kürzungen trafen vor allem das Weiterbildungsbudget.
+a: recortes
+u: Neutro, frecuente en política y empresa. Casi siempre en plural.
+p: Los recortes en formación salen caros. | Un equipo sin formar comete más errores. | El año sin cursos fue el de más reclamaciones. | Recorte con cuidado.
+
+#347 el ajuste
+f: el ajuste, los ajustes
+m: un cambio pequeño para adaptar algo; también, una medida de ahorro.
+t: Anpassung; Sparmaßnahme
+c: ajuste de precios — Preisanpassung | hacer ajustes — Anpassungen vornehmen | ajuste presupuestario — Haushaltskürzung
+e: Con un par de ajustes, el plan será perfecto.
+x: Mit ein paar Anpassungen wird der Plan perfekt sein.
+a: ajustes
+u: Neutro. «Ajuste» puede ser un eufemismo de «recorte» en política económica.
+p: Muchas veces basta un ajuste, no un cambio total. | Los grandes cambios asustan. | Mover la reunión media hora resolvió el conflicto de horarios. | Ajustar antes de cambiar.
+
+#348 la rentabilidad
+f: la rentabilidad (sin plural habitual)
+m: la capacidad de algo para producir beneficios.
+t: Rentabilität
+c: alta rentabilidad — hohe Rentabilität | mejorar la rentabilidad — die Rentabilität verbessern | rentabilidad de la inversión — Rendite
+e: Este cliente compra mucho, pero su rentabilidad es baja.
+x: Dieser Kunde kauft viel, aber seine Rentabilität ist gering.
+a: rentabilidad
+u: Formal, económico. No es lo mismo que «ventas»: se trata del beneficio real.
+p: Más ventas no siempre significa más rentabilidad. | Algunos clientes cuestan más de lo que pagan. | El gran cliente con descuentos enormes nos hacía perder dinero. | Mirar la rentabilidad.
+
+#349 el margen
+f: el margen, los márgenes
+m: la diferencia entre precio y coste; también, el espacio libre para actuar.
+t: Spanne; Spielraum
+c: margen de beneficio — Gewinnspanne | margen de maniobra — Handlungsspielraum | margen de error — Fehlertoleranz
+e: Nos queda poco margen de maniobra en el precio.
+x: Uns bleibt wenig Spielraum beim Preis.
+a: margen
+u: Neutro. Dos usos: económico y figurado (espacio para decidir).
+p: Deje siempre margen en sus planes. | Los imprevistos lo necesitan. | Prometer el jueves y entregar el miércoles crea confianza. | Margen es tranquilidad.
+
+#352 el desempeño
+f: el desempeño, los desempeños
+m: la forma en que alguien realiza su trabajo; su rendimiento.
+t: Leistung (im Job)
+c: evaluación del desempeño — Leistungsbeurteilung | buen desempeño — gute Leistung | mejorar el desempeño — die Leistung verbessern
+e: La evaluación del desempeño se hace dos veces al año.
+x: Die Leistungsbeurteilung findet zweimal im Jahr statt.
+a: desempeño
+u: Formal, recursos humanos. Más profesional que «rendimiento» en contextos de evaluación.
+p: Hable del desempeño más de dos veces al año. | La sorpresa en la evaluación duele. | Un comentario breve cada mes evitó malentendidos en la revisión anual. | Desempeño, siempre.

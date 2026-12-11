@@ -1,0 +1,318 @@
+#835 auf den Punkt bringen
+f: bringt auf den Punkt, brachte auf den Punkt, hat auf den Punkt gebracht
+m: das Wesentliche kurz und genau ausdrücken.
+t: sum up precisely, get to the point
+c: es auf den Punkt bringen — put it in a nutshell | kurz auf den Punkt gebracht — in short | etwas treffend auf den Punkt bringen — sum something up aptly
+e: Sie hat das Problem in einem einzigen Satz auf den Punkt gebracht.
+x: She summed up the problem precisely in a single sentence.
+a: auf den Punkt gebracht
+u: Neutral, sehr häufig. Lob für klare Sprache; „zusammenfassen“ ist länger und neutraler.
+p: Wer überzeugen will, muss es auf den Punkt bringen. | Entscheider haben wenig Zeit. | „Wir verlieren Kunden, weil der Versand fünf Tage dauert“ sagt alles. | Kurz und klar gewinnt.
+
+#836 in Kauf nehmen
+f: nimmt in Kauf, nahm in Kauf, hat in Kauf genommen
+m: einen Nachteil bewusst akzeptieren, weil man etwas anderes dafür bekommt.
+t: accept (a downside), put up with
+c: Nachteile in Kauf nehmen — accept disadvantages | bewusst in Kauf nehmen — knowingly accept | Wartezeiten in Kauf nehmen — put up with waiting times
+e: Für die bessere Qualität nehmen wir eine längere Lieferzeit in Kauf.
+x: For the better quality we accept a longer delivery time.
+a: in Kauf
+u: Neutral, sehr häufig. Betont, dass der Nachteil bewusst gewählt ist; „hinnehmen“ klingt passiver.
+p: Jede gute Entscheidung nimmt etwas in Kauf. | Es gibt keine Option ohne Nachteil. | Wer im Zentrum wohnt, nimmt kleine Zimmer für kurze Wege in Kauf. | Bewusst in Kauf nehmen heißt klar entscheiden.
+
+#837 außer Acht lassen
+f: lässt außer Acht, ließ außer Acht, hat außer Acht gelassen
+m: etwas nicht beachten oder bei einer Überlegung nicht berücksichtigen.
+t: disregard, leave out of account
+c: einen Aspekt außer Acht lassen — disregard an aspect | nicht außer Acht lassen — not overlook | völlig außer Acht lassen — completely ignore
+e: Bei der Planung haben wir die Ferienzeit völlig außer Acht gelassen.
+x: In the planning we completely disregarded the holiday season.
+a: außer Acht gelassen
+u: Gehoben. „Nicht außer Acht lassen“ ist eine höfliche Warnung: Das sollten wir bedenken.
+p: Man sollte die Menschen hinter den Zahlen nicht außer Acht lassen. | Pläne scheitern oft an Gefühlen, nicht an Logik. | Die neue Software war gut, aber niemand hatte die Angst der Kollegen vor Fehlern bedacht. | Menschen immer mitdenken.
+
+#838 in Betracht ziehen
+f: zieht in Betracht, zog in Betracht, hat in Betracht gezogen
+m: etwas als mögliche Option ernsthaft mitdenken.
+t: consider, take into consideration
+c: ernsthaft in Betracht ziehen — seriously consider | eine Alternative in Betracht ziehen — consider an alternative | nicht in Betracht kommen — be out of the question
+e: Haben Sie in Betracht gezogen, die Aufgabe an einen Dienstleister abzugeben?
+x: Have you considered handing the task over to a service provider?
+a: in Betracht gezogen
+u: Formell, sehr nützlich in Meetings. Ähnlich wie „erwägen“; „kommt nicht in Betracht“ heißt: ausgeschlossen.
+p: Man sollte immer eine zweite Option in Betracht ziehen. | Wer nur einen Weg kennt, ist abhängig. | Als der Hauptlieferant ausfiel, rettete uns der Kontakt zum Ersatzlieferanten. | Optionen in Betracht ziehen schafft Freiheit.
+
+#839 zur Sprache bringen
+f: bringt zur Sprache, brachte zur Sprache, hat zur Sprache gebracht
+m: ein Thema in einem Gespräch ansprechen, oft ein heikles.
+t: bring up, raise
+c: ein Problem zur Sprache bringen — raise a problem | offen zur Sprache bringen — raise openly | im Meeting zur Sprache bringen — bring up in the meeting
+e: Ich möchte heute noch einmal die Überstunden zur Sprache bringen.
+x: I'd like to bring up the overtime again today.
+a: zur Sprache bringen
+u: Neutral bis formell. Wie „ansprechen“, aber oft für Themen, die man nicht gerne hört.
+p: Probleme sollte man früh zur Sprache bringen. | Unausgesprochener Ärger wächst. | Wer die ungleiche Arbeitsverteilung im ersten Monat anspricht, verhindert eine Kündigung im sechsten. | Früh ansprechen, früh lösen.
+
+#840 zur Debatte stehen
+f: steht zur Debatte, stand zur Debatte, hat zur Debatte gestanden
+m: als Thema oder Möglichkeit gerade diskutiert werden.
+t: be up for discussion, be at issue
+c: nicht zur Debatte stehen — not be up for discussion | ernsthaft zur Debatte stehen — be seriously discussed | was zur Debatte steht — what is at issue
+e: Eine Gehaltserhöhung steht dieses Jahr leider nicht zur Debatte.
+x: A pay rise is unfortunately not up for discussion this year.
+a: zur Debatte
+u: Formell. Verneint („steht nicht zur Debatte“) eine klare, höfliche Grenze.
+p: Manche Dinge stehen nicht zur Debatte. | Klare Grenzen geben Sicherheit. | Sicherheit auf der Baustelle ist keine Frage des Budgets. | Was nicht zur Debatte steht, klar sagen.
+
+#841 zu bedenken geben
+f: gibt zu bedenken, gab zu bedenken, hat zu bedenken gegeben
+m: höflich auf ein Problem oder Risiko hinweisen, damit andere darüber nachdenken.
+t: point out (as a concern), suggest for consideration
+c: ich gebe zu bedenken — I would point out | jemandem zu bedenken geben — get someone to consider | vorsichtig zu bedenken geben — cautiously point out
+e: Ich gebe zu bedenken, dass viele Kunden im August im Urlaub sind.
+x: I would point out that many customers are on holiday in August.
+a: gebe zu bedenken
+u: Gehoben und diplomatisch. Weicher als „widersprechen“; der andere kann selbst entscheiden.
+p: Einwände wirken besser, wenn man sie zu bedenken gibt. | Niemand mag es, belehrt zu werden. | „Ich gebe zu bedenken, dass der Termin mit der Messe kollidiert“ wird gehört. | Diplomatisch bedenken lassen.
+
+#842 infrage stellen
+f: stellt infrage, stellte infrage, hat infrage gestellt
+m: Zweifel daran äußern, ob etwas richtig oder sinnvoll ist.
+t: call into question, challenge
+c: grundsätzlich infrage stellen — fundamentally question | eine Entscheidung infrage stellen — challenge a decision | die Kompetenz infrage stellen — question someone's competence
+e: Die neuen Zahlen stellen unsere gesamte Strategie infrage.
+x: The new figures call our entire strategy into question.
+a: infrage
+u: Neutral bis formell. Auch „in Frage“ geschrieben. Stärker als „hinterfragen“: es wird wirklich gezweifelt.
+p: Erfolgreiche Firmen stellen sich selbst infrage. | Wer sich sicher fühlt, wird überholt. | Ein Taxiunternehmen, das Apps nicht ernst nahm, verlor in drei Jahren die Hälfte. | Selbst infrage stellen hält wach.
+
+#843 in die Wege leiten
+f: leitet in die Wege, leitete in die Wege, hat in die Wege geleitet
+m: die ersten Schritte machen, damit etwas beginnt.
+t: initiate, set in motion
+c: alles Nötige in die Wege leiten — take all necessary steps | sofort in die Wege leiten — initiate immediately | eine Untersuchung in die Wege leiten — set up an investigation
+e: Ich leite gleich die Bestellung in die Wege, dann ist sie Montag da.
+x: I'll set the order in motion right away, then it'll be here on Monday.
+a: in die Wege
+u: Neutral, Büro- und Verwaltungssprache. Konkreter als „anfangen“: man startet einen Prozess.
+p: Wer etwas zusagt, sollte es sofort in die Wege leiten. | Was liegen bleibt, wird vergessen. | Der Kunde merkte sich, dass seine Anfrage am selben Tag bearbeitet war. | Gleich in die Wege leiten schafft Vertrauen.
+
+#844 ins Leben rufen
+f: ruft ins Leben, rief ins Leben, hat ins Leben gerufen
+m: etwas Neues gründen oder starten, zum Beispiel eine Initiative oder ein Projekt.
+t: launch, found, establish
+c: eine Initiative ins Leben rufen — launch an initiative | einen Preis ins Leben rufen — establish an award | neu ins Leben gerufen — newly founded
+e: Sie hat ein Mentoring-Programm für junge Kolleginnen ins Leben gerufen.
+x: She launched a mentoring programme for young colleagues.
+a: ins Leben gerufen
+u: Gehoben, positiv. Für Projekte, Stiftungen, Programme; „gründen“ eher für Firmen und Vereine.
+p: Gute Ideen muss jemand ins Leben rufen. | Sonst bleiben sie Gespräche in der Kaffeeküche. | Aus einer Bemerkung beim Mittagessen wurde ein Lernprogramm für 200 Mitarbeiter. | Wer ins Leben ruft, verändert etwas.
+
+#845 auf den Weg bringen
+f: bringt auf den Weg, brachte auf den Weg, hat auf den Weg gebracht
+m: etwas offiziell beginnen und in Bewegung setzen, oft Gesetze oder Projekte.
+t: get under way, launch
+c: ein Gesetz auf den Weg bringen — introduce a bill | ein Projekt auf den Weg bringen — get a project under way | Reformen auf den Weg bringen — launch reforms
+e: Der Vorstand hat das neue Sparprogramm auf den Weg gebracht.
+x: The board has got the new savings programme under way.
+a: auf den Weg gebracht
+u: Formell, Politik und Management. Ähnlich wie „in die Wege leiten“, aber für größere Vorhaben.
+p: Große Veränderungen muss man klar auf den Weg bringen. | Halbherzige Starts verlaufen im Sand. | Ein Projekt mit Budget, Leitung und Termin kam voran, das ohne blieb Papier. | Richtig auf den Weg bringen heißt ausstatten.
+
+#846 zum Tragen kommen
+f: kommt zum Tragen, kam zum Tragen, ist zum Tragen gekommen
+m: wirksam werden oder seine Wirkung zeigen.
+t: come into play, take effect
+c: voll zum Tragen kommen — come fully into play | erst später zum Tragen kommen — only take effect later | Erfahrung kommt zum Tragen — experience comes into play
+e: Ihre Erfahrung im Vertrieb kommt bei diesem Projekt voll zum Tragen.
+x: Her sales experience really comes into play in this project.
+a: zum Tragen
+u: Gehoben. Perfekt mit „sein“. Gut, um zu zeigen, wo eine Stärke wirkt.
+p: Stärken kommen nur in der richtigen Rolle zum Tragen. | Talent am falschen Platz bleibt unsichtbar. | Der stille Analyst glänzte, sobald er die Daten statt der Kundengespräche übernahm. | Rolle passend, Stärke wirksam.
+
+#847 zum Ausdruck bringen
+f: bringt zum Ausdruck, brachte zum Ausdruck, hat zum Ausdruck gebracht
+m: etwas zeigen oder in Worte fassen, zum Beispiel ein Gefühl oder eine Meinung.
+t: express, voice
+c: Dank zum Ausdruck bringen — express thanks | deutlich zum Ausdruck bringen — make clear | seine Sorge zum Ausdruck bringen — voice one's concern
+e: Der Kunde hat seine Zufriedenheit deutlich zum Ausdruck gebracht.
+x: The client clearly expressed his satisfaction.
+a: zum Ausdruck gebracht
+u: Formell. Etwas förmlicher als „ausdrücken“ oder „zeigen“; häufig in Briefen und Reden.
+p: Wertschätzung sollte man ausdrücklich zum Ausdruck bringen. | Gedacht, aber nicht gesagt, kommt sie nicht an. | Ein Satz wie „Ihre Analyse hat uns sehr geholfen“ kostet nichts und wirkt lange. | Dank laut aussprechen.
+
+#848 zur Geltung kommen
+f: kommt zur Geltung, kam zur Geltung, ist zur Geltung gekommen
+m: so wirken, dass die eigene Qualität gut sichtbar wird.
+t: show to advantage, stand out
+c: gut zur Geltung kommen — show to good advantage | besser zur Geltung bringen — show off better | voll zur Geltung kommen — be shown at its best
+e: Auf der hellen Seite kommt das Logo viel besser zur Geltung.
+x: On the light page the logo shows up much better.
+a: zur Geltung
+u: Neutral. Für Dinge und Fähigkeiten; „zur Geltung bringen“ heißt etwas gut präsentieren.
+p: Gute Arbeit muss auch zur Geltung kommen. | Was niemand sieht, zählt bei Entscheidungen kaum. | Ein kurzer Monatsbericht machte die Leistung des Teams für die Geschäftsführung sichtbar. | Leistung sichtbar machen.
+
+#849 zutage treten
+f: tritt zutage, trat zutage, ist zutage getreten
+m: sichtbar werden, besonders etwas, das vorher verborgen war.
+t: come to light, emerge
+c: deutlich zutage treten — clearly emerge | Mängel treten zutage — defects come to light | erst später zutage treten — only emerge later
+e: Erst beim Testlauf traten die eigentlichen Schwächen des Systems zutage.
+x: Only during the test run did the real weaknesses of the system come to light.
+a: zutage
+u: Gehoben. Bild: etwas kommt aus der Erde ans Tageslicht. Ähnlich wie „sich zeigen“.
+p: Schwächen treten unter Druck zutage. | Im ruhigen Alltag funktioniert fast alles. | Erst beim Ansturm am Black Friday brach die Kasse zusammen. | Testen unter Last zeigt die Wahrheit.
+
+#850 nach sich ziehen
+f: zieht nach sich, zog nach sich, hat nach sich gezogen
+m: als Folge haben, oft eine unangenehme.
+t: entail, bring about, result in
+c: Konsequenzen nach sich ziehen — entail consequences | Kosten nach sich ziehen — involve costs | weitere Fragen nach sich ziehen — raise further questions
+e: Ein Datenleck kann hohe Strafen nach sich ziehen.
+x: A data leak can result in heavy fines.
+a: nach sich ziehen
+u: Formell. Betont eine Kette von Folgen; „zur Folge haben“ ist sehr ähnlich.
+p: Kleine Fehler können große Folgen nach sich ziehen. | Eins führt zum anderen. | Ein falsches Datum im Vertrag zog drei Monate Streit nach sich. | Genau prüfen erspart Folgen.
+
+#851 zur Folge haben
+f: hat zur Folge, hatte zur Folge, hat zur Folge gehabt
+m: eine bestimmte Wirkung oder ein Ergebnis verursachen.
+t: result in, lead to
+c: zur Folge haben, dass — result in | schwere Schäden zur Folge haben — lead to serious damage | positive Effekte zur Folge haben — have positive effects
+e: Die neue Regel hatte zur Folge, dass Meetings deutlich kürzer wurden.
+x: The new rule resulted in meetings becoming considerably shorter.
+a: zur Folge
+u: Neutral bis formell, für gute und schlechte Folgen. Sachlicher als „führen zu“.
+p: Klare Regeln haben oft überraschend große Folgen. | Kleine Änderungen verändern Gewohnheiten. | Die Regel „Agenda oder kein Termin“ hatte zur Folge, dass ein Drittel der Meetings verschwand. | Kleine Regel, große Folge.
+
+#852 in Einklang bringen
+f: bringt in Einklang, brachte in Einklang, hat in Einklang gebracht
+m: zwei Dinge so abstimmen, dass sie zusammenpassen und sich nicht widersprechen.
+t: reconcile, harmonize
+c: Beruf und Familie in Einklang bringen — balance work and family | Interessen in Einklang bringen — reconcile interests | mit den Zielen in Einklang — in line with the goals
+e: Es ist nicht leicht, Kundenwünsche und Budget in Einklang zu bringen.
+x: It isn't easy to reconcile customer wishes and the budget.
+a: in Einklang
+u: Gehoben. Bild aus der Musik: Töne klingen zusammen. Formeller als „unter einen Hut bringen“.
+p: Gute Führung bringt Ziele und Werte in Einklang. | Widersprüche machen ein Team unsicher. | Wer Qualität predigt, aber nur nach Tempo bewertet, sendet zwei Botschaften. | Einklang schafft Glaubwürdigkeit.
+
+#853 unter einen Hut bringen
+f: bringt unter einen Hut, brachte unter einen Hut, hat unter einen Hut gebracht
+m: verschiedene Dinge, Termine oder Interessen miteinander vereinbaren.
+t: reconcile, juggle, fit together
+c: alles unter einen Hut bringen — juggle everything | Job und Kinder unter einen Hut bringen — juggle work and children | schwer unter einen Hut zu bringen — hard to reconcile
+e: Wie bringst du Studium, Job und Familie unter einen Hut?
+x: How do you juggle studies, work and family?
+a: unter einen Hut
+u: Umgangssprachlich, sehr häufig. Lockerer als „in Einklang bringen“.
+p: Viele Termine bringt man nur mit Prioritäten unter einen Hut. | Alles gleich wichtig heißt nichts wichtig. | Wer seine drei wichtigsten Aufgaben morgens festlegt, schafft auch den Elternabend. | Prioritäten machen Platz unter dem Hut.
+
+#854 die Weichen stellen
+f: stellt die Weichen, stellte die Weichen, hat die Weichen gestellt
+m: früh wichtige Entscheidungen treffen, die die spätere Richtung bestimmen.
+t: set the course, pave the way
+c: die Weichen für die Zukunft stellen — set the course for the future | früh die Weichen stellen — set the course early | die Weichen neu stellen — change direction
+e: Mit der ersten Einstellung haben wir die Weichen für die Firmenkultur gestellt.
+x: With the first hire we set the course for the company culture.
+a: die Weichen
+u: Gehoben, bildhaft aus der Eisenbahn. Betont, dass frühe Entscheidungen lange wirken.
+p: Am Anfang eines Projekts stellt man die Weichen. | Spätere Kursänderungen sind teuer. | Die Wahl der Software im ersten Monat bestimmte unsere Arbeit für fünf Jahre. | Früh richtig stellen spart viel.
+
+#855 aufs Spiel setzen
+f: setzt aufs Spiel, setzte aufs Spiel, hat aufs Spiel gesetzt
+m: etwas Wertvolles riskieren, sodass man es verlieren könnte.
+t: put at risk, jeopardize
+c: seinen Ruf aufs Spiel setzen — put one's reputation at risk | alles aufs Spiel setzen — risk everything | leichtfertig aufs Spiel setzen — recklessly jeopardize
+e: Mit dieser Abkürzung setzen wir das Vertrauen des Kunden aufs Spiel.
+x: With this shortcut we're putting the client's trust at risk.
+a: aufs Spiel
+u: Neutral bis gehoben. Stärker als „riskieren“; betont, dass etwas Wertvolles verloren gehen kann.
+p: Für kurzfristigen Gewinn sollte man den Ruf nicht aufs Spiel setzen. | Vertrauen ist schwer zurückzugewinnen. | Ein verschwiegener Mangel sparte 500 Euro und kostete einen Kunden für immer. | Ruf schützen statt riskieren.
+
+#856 auf dem Spiel stehen
+f: steht auf dem Spiel, stand auf dem Spiel, hat auf dem Spiel gestanden
+m: in Gefahr sein, verloren zu gehen.
+t: be at stake
+c: viel steht auf dem Spiel — a lot is at stake | Arbeitsplätze stehen auf dem Spiel — jobs are at stake | was steht auf dem Spiel? — what's at stake?
+e: Bei diesem Auftrag steht für uns sehr viel auf dem Spiel.
+x: A great deal is at stake for us with this contract.
+a: auf dem Spiel
+u: Neutral. Die passive Seite von „aufs Spiel setzen“: Hier ist etwas in Gefahr.
+p: Wenn viel auf dem Spiel steht, braucht es Ruhe. | Panik führt zu Fehlern. | Vor der großen Präsentation probte das Team jeden Satz zweimal. | Gerade wenn es zählt, vorbereitet sein.
+
+#857 auf Messers Schneide stehen
+f: steht auf Messers Schneide, stand auf Messers Schneide, hat auf Messers Schneide gestanden
+m: völlig unsicher sein, weil es in beide Richtungen ausgehen kann.
+t: hang in the balance, be on a knife-edge
+c: die Entscheidung steht auf Messers Schneide — the decision hangs in the balance | die Wahl steht auf Messers Schneide — the election is on a knife-edge | lange auf Messers Schneide — long in the balance
+e: Bis zum letzten Tag stand die Finanzierung auf Messers Schneide.
+x: Until the last day the financing hung in the balance.
+a: auf Messers Schneide
+u: Gehoben, bildhaft. Stärker als „unsicher sein“: es kann jeden Moment kippen.
+p: Wenn alles auf Messers Schneide steht, zählen Details. | Kleinigkeiten entscheiden knappe Rennen. | Den Auftrag gewannen wir wegen eines persönlichen Anrufs am Abend vorher. | Im knappen Moment das Extra geben.
+
+#858 in Kenntnis setzen
+f: setzt in Kenntnis, setzte in Kenntnis, hat in Kenntnis gesetzt
+m: jemanden offiziell über etwas informieren.
+t: inform, notify
+c: jemanden in Kenntnis setzen über — inform someone of | rechtzeitig in Kenntnis setzen — notify in good time | schriftlich in Kenntnis setzen — inform in writing
+e: Bitte setzen Sie mich in Kenntnis, sobald der Vertrag unterschrieben ist.
+x: Please inform me as soon as the contract is signed.
+a: in Kenntnis
+u: Sehr formell, Amts- und Geschäftsbriefe. Im Gespräch reicht „Bescheid geben“ oder „informieren“.
+p: Wichtige Personen sollte man früh in Kenntnis setzen. | Überraschte Chefs reagieren schlecht. | Wer den Vorstand vor der Presse informierte, bekam Rückendeckung. | Früh informieren schafft Verbündete.
+
+#859 auf dem Laufenden halten
+f: hält auf dem Laufenden, hielt auf dem Laufenden, hat auf dem Laufenden gehalten
+m: jemanden regelmäßig über neue Entwicklungen informieren.
+t: keep up to date, keep posted
+c: jemanden auf dem Laufenden halten — keep someone posted | sich auf dem Laufenden halten — keep oneself informed | stets auf dem Laufenden — always up to date
+e: Ich halte Sie über den Stand des Projekts auf dem Laufenden.
+x: I'll keep you posted on the status of the project.
+a: auf dem Laufenden
+u: Neutral, sehr häufig in E-Mails. Freundlich und professionell; betont regelmäßige Information.
+p: Kunden sollte man auf dem Laufenden halten, auch ohne Neuigkeiten. | Schweigen macht nervös. | Eine kurze Mail „Alles im Plan, nächstes Update Freitag“ verhindert drei Nachfragen. | Regelmäßig melden beruhigt.
+
+#860 ins Bild setzen
+f: setzt ins Bild, setzte ins Bild, hat ins Bild gesetzt
+m: jemandem die nötigen Informationen geben, damit er die Lage versteht.
+t: put in the picture, brief
+c: kurz ins Bild setzen — briefly bring up to speed | jemanden ins Bild setzen — put someone in the picture | im Bilde sein — be in the picture
+e: Können Sie den neuen Kollegen kurz ins Bild setzen, bevor das Meeting beginnt?
+x: Could you briefly bring the new colleague up to speed before the meeting starts?
+a: ins Bild
+u: Neutral. Persönlicher als „in Kenntnis setzen“; betont das Verstehen der ganzen Lage.
+p: Neue Leute sollte man gut ins Bild setzen. | Ohne Hintergrund machen sie unnötige Fehler. | Zehn Minuten Einführung ersparten dem Neuen eine peinliche Frage vor dem Kunden. | Erst ins Bild setzen, dann einsetzen.
+
+#861 schließen lassen auf
+f: lässt schließen auf, ließ schließen auf, hat schließen lassen auf
+m: ein Hinweis darauf sein, dass etwas wahrscheinlich so ist.
+t: suggest, indicate, point to
+c: auf ein Problem schließen lassen — point to a problem | das lässt darauf schließen, dass — this suggests that | Rückschlüsse zulassen — allow conclusions
+e: Die vielen Rückfragen lassen auf eine unklare Anleitung schließen.
+x: The many queries point to unclear instructions.
+a: schließen
+u: Formell, Analyse und Berichte. Vorsichtiger als „beweisen“: es ist ein Hinweis, kein Beweis.
+p: Kleine Signale lassen oft auf große Probleme schließen. | Ärger zeigt sich zuerst leise. | Mehr Krankmeldungen am Montag ließen auf schlechte Stimmung im Team schließen. | Signale ernst nehmen.
+
+#862 Rechenschaft ablegen
+f: legt Rechenschaft ab, legte Rechenschaft ab, hat Rechenschaft abgelegt
+m: erklären und begründen, was man getan hat und warum, vor jemandem, der kontrolliert.
+t: give an account, be accountable
+c: Rechenschaft ablegen über — account for | jemandem Rechenschaft schulden — be accountable to someone | zur Rechenschaft ziehen — hold accountable
+e: Der Projektleiter muss dem Vorstand über jede Budgetänderung Rechenschaft ablegen.
+x: The project manager has to account to the board for every budget change.
+a: Rechenschaft ablegen
+u: Formell. „Zur Rechenschaft ziehen“ heißt bestrafen oder verantwortlich machen.
+p: Wer Geld verwaltet, sollte gern Rechenschaft ablegen. | Offenheit schützt vor Misstrauen. | Ein monatlicher Kostenbericht beendete alle Gerüchte über Verschwendung. | Rechenschaft schafft Vertrauen.
+
+#863 den Ton angeben
+f: gibt den Ton an, gab den Ton an, hat den Ton angegeben
+m: bestimmen, was passiert und wie es gemacht wird; die Führung haben.
+t: call the shots, set the tone
+c: in der Branche den Ton angeben — set the tone in the industry | wer gibt hier den Ton an? — who calls the shots here? | den Ton angeben wollen — want to be in charge
+e: In den Verhandlungen gibt eindeutig der Großkunde den Ton an.
+x: In the negotiations the major client is clearly calling the shots.
+a: den Ton an
+u: Umgangssprachlich bis neutral, aus der Musik. Kann positiv (führen) oder kritisch (dominieren) sein.
+p: Wer den Ton angibt, prägt die Kultur. | Teams kopieren das Verhalten der Führung. | Ein Chef, der pünktlich Feierabend macht, erlaubt es auch dem Team. | Den Ton bewusst angeben.

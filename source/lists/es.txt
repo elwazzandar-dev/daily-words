@@ -1,0 +1,1161 @@
+# Spanish — C1: words a C1 speaker understands but rarely uses (mid-frequency band, after Davies' frequency dictionary and the Instituto Cervantes PCIC C1 inventory), for work and for explaining ideas. More common first within each word type. pos nm/nf = el/la. word|pos|German gloss|keep-apart tag
+abordar|v|(ein Thema) angehen, behandeln|tackle
+plantear|v|aufwerfen, vorbringen|raise
+destacar|v|hervorheben; herausragen|stress
+fomentar|v|fördern, anregen|promote
+desempeñar|v|ausüben (Rolle, Funktion)|role
+señalar|v|hinweisen auf|show
+suponer|v|bedeuten, mit sich bringen; annehmen|result
+conllevar|v|mit sich bringen|result
+afrontar|v|sich stellen (Herausforderung)|tackle
+gestionar|v|verwalten, abwickeln|manage
+asumir|v|übernehmen (Verantwortung); annehmen|accept
+aportar|v|beitragen, einbringen|add
+abarcar|v|umfassen|include
+contemplar|v|vorsehen, berücksichtigen; betrachten|include
+impulsar|v|vorantreiben, ankurbeln|promote
+potenciar|v|stärken, steigern|improve
+optimizar|v|optimieren|improve
+agilizar|v|beschleunigen, vereinfachen|fast
+priorizar|v|priorisieren|priority
+subrayar|v|unterstreichen, betonen|stress
+recalcar|v|nachdrücklich betonen|stress
+matizar|v|präzisieren, nuancieren|clarify
+precisar|v|genau angeben; benötigen|clarify
+puntualizar|v|klarstellen|clarify
+esclarecer|v|aufklären, erhellen|clarify
+detallar|v|im Einzelnen darlegen|outline
+esbozar|v|skizzieren, umreißen|outline
+exponer|v|darlegen, vortragen|present
+argumentar|v|argumentieren|argue
+sostener|v|vertreten (Meinung); stützen|argue
+alegar|v|vorbringen, geltend machen|argue
+aducir|v|(Gründe) anführen|argue
+respaldar|v|unterstützen, untermauern|support
+avalar|v|bürgen für, bestätigen|support
+fundamentar|v|begründen, untermauern|basis
+sustentar|v|stützen, tragen|basis
+radicar en|v|liegen in, beruhen auf|basis
+residir en|v|liegen in (Kern, Problem)|basis
+corroborar|v|bestätigen, erhärten|confirm
+constatar|v|feststellen|confirm
+cuestionar|v|in Frage stellen|doubt
+refutar|v|widerlegen|doubt
+rebatir|v|entkräften|doubt
+discrepar|v|anderer Meinung sein|disagree
+objetar|v|einwenden|disagree
+coincidir|v|übereinstimmen; zusammenfallen|agree
+consensuar|v|einvernehmlich festlegen|agree
+pactar|v|vereinbaren|agree
+ceder|v|nachgeben; abtreten|yield
+propiciar|v|begünstigen, ermöglichen|cause
+desencadenar|v|auslösen|cause
+acarrear|v|nach sich ziehen|cause
+suscitar|v|hervorrufen (Interesse, Zweifel)|cause
+atribuir|v|zuschreiben|cause
+derivar en|v|münden in, führen zu|result
+repercutir en|v|sich auswirken auf|result
+incidir en|v|sich auswirken auf; betonen|result
+redundar en|v|sich (vorteilhaft) auswirken auf|result
+traducirse en|v|sich niederschlagen in|result
+desembocar en|v|münden in|result
+deducir|v|ableiten, folgern|conclude
+inferir|v|schließen, folgern|conclude
+prever|v|vorhersehen, einplanen|foresee
+anticipar|v|vorwegnehmen; vorhersehen|foresee
+vislumbrar|v|erahnen, sich abzeichnen sehen|foresee
+plasmar|v|zum Ausdruck bringen, festhalten|express
+reflejar|v|widerspiegeln|express
+transmitir|v|vermitteln|express
+ilustrar|v|veranschaulichen|show
+ejemplificar|v|an Beispielen zeigen|example
+evidenciar|v|deutlich machen, belegen|show
+englobar|v|einschließen, zusammenfassen|include
+prescindir de|v|verzichten auf|omit
+omitir|v|weglassen|omit
+descartar|v|ausschließen, verwerfen|omit
+desestimar|v|zurückweisen|omit
+enfrentarse a|v|konfrontiert sein mit|tackle
+sortear|v|umgehen (Hindernis)|avoid
+eludir|v|ausweichen, umgehen|avoid
+paliar|v|lindern, abmildern|reduce
+mitigar|v|abschwächen|reduce
+atenuar|v|abschwächen, dämpfen|reduce
+mermar|v|schmälern, verringern|reduce
+recortar|v|kürzen|reduce
+minimizar|v|herunterspielen; minimieren|reduce
+acotar|v|eingrenzen|limit
+delimitar|v|abgrenzen|limit
+restringir|v|einschränken|limit
+ampliar|v|erweitern|increase
+incrementar|v|steigern|increase
+agravar|v|verschärfen, verschlimmern|worse
+subsanar|v|beheben (Fehler, Mangel)|fix
+solventar|v|lösen; begleichen|fix
+rectificar|v|berichtigen; einen Fehler eingestehen|fix
+ajustar|v|anpassen|adapt
+adecuar|v|anpassen, angleichen|adapt
+amoldarse|v|sich anpassen|adapt
+asignar|v|zuweisen|assign
+delegar|v|delegieren|assign
+encomendar|v|anvertrauen, beauftragen|assign
+encargarse de|v|sich kümmern um, übernehmen|assign
+supervisar|v|beaufsichtigen|manage
+liderar|v|leiten, anführen|manage
+encabezar|v|anführen, an der Spitze stehen|manage
+coordinar|v|koordinieren|manage
+emprender|v|unternehmen, in Angriff nehmen|start
+implementar|v|umsetzen, einführen|do
+ejecutar|v|ausführen|do
+culminar|v|gipfeln; abschließen|finish
+cerciorarse|v|sich vergewissern|check
+verificar|v|überprüfen|check
+cotejar|v|abgleichen|compare
+contrastar|v|gegenüberstellen; abgleichen|compare
+equiparar|v|gleichsetzen|compare
+diferir|v|sich unterscheiden; aufschieben|differ
+discernir|v|unterscheiden, erkennen|differ
+captar|v|erfassen; gewinnen (Kunden)|understand
+asimilar|v|verarbeiten, aufnehmen|understand
+interiorizar|v|verinnerlichen|understand
+vincular|v|verknüpfen|link
+articular|v|gliedern; formulieren|structure
+estructurar|v|strukturieren|structure
+desglosar|v|aufschlüsseln|structure
+sintetizar|v|zusammenfassen|summary
+recapitular|v|rekapitulieren|summary
+reiterar|v|wiederholen, bekräftigen|repeat
+retomar|v|wieder aufgreifen|repeat
+especificar|v|genau angeben|clarify
+apuntar|v|hinweisen; notieren|show
+aludir a|v|anspielen auf|mention
+achacar|v|anlasten|blame
+responsabilizar|v|verantwortlich machen|blame
+reprochar|v|vorwerfen|blame
+replicar|v|erwidern|answer
+esgrimir|v|ins Feld führen (Argument)|argue
+persuadir|v|überzeugen|convince
+disuadir|v|abbringen, abraten|convince
+instar|v|nachdrücklich auffordern|ask
+requerir|v|erfordern|need
+demandar|v|verlangen; verklagen|need
+carecer de|v|nicht haben, fehlen an|lack
+adolecer de|v|kranken an (Mangel)|lack
+escasear|v|knapp sein|lack
+abundar|v|reichlich vorhanden sein|many
+proliferar|v|sich stark verbreiten|many
+prevalecer|v|vorherrschen, sich durchsetzen|dominate
+predominar|v|überwiegen|dominate
+primar|v|Vorrang haben|priority
+imperar|v|herrschen|dominate
+perdurar|v|fortbestehen|last
+persistir|v|andauern; beharren|last
+consolidar|v|festigen|strong
+afianzar|v|festigen, absichern|strong
+reforzar|v|verstärken|strong
+fortalecer|v|stärken|strong
+debilitar|v|schwächen|weak
+socavar|v|untergraben|weak
+menoscabar|v|beeinträchtigen, schmälern|weak
+perjudicar|v|schaden|harm
+favorecer|v|begünstigen|help
+beneficiar|v|nützen|help
+rentabilizar|v|gewinnbringend nutzen|profit
+amortizar|v|amortisieren; abschreiben|profit
+financiar|v|finanzieren|money
+presupuestar|v|veranschlagen|cost
+desembolsar|v|auszahlen, ausgeben|cost
+abonar|v|bezahlen|cost
+reembolsar|v|erstatten|cost
+facturar|v|in Rechnung stellen; Umsatz machen|cost
+cotizar|v|notieren (Börse); Beiträge zahlen|cost
+licitar|v|bieten; ausschreiben|offer
+adjudicar|v|vergeben (Auftrag)|offer
+subcontratar|v|untervergeben|assign
+externalizar|v|auslagern|assign
+reclutar|v|anwerben|hire
+ascender|v|befördert werden; aufsteigen|rise
+renunciar|v|verzichten; kündigen|quit
+dimitir|v|zurücktreten|quit
+aplazar|v|verschieben|delay
+posponer|v|aufschieben|delay
+demorar|v|verzögern|delay
+convocar|v|einberufen|meet
+deliberar|v|beraten|think
+sopesar|v|abwägen|think
+ponderar|v|abwägen; loben|think
+barajar|v|(Optionen) erwägen; mischen|think
+plantearse|v|in Betracht ziehen|think
+replantear|v|neu überdenken|think
+recapacitar|v|nachdenken, umdenken|think
+intuir|v|ahnen, spüren|feel
+percibir|v|wahrnehmen|feel
+desconfiar|v|misstrauen|trust
+fiarse de|v|vertrauen auf|trust
+comprometerse|v|sich verpflichten|commit
+involucrarse|v|sich einbringen|commit
+implicarse|v|sich engagieren|commit
+volcarse en|v|sich voll widmen|commit
+esforzarse|v|sich anstrengen|effort
+empeñarse en|v|darauf bestehen, sich vornehmen|insist
+perseverar|v|durchhalten|effort
+desistir|v|ablassen, aufgeben|quit
+claudicar|v|kapitulieren, nachgeben|quit
+flaquear|v|nachlassen, schwach werden|weak
+decaer|v|nachlassen, verfallen|decline
+repuntar|v|wieder anziehen|rise
+sobresalir|v|herausragen|stand out
+resaltar|v|hervorheben|stress
+enfatizar|v|betonen|stress
+evocar|v|hervorrufen, erinnern an|picture
+acaparar|v|an sich reißen, horten|take
+acuñar|v|prägen (Begriff)|create
+idear|v|ersinnen, entwerfen|create
+concebir|v|ersinnen; begreifen|create
+elaborar|v|ausarbeiten|create
+confeccionar|v|anfertigen, erstellen|create
+redactar|v|verfassen|write
+consignar|v|vermerken, festhalten|write
+constar|v|feststehen; verzeichnet sein|exist
+figurar|v|aufgeführt sein, vorkommen|exist
+surgir|v|entstehen, auftauchen|appear
+emerger|v|auftauchen|appear
+irrumpir|v|hereinplatzen; aufkommen|appear
+acontecer|v|geschehen|happen
+sobrevenir|v|plötzlich eintreten|happen
+deparar|v|bescheren, bringen|bring
+agregar|v|hinzufügen|add
+complementar|v|ergänzen|add
+enriquecer|v|bereichern|add
+compaginar|v|vereinbaren (zwei Dinge)|balance
+conciliar|v|vereinbaren; schlichten|balance
+equilibrar|v|ausgleichen|balance
+compensar|v|ausgleichen; sich lohnen|balance
+contrarrestar|v|entgegenwirken|balance
+neutralizar|v|neutralisieren|balance
+agotar|v|erschöpfen, ausschöpfen|use
+desgastar|v|abnutzen, zermürben|use
+derrochar|v|verschwenden|waste
+malgastar|v|vergeuden|waste
+escatimar|v|sparen an, knausern|save
+racionalizar|v|rationalisieren|improve
+simplificar|v|vereinfachen|simple
+dilucidar|v|klären, aufklären|clarify
+desentrañar|v|ergründen, entschlüsseln|clarify
+descifrar|v|entziffern|clarify
+indagar|v|nachforschen|research
+sondear|v|sondieren, ausloten|research
+escudriñar|v|genau untersuchen|research
+rastrear|v|aufspüren, verfolgen|research
+cuantificar|v|beziffern|measure
+calibrar|v|einschätzen; kalibrieren|measure
+valorar|v|bewerten; schätzen|judge
+evaluar|v|bewerten|judge
+enjuiciar|v|beurteilen|judge
+dictaminar|v|begutachten, entscheiden|judge
+sancionar|v|bestrafen; billigen|punish
+penalizar|v|bestrafen, benachteiligen|punish
+amonestar|v|verwarnen|punish
+eximir|v|befreien (von Pflicht)|free
+exonerar|v|entlasten|free
+acatar|v|befolgen|obey
+infringir|v|verstoßen gegen|break
+vulnerar|v|verletzen (Recht)|break
+transgredir|v|übertreten|break
+acceder|v|zugreifen; einwilligen|access
+otorgar|v|gewähren, verleihen|give
+conceder|v|gewähren, einräumen|give
+brindar|v|bieten; anstoßen|give
+proporcionar|v|liefern, verschaffen|give
+facilitar|v|erleichtern; bereitstellen|give
+suministrar|v|liefern|give
+dotar de|v|ausstatten mit|give
+recabar|v|einholen (Informationen)|get
+adquirir|v|erwerben|get
+cosechar|v|ernten, erzielen|get
+granjearse|v|sich erwerben (Ansehen)|get
+divulgar|v|verbreiten, bekannt machen|spread
+difundir|v|verbreiten|spread
+propagar|v|verbreiten|spread
+filtrar|v|filtern; durchsickern lassen|spread
+revelar|v|enthüllen|show
+desvelar|v|enthüllen; wach halten|show
+encubrir|v|vertuschen|hide
+disimular|v|verbergen, sich nichts anmerken lassen|hide
+tergiversar|v|verdrehen (Worte, Fakten)|distort
+distorsionar|v|verzerren|distort
+magnificar|v|aufbauschen|distort
+banalizar|v|verharmlosen|reduce
+desmentir|v|dementieren|deny
+asentir|v|zustimmen, nicken|agree
+refrendar|v|bestätigen, billigen|agree
+ratificar|v|bestätigen, ratifizieren|agree
+vetar|v|ein Veto einlegen|refuse
+denegar|v|ablehnen (Antrag)|refuse
+declinar|v|ablehnen; abnehmen|refuse
+posicionarse|v|Stellung beziehen|opinion
+pronunciarse|v|sich äußern|opinion
+decantarse por|v|sich entscheiden für|choose
+optar por|v|sich entscheiden für|choose
+inclinarse por|v|tendieren zu|choose
+apostar por|v|setzen auf|choose
+arriesgarse|v|etwas riskieren|risk
+peligrar|v|gefährdet sein|risk
+comprometer|v|gefährden; verpflichten|risk
+salvaguardar|v|schützen, wahren|protect
+preservar|v|bewahren|protect
+blindar|v|absichern|protect
+resguardar|v|schützen|protect
+amparar|v|schützen, decken|protect
+velar por|v|sorgen für, wachen über|protect
+garantizar|v|gewährleisten|protect
+aseverar|v|beteuern|say
+manifestar|v|äußern, bekunden|say
+afirmar|v|behaupten, bejahen|say
+notificar|v|benachrichtigen|tell
+advertir|v|warnen; bemerken|warn
+alertar|v|warnen|warn
+prevenir|v|vorbeugen; warnen|warn
+erradicar|v|ausrotten, beseitigen|remove
+suprimir|v|abschaffen, streichen|remove
+derogar|v|aufheben (Gesetz)|remove
+abolir|v|abschaffen|remove
+desmantelar|v|zerschlagen, abbauen|remove
+reestructurar|v|umstrukturieren|change
+reorientar|v|neu ausrichten|change
+reconvertir|v|umstellen, umrüsten|change
+alterar|v|verändern; aufregen|change
+trastocar|v|durcheinanderbringen|change
+revertir|v|umkehren, rückgängig machen|change
+oscilar|v|schwanken|change
+fluctuar|v|schwanken|change
+estancarse|v|stagnieren|stop
+paralizar|v|lahmlegen|stop
+frenar|v|bremsen|stop
+obstaculizar|v|behindern|block
+entorpecer|v|erschweren, behindern|block
+dificultar|v|erschweren|block
+impedir|v|verhindern|block
+desbloquear|v|lösen, freigeben|open
+posibilitar|v|ermöglichen|enable
+viabilizar|v|möglich machen|enable
+habilitar|v|freigeben; befähigen|enable
+capacitar|v|schulen, befähigen|teach
+instruir|v|unterweisen|teach
+asesorar|v|beraten|advise
+orientar|v|orientieren, anleiten|advise
+mediar|v|vermitteln|negotiate
+arbitrar|v|schlichten; anordnen|negotiate
+fidelizar|v|(Kunden) binden|keep
+retener|v|zurückhalten; behalten|keep
+segmentar|v|segmentieren|structure
+escalar|v|skalieren; klettern|increase
+monetizar|v|monetarisieren|profit
+digitalizar|v|digitalisieren|change
+automatizar|v|automatisieren|change
+estandarizar|v|vereinheitlichen|structure
+enfoque|nm|Ansatz, Fokus|approach
+planteamiento|nm|Ansatz, Fragestellung|approach
+perspectiva|nf|Sichtweise; Aussicht|view
+óptica|nf|Blickwinkel|view
+matiz|nm|Nuance|detail
+pormenor|nm|Einzelheit|detail
+salvedad|nf|Vorbehalt, Ausnahme|exception
+premisa|nf|Prämisse|basis
+supuesto|nm|Annahme, Fall|basis
+hipótesis|nf|Hypothese|basis
+fundamento|nm|Grundlage|basis
+pilar|nm|Grundpfeiler|basis
+eje|nm|Achse; Kernpunkt|core
+núcleo|nm|Kern|core
+meollo|nm|Kern (der Sache)|core
+quid|nm|springender Punkt|core
+trasfondo|nm|Hintergrund|context
+coyuntura|nf|Lage; Konjunktur|situation
+tesitura|nf|(schwierige) Lage|situation
+encrucijada|nf|Scheideweg|situation
+disyuntiva|nf|Entweder-oder|choice
+paradoja|nf|Paradox|contradiction
+incongruencia|nf|Widersprüchlichkeit|contradiction
+discrepancia|nf|Abweichung; Meinungsverschiedenheit|contradiction
+desfase|nm|Diskrepanz, Verzögerung|gap
+brecha|nf|Kluft, Lücke|gap
+laguna|nf|Lücke|gap
+carencia|nf|Mangel|lack
+escasez|nf|Knappheit|lack
+déficit|nm|Defizit|lack
+excedente|nm|Überschuss|many
+superávit|nm|Überschuss (Haushalt)|many
+auge|nm|Aufschwung, Boom|rise
+apogeo|nm|Höhepunkt|rise
+declive|nm|Niedergang|decline
+retroceso|nm|Rückschritt|decline
+estancamiento|nm|Stillstand|stop
+repunte|nm|Wiederanstieg|rise
+incremento|nm|Zunahme|increase
+merma|nf|Verringerung, Schwund|decrease
+recorte|nm|Kürzung|decrease
+ajuste|nm|Anpassung; Sparmaßnahme|adapt
+rentabilidad|nf|Rentabilität|profit
+margen|nm|Spanne; Spielraum|profit
+plusvalía|nf|Wertzuwachs|profit
+rendimiento|nm|Leistung; Ertrag|result
+desempeño|nm|Leistung (im Job)|result
+eficacia|nf|Wirksamkeit|result
+eficiencia|nf|Effizienz|result
+envergadura|nf|Ausmaß, Tragweite|size
+alcance|nm|Reichweite, Tragweite|size
+magnitud|nf|Größenordnung|size
+índole|nf|Art, Natur|type
+ámbito|nm|Bereich|area
+esfera|nf|Sphäre, Bereich|area
+gremio|nm|Berufsstand, Zunft|group
+colectivo|nm|Gruppe (von Menschen)|group
+plantilla|nf|Belegschaft; Vorlage|group
+directiva|nf|Vorstand; Richtlinie|group
+junta|nf|Ausschuss, Versammlung|group
+accionista|nm|Aktionär|money
+inversor|nm|Investor|money
+patrimonio|nm|Vermögen; Erbe|money
+activo|nm|Vermögenswert|money
+pasivo|nm|Verbindlichkeiten|money
+liquidez|nf|Liquidität|money
+solvencia|nf|Zahlungsfähigkeit; Seriosität|money
+endeudamiento|nm|Verschuldung|money
+facturación|nf|Umsatz; Abrechnung|money
+partida|nf|Posten (Budget); Abfahrt|money
+cuota|nf|Beitrag; Anteil|money
+balance|nm|Bilanz|result
+índice|nm|Index, Quote|number
+tasa|nf|Rate; Gebühr|number
+promedio|nm|Durchschnitt|number
+umbral|nm|Schwelle|limit
+tope|nm|Obergrenze|limit
+cronograma|nm|Zeitplan|time
+hito|nm|Meilenstein|time
+etapa|nf|Etappe, Phase|time
+transcurso|nm|Verlauf|time
+lapso|nm|Zeitraum|time
+antelación|nf|Vorlaufzeit|time
+demora|nf|Verzögerung|delay
+contratiempo|nm|Rückschlag, Zwischenfall|problem
+inconveniente|nm|Nachteil, Hindernis|problem
+escollo|nm|Hürde, Klippe|problem
+traba|nf|Hemmnis|problem
+vulnerabilidad|nf|Verwundbarkeit|weak
+fortaleza|nf|Stärke; Festung|strong
+pauta|nf|Richtlinie; Muster|rule
+directriz|nf|Leitlinie|rule
+normativa|nf|Vorschriften|rule
+reglamento|nm|Verordnung|rule
+protocolo|nm|Ablauf, Protokoll|rule
+requisito|nm|Voraussetzung, Anforderung|need
+criterio|nm|Kriterium; Urteilsvermögen|judge
+parámetro|nm|Parameter|measure
+indicador|nm|Kennzahl|measure
+baremo|nm|Maßstab, Bewertungsskala|measure
+referente|nm|Bezugspunkt, Vorbild|model
+paradigma|nm|Paradigma|model
+patrón|nm|Muster; Chef|model
+dinámica|nf|Dynamik|change
+inercia|nf|Trägheit|stop
+vaivén|nm|Auf und Ab|change
+altibajos|nm|Höhen und Tiefen (Pl.)|change
+viabilidad|nf|Machbarkeit|possible
+factibilidad|nf|Durchführbarkeit|possible
+contrapartida|nf|Gegenleistung; Kehrseite|trade
+compensación|nf|Ausgleich, Vergütung|trade
+concesión|nf|Zugeständnis; Konzession|trade
+compromiso|nm|Verpflichtung; Kompromiss|commit
+implicación|nf|Engagement; Folge|commit
+consenso|nm|Konsens|agree
+desavenencia|nf|Unstimmigkeit|disagree
+roce|nm|Reibung, Spannung|disagree
+fricción|nf|Reibung|disagree
+pugna|nf|Ringen, Kampf|fight
+contienda|nf|Streit, Wettstreit|fight
+rivalidad|nf|Rivalität|fight
+alianza|nf|Bündnis|together
+sinergia|nf|Synergie|together
+convenio|nm|Abkommen; Tarifvertrag|agree
+cláusula|nf|Klausel|rule
+licitación|nf|Ausschreibung|offer
+emprendimiento|nm|Unternehmertum; Start-up|start
+lanzamiento|nm|Markteinführung|start
+despegue|nm|Start, Aufschwung|start
+trayectoria|nf|Werdegang, Verlauf|path
+recorrido|nm|Strecke, Verlauf|path
+rumbo|nm|Kurs, Richtung|path
+derrotero|nm|Kurs, Weg|path
+horizonte|nm|Horizont|future
+previsión|nf|Prognose; Vorsorge|foresee
+pronóstico|nm|Vorhersage|foresee
+proyección|nf|Hochrechnung; Projektion|foresee
+estimación|nf|Schätzung|measure
+sesgo|nm|Verzerrung, Voreingenommenheit|distort
+prejuicio|nm|Vorurteil|distort
+falacia|nf|Trugschluss|wrong
+equívoco|nm|Missverständnis|wrong
+desacierto|nm|Fehlgriff|wrong
+traspié|nm|Fehltritt|wrong
+desliz|nm|Ausrutscher|wrong
+negligencia|nf|Fahrlässigkeit|wrong
+desidia|nf|Nachlässigkeit|lazy
+empeño|nm|Bemühen, Eifer|effort
+tesón|nm|Beharrlichkeit|effort
+constancia|nf|Ausdauer; Nachweis|effort
+ahínco|nm|Eifer|effort
+esmero|nm|Sorgfalt|care
+rigor|nm|Strenge, Genauigkeit|care
+pulcritud|nf|Sorgfalt, Sauberkeit|care
+destreza|nf|Geschick|skill
+pericia|nf|Fachkönnen|skill
+competencia|nf|Kompetenz; Wettbewerb|skill
+aptitud|nf|Eignung|skill
+idoneidad|nf|Eignung|skill
+prestigio|nm|Ansehen|status
+credibilidad|nf|Glaubwürdigkeit|trust
+fiabilidad|nf|Zuverlässigkeit|trust
+transparencia|nf|Transparenz|honest
+integridad|nf|Integrität|honest
+franqueza|nf|Offenheit|honest
+desconfianza|nf|Misstrauen|trust
+recelo|nm|Argwohn|trust
+reticencia|nf|Zurückhaltung, Widerwille|doubt
+escepticismo|nm|Skepsis|doubt
+certeza|nf|Gewissheit|certain
+incertidumbre|nf|Ungewissheit|certain
+vaguedad|nf|Unbestimmtheit|unclear
+ambigüedad|nf|Mehrdeutigkeit|unclear
+nitidez|nf|Schärfe, Klarheit|clear
+coherencia|nf|Stimmigkeit|logic
+cohesión|nf|Zusammenhalt|logic
+razonamiento|nm|Gedankengang|logic
+argumentación|nf|Argumentation|logic
+postura|nf|Haltung, Standpunkt|opinion
+juicio|nm|Urteil|judge
+dictamen|nm|Gutachten|judge
+veredicto|nm|Urteil, Verdikt|judge
+valoración|nf|Bewertung|judge
+apreciación|nf|Einschätzung|judge
+diagnóstico|nm|Diagnose|judge
+síntesis|nf|Zusammenfassung|summary
+esquema|nm|Schema, Übersicht|structure
+esbozo|nm|Skizze, Entwurf|outline
+borrador|nm|Entwurf|outline
+boceto|nm|Skizze|outline
+maqueta|nf|Modell; Layout|outline
+prototipo|nm|Prototyp|outline
+metáfora|nf|Metapher|picture
+analogía|nf|Analogie|picture
+símil|nm|Vergleich (Stilmittel)|picture
+anécdota|nf|Anekdote|story
+moraleja|nf|Moral (einer Geschichte)|story
+connotación|nf|Nebenbedeutung|meaning
+acepción|nf|Bedeutung (eines Wortes)|meaning
+alusión|nf|Anspielung|mention
+hincapié|nm|Nachdruck|stress
+énfasis|nm|Nachdruck, Betonung|stress
+relevancia|nf|Bedeutung, Relevanz|important
+trascendencia|nf|Tragweite|important
+incidencia|nf|Auswirkung; Vorfall|result
+repercusión|nf|Auswirkung|result
+secuela|nf|Folge(schaden)|result
+desenlace|nm|Ausgang, Ende|result
+detonante|nm|Auslöser|cause
+móvil|nm|Motiv; Handy|cause
+propósito|nm|Zweck, Vorsatz|goal
+cometido|nm|Aufgabe, Auftrag|goal
+finalidad|nf|Zweck|goal
+aspiración|nf|Bestrebung|goal
+afán|nm|Streben, Eifer|goal
+incentivo|nm|Anreiz|promote
+estímulo|nm|Ansporn|promote
+aliciente|nm|Anreiz, Reiz|promote
+retroalimentación|nf|Feedback|talk
+reclamación|nf|Beschwerde, Reklamation|complain
+reivindicación|nf|Forderung|complain
+demanda|nf|Nachfrage; Klage|need
+clientela|nf|Kundschaft|customer
+proveedor|nm|Lieferant, Anbieter|customer
+interlocutor|nm|Gesprächspartner|talk
+portavoz|nm|Sprecher|talk
+homólogo|nm|Amtskollege, Gegenüber|role
+subordinado|nm|Untergebener|role
+becario|nm|Praktikant|role
+autónomo|nm|Selbstständiger|role
+emprendedor|nm|Unternehmer, Gründer|role
+directivo|nm|Führungskraft|role
+rango|nm|Rang|role
+jerarquía|nf|Hierarchie|role
+organigrama|nm|Organigramm|structure
+sede|nf|Sitz, Zentrale|place
+sucursal|nf|Filiale|place
+filial|nf|Tochtergesellschaft|place
+delegación|nf|Vertretung; Delegation|place
+trámite|nm|Formalität, Behördengang|process
+gestión|nf|Verwaltung; Erledigung|manage
+procedimiento|nm|Verfahren|process
+diligencia|nf|Sorgfalt; Erledigung|care
+expediente|nm|Akte; Verfahren|document
+acta|nf|Protokoll (Sitzung)|document
+memoria|nf|Jahresbericht; Gedächtnis|document
+convocatoria|nf|Einberufung; Ausschreibung|meet
+ponencia|nf|Vortrag (Konferenz)|present
+exposición|nf|Darlegung; Ausstellung|present
+discurso|nm|Rede|present
+intervención|nf|Wortbeitrag; Eingriff|present
+coloquio|nm|Gesprächsrunde|meet
+foro|nm|Forum|meet
+ronda|nf|Runde|meet
+negociación|nf|Verhandlung|negotiate
+regateo|nm|Feilschen|negotiate
+tregua|nf|Waffenruhe, Atempause|stop
+entrega|nf|Lieferung; Abgabe; Hingabe|deliver
+entregable|nm|Liefergegenstand|deliver
+cargo|nm|Posten, Amt|role
+vacante|nf|offene Stelle|role
+candidatura|nf|Bewerbung, Kandidatur|role
+remuneración|nf|Vergütung|money
+retribución|nf|Vergütung|money
+prima|nf|Prämie|money
+dieta|nf|Spesen; Diät|money
+nómina|nf|Gehaltsabrechnung|money
+jornada|nf|Arbeitstag, Arbeitszeit|time
+conciliación|nf|Vereinbarkeit (Familie und Beruf)|balance
+teletrabajo|nm|Homeoffice|work
+desgaste|nm|Verschleiß, Zermürbung|tired
+agotamiento|nm|Erschöpfung|tired
+bienestar|nm|Wohlbefinden|good
+táctica|nf|Taktik|plan
+urgencia|nf|Dringlichkeit|urgent
+imprevisto|nm|unvorhergesehener Zwischenfall|problem
+eventualidad|nf|Eventualität|possible
+contingencia|nf|Eventualfall|possible
+salvaguarda|nf|Schutz(klausel)|protect
+auditoría|nf|Prüfung, Audit|check
+supervisión|nf|Aufsicht|manage
+seguimiento|nm|Nachverfolgung|check
+retorno|nm|Rendite; Rückkehr|profit
+amortización|nf|Abschreibung; Tilgung|profit
+cartera|nf|Portfolio; Brieftasche|money
+divisa|nf|Devise, Währung|money
+arancel|nm|Zoll(tarif)|money
+gravamen|nm|Abgabe, Belastung|money
+subvención|nf|Zuschuss|money
+patrocinio|nm|Sponsoring|money
+nicho|nm|Nische|market
+posicionamiento|nm|Positionierung|market
+fidelización|nf|Kundenbindung|customer
+captación|nf|Gewinnung (Kunden)|customer
+abastecimiento|nm|Versorgung|deliver
+existencias|nf|Lagerbestand (Pl.)|deliver
+logística|nf|Logistik|deliver
+talento|nm|Talent; Fachkräfte|skill
+relevo|nm|Ablösung, Nachfolge|change
+traspaso|nm|Übergabe; Übertragung|change
+transición|nf|Übergang|change
+reconversión|nf|Umstellung, Umschulung|change
+vanguardia|nf|Spitze, Avantgarde|new
+obsolescencia|nf|Veralten|old
+recurso|nm|Mittel, Ressource; Einspruch|tool
+insumo|nm|Betriebsmittel, Input|tool
+soporte|nm|Träger; Unterstützung|tool
+interfaz|nf|Schnittstelle|tool
+dispositivo|nm|Gerät; Einsatz|tool
+viable|adj|machbar, tragfähig|possible
+factible|adj|durchführbar|possible
+plausible|adj|einleuchtend|possible
+verosímil|adj|glaubhaft|possible
+inviable|adj|undurchführbar|impossible
+rentable|adj|rentabel|profit
+sostenible|adj|nachhaltig|green
+eficaz|adj|wirksam|effective
+eficiente|adj|effizient|effective
+idóneo|adj|geeignet, ideal|fit
+pertinente|adj|zutreffend, angebracht|fit
+oportuno|adj|passend, rechtzeitig|fit
+acertado|adj|treffend, richtig|right
+certero|adj|treffsicher|right
+atinado|adj|zutreffend|right
+erróneo|adj|irrig, falsch|wrong
+fallido|adj|gescheitert|wrong
+exhaustivo|adj|erschöpfend, gründlich|thorough
+minucioso|adj|akribisch|thorough
+riguroso|adj|streng, präzise|thorough
+somero|adj|oberflächlich, knapp|shallow
+superficial|adj|oberflächlich|shallow
+escueto|adj|knapp, schlicht|short
+conciso|adj|prägnant|short
+sucinto|adj|knapp, gedrängt|short
+extenso|adj|ausführlich, umfangreich|long
+prolijo|adj|weitschweifig|long
+farragoso|adj|verworren, umständlich|messy
+enrevesado|adj|verzwickt|complex
+intrincado|adj|verwickelt|complex
+llano|adj|schlicht, einfach; flach|simple
+asequible|adj|erschwinglich; erreichbar|easy
+accesible|adj|zugänglich|easy
+arduo|adj|mühsam|hard
+costoso|adj|kostspielig; mühsam|hard
+engorroso|adj|lästig, umständlich|hard
+espinoso|adj|heikel|delicate
+peliagudo|adj|knifflig, heikel|delicate
+controvertido|adj|umstritten|delicate
+polémico|adj|umstritten, polemisch|delicate
+tajante|adj|kategorisch, schroff|strong
+contundente|adj|überzeugend, durchschlagend|strong
+rotundo|adj|klar, entschieden|strong
+categórico|adj|kategorisch|strong
+sólido|adj|solide, fundiert|strong
+robusto|adj|robust|strong
+endeble|adj|schwach, haltlos|weak
+precario|adj|prekär|weak
+vulnerable|adj|verwundbar|weak
+crucial|adj|entscheidend|important
+primordial|adj|vorrangig, grundlegend|important
+imprescindible|adj|unerlässlich|important
+ineludible|adj|unumgänglich|important
+indispensable|adj|unentbehrlich|important
+decisivo|adj|entscheidend|important
+determinante|adj|ausschlaggebend|important
+relevante|adj|relevant|important
+trascendental|adj|bedeutsam|important
+irrelevante|adj|unerheblich|unimportant
+nimio|adj|geringfügig|unimportant
+insignificante|adj|unbedeutend|unimportant
+marginal|adj|geringfügig, Rand-|unimportant
+residual|adj|verbleibend, Rest-|unimportant
+notable|adj|beachtlich|big
+considerable|adj|beträchtlich|big
+sustancial|adj|wesentlich, erheblich|big
+ingente|adj|riesig, gewaltig|big
+desmesurado|adj|maßlos|big
+exorbitante|adj|horrend|big
+ínfimo|adj|winzig, minimal|small
+exiguo|adj|dürftig, knapp|small
+holgado|adj|großzügig, bequem (Zeit, Platz)|many
+ajustado|adj|knapp; eng anliegend|small
+laxo|adj|locker, lax|loose
+rígido|adj|starr|strict
+inflexible|adj|unnachgiebig|strict
+tenaz|adj|hartnäckig, zäh|effort
+perseverante|adj|beharrlich|effort
+diligente|adj|gewissenhaft, fleißig|effort
+proactivo|adj|proaktiv|effort
+resolutivo|adj|lösungsorientiert, entschlussfreudig|effort
+polivalente|adj|vielseitig einsetzbar|skill
+versátil|adj|vielseitig|skill
+competente|adj|kompetent|skill
+cualificado|adj|qualifiziert|skill
+solvente|adj|zahlungsfähig; zuverlässig|trust
+fiable|adj|zuverlässig|trust
+fidedigno|adj|glaubwürdig (Quelle)|trust
+veraz|adj|wahrheitsgetreu|honest
+íntegro|adj|integer; vollständig|honest
+transparente|adj|transparent|honest
+franco|adj|offen, ehrlich|honest
+reacio|adj|widerwillig, abgeneigt|doubt
+escéptico|adj|skeptisch|doubt
+receloso|adj|misstrauisch|doubt
+reticente|adj|zögerlich, zurückhaltend|doubt
+dispuesto|adj|bereit|ready
+propenso|adj|anfällig, geneigt|tendency
+proclive|adj|geneigt zu|tendency
+susceptible|adj|empfindlich; anfällig für|tendency
+inherente|adj|innewohnend|core
+intrínseco|adj|wesentlich, innerlich|core
+subyacente|adj|zugrunde liegend|core
+implícito|adj|implizit|hidden
+explícito|adj|ausdrücklich|clear
+tácito|adj|stillschweigend|hidden
+latente|adj|latent|hidden
+patente|adj|offenkundig|clear
+palpable|adj|greifbar, spürbar|clear
+tangible|adj|greifbar|clear
+manifiesto|adj|offenkundig|clear
+nítido|adj|klar, scharf|clear
+difuso|adj|diffus, vage|unclear
+ambiguo|adj|zweideutig|unclear
+ambivalente|adj|ambivalent|unclear
+coherente|adj|schlüssig, stimmig|logic
+incoherente|adj|widersprüchlich|logic
+congruente|adj|stimmig|logic
+contradictorio|adj|widersprüchlich|logic
+sensato|adj|vernünftig|logic
+juicioso|adj|besonnen|logic
+prudente|adj|umsichtig|careful
+cauteloso|adj|vorsichtig|careful
+precavido|adj|vorsorglich|careful
+temerario|adj|leichtsinnig, waghalsig|risk
+arriesgado|adj|riskant|risk
+audaz|adj|kühn|risk
+osado|adj|wagemutig|risk
+innovador|adj|innovativ|new
+novedoso|adj|neuartig|new
+pionero|adj|bahnbrechend|new
+vanguardista|adj|avantgardistisch|new
+obsoleto|adj|veraltet|old
+desfasado|adj|überholt|old
+anticuado|adj|altmodisch|old
+vigente|adj|gültig, geltend|current
+inminente|adj|unmittelbar bevorstehend|time
+paulatino|adj|allmählich|slow
+progresivo|adj|schrittweise|slow
+gradual|adj|schrittweise|slow
+vertiginoso|adj|rasant|fast
+acelerado|adj|beschleunigt|fast
+fugaz|adj|flüchtig|fast
+efímero|adj|kurzlebig|short
+duradero|adj|dauerhaft|long
+perdurable|adj|beständig|long
+perenne|adj|immerwährend|long
+puntual|adj|pünktlich; vereinzelt|time
+esporádico|adj|sporadisch|rare
+recurrente|adj|wiederkehrend|repeat
+reiterado|adj|wiederholt|repeat
+habitual|adj|üblich|common
+cotidiano|adj|alltäglich|common
+generalizado|adj|weit verbreitet|common
+inédito|adj|unveröffentlicht; nie dagewesen|rare
+insólito|adj|ungewöhnlich|rare
+atípico|adj|untypisch|rare
+singular|adj|einzigartig, eigenartig|rare
+peculiar|adj|eigentümlich|rare
+heterogéneo|adj|heterogen, vielfältig|mixed
+homogéneo|adj|einheitlich|same
+dispar|adj|ungleich, unterschiedlich|mixed
+afín|adj|verwandt, ähnlich|same
+análogo|adj|vergleichbar|same
+equiparable|adj|vergleichbar|same
+divergente|adj|abweichend|differ
+complementario|adj|ergänzend|add
+ajeno|adj|fremd; unbeteiligt|outside
+integral|adj|ganzheitlich, umfassend|whole
+parcial|adj|teilweise; parteiisch|part
+sesgado|adj|einseitig, verzerrt|distort
+tendencioso|adj|tendenziös|distort
+imparcial|adj|unparteiisch|fair
+equitativo|adj|gerecht, ausgewogen|fair
+ecuánime|adj|ausgeglichen, gerecht|fair
+arbitrario|adj|willkürlich|unfair
+abusivo|adj|missbräuchlich, überzogen|unfair
+desproporcionado|adj|unverhältnismäßig|unfair
+lucrativo|adj|lukrativ|profit
+deficitario|adj|defizitär|lack
+ventajoso|adj|vorteilhaft|good
+provechoso|adj|nützlich, gewinnbringend|good
+fructífero|adj|fruchtbar, ergiebig|good
+estéril|adj|fruchtlos|bad
+contraproducente|adj|kontraproduktiv|bad
+nocivo|adj|schädlich|bad
+perjudicial|adj|schädlich|bad
+lesivo|adj|schädigend|bad
+pésimo|adj|miserabel|bad
+deficiente|adj|mangelhaft|bad
+óptimo|adj|optimal|good
+sobresaliente|adj|hervorragend|good
+destacado|adj|herausragend|good
+meritorio|adj|verdienstvoll|good
+loable|adj|lobenswert|good
+encomiable|adj|lobenswert|good
+cuestionable|adj|fragwürdig|doubt
+discutible|adj|strittig|doubt
+incierto|adj|ungewiss|doubt
+previsible|adj|vorhersehbar|foresee
+imprevisible|adj|unvorhersehbar|foresee
+apremiante|adj|drängend|urgent
+acuciante|adj|dringend, brennend|urgent
+prioritario|adj|vorrangig|priority
+accesorio|adj|nebensächlich|unimportant
+superfluo|adj|überflüssig|unimportant
+redundante|adj|redundant|repeat
+pragmático|adj|pragmatisch|practical
+operativo|adj|einsatzfähig; operativ|practical
+funcional|adj|funktional|practical
+estratégico|adj|strategisch|plan
+coyuntural|adj|konjunkturbedingt, vorübergehend|time
+estructural|adj|strukturell|structure
+sistemático|adj|systematisch|structure
+metódico|adj|methodisch|structure
+caótico|adj|chaotisch|messy
+disperso|adj|verstreut; unkonzentriert|messy
+convincente|adj|überzeugend|convince
+persuasivo|adj|überzeugend|convince
+elocuente|adj|beredt; vielsagend|talk
+locuaz|adj|redselig|talk
+parco|adj|wortkarg; sparsam|talk
+didáctico|adj|didaktisch, lehrreich|teach
+ilustrativo|adj|anschaulich|picture
+gráfico|adj|anschaulich, bildhaft|picture
+teórico|adj|theoretisch|idea
+empírico|adj|empirisch|idea
+hipotético|adj|hypothetisch|idea
+exento|adj|befreit (von)|free
+supeditado|adj|abhängig, untergeordnet|depend
+no obstante|conj|dennoch, jedoch|contrast
+ahora bien|conj|allerdings, nun aber|contrast
+con todo|adv|trotz allem|contrast
+aun así|adv|trotzdem|contrast
+si bien|conj|obwohl, wenngleich|contrast
+pese a|prep|trotz|contrast
+en cambio|adv|hingegen|contrast
+por el contrario|adv|im Gegenteil|contrast
+por ende|adv|folglich, daher|result
+por consiguiente|adv|folglich|result
+de ahí que|conj|daher (+ Subjuntivo)|result
+así pues|adv|also, somit|result
+en consecuencia|adv|demzufolge|result
+dado que|conj|da, angesichts dessen dass|cause
+puesto que|conj|da, weil|cause
+habida cuenta de|prep|in Anbetracht|cause
+en virtud de|prep|kraft, aufgrund|cause
+a raíz de|prep|infolge von|cause
+en aras de|prep|zugunsten, um ... willen|goal
+con el fin de|prep|um zu|goal
+a fin de que|conj|damit|goal
+de modo que|conj|sodass|result
+siempre y cuando|conj|sofern, vorausgesetzt|condition
+a menos que|conj|es sei denn|condition
+salvo que|conj|außer wenn|condition
+con tal de que|conj|sofern|condition
+asimismo|adv|ebenso, außerdem|add
+igualmente|adv|gleichermaßen|add
+es más|adv|mehr noch|add
+a su vez|adv|seinerseits; zugleich|add
+por añadidura|adv|obendrein|add
+en definitiva|adv|letztendlich, kurz gesagt|summary
+en resumidas cuentas|adv|kurz und gut|summary
+en suma|adv|kurzum|summary
+a grandes rasgos|adv|in groben Zügen|summary
+en síntesis|adv|zusammengefasst|summary
+dicho de otro modo|adv|anders gesagt|clarify
+esto es|adv|das heißt|clarify
+a saber|adv|nämlich|clarify
+en concreto|adv|konkret|clarify
+concretamente|adv|genauer gesagt|clarify
+cuanto menos|adv|zumindest, gelinde gesagt|degree
+a lo sumo|adv|höchstens|degree
+en gran medida|adv|in hohem Maße|degree
+en cierta medida|adv|in gewissem Maße|degree
+en buena parte|adv|großenteils|degree
+sumamente|adv|äußerst|degree
+sobremanera|adv|überaus|degree
+meramente|adv|lediglich|degree
+únicamente|adv|einzig und allein|degree
+a priori|adv|von vornherein|time
+a posteriori|adv|im Nachhinein|time
+de antemano|adv|im Voraus|time
+de inmediato|adv|sofort|time
+paulatinamente|adv|allmählich|slow
+a medio plazo|adv|mittelfristig|time
+a largo plazo|adv|langfristig|time
+a corto plazo|adv|kurzfristig|time
+de cara a|prep|im Hinblick auf|goal
+en cuanto a|prep|was ... betrifft|topic
+respecto a|prep|bezüglich|topic
+en lo que respecta a|prep|was ... anbelangt|topic
+en materia de|prep|in Sachen|topic
+en torno a|prep|rund um; etwa|topic
+a tenor de|prep|gemäß, angesichts|according
+conforme a|prep|gemäß|according
+mediante|prep|mittels|means
+por medio de|prep|mittels|means
+sobradamente|adv|mehr als genug|degree
+fehacientemente|adv|nachweislich|certain
+indudablemente|adv|zweifellos|certain
+a todas luces|adv|offensichtlich|certain
+presuntamente|adv|mutmaßlich|doubt
+supuestamente|adv|angeblich|doubt
+aparentemente|adv|anscheinend|doubt
+acaso|adv|vielleicht (gehoben)|doubt
+ciertamente|adv|gewiss|certain
+en efecto|adv|in der Tat|certain
+efectivamente|adv|tatsächlich, genau|certain
+dicho sea de paso|adv|nebenbei bemerkt|topic
+a la postre|adv|letzten Endes|summary
+a fin de cuentas|adv|letztlich|summary
+al fin y al cabo|adv|letzten Endes|summary
+llevar a cabo|phr|durchführen|do
+poner en marcha|phr|in Gang setzen|start
+poner de manifiesto|phr|deutlich machen|show
+poner en tela de juicio|phr|in Frage stellen|doubt
+poner sobre la mesa|phr|auf den Tisch bringen|raise
+poner en práctica|phr|in die Praxis umsetzen|do
+poner el acento en|phr|den Akzent legen auf|stress
+hacer hincapié en|phr|Nachdruck legen auf|stress
+dar por sentado|phr|als selbstverständlich annehmen|assume
+dar pie a|phr|Anlass geben zu|cause
+dar lugar a|phr|führen zu|cause
+dar con|phr|finden, stoßen auf|find
+dar el visto bueno|phr|grünes Licht geben|agree
+dar un giro|phr|eine Wende nehmen|change
+dar en el clavo|phr|den Nagel auf den Kopf treffen|right
+ir al grano|phr|zur Sache kommen|direct
+ir de la mano|phr|Hand in Hand gehen|together
+tomar en consideración|phr|in Betracht ziehen|think
+tomar cartas en el asunto|phr|sich einschalten|act
+tomar la iniciativa|phr|die Initiative ergreifen|start
+tomar las riendas|phr|die Zügel in die Hand nehmen|manage
+sacar a relucir|phr|zur Sprache bringen|raise
+sacar adelante|phr|voranbringen, durchbringen|finish
+sacar conclusiones|phr|Schlüsse ziehen|conclude
+sacar partido de|phr|Nutzen ziehen aus|profit
+salir adelante|phr|vorankommen, sich durchschlagen|finish
+salir al paso de|phr|(Kritik) entgegentreten|answer
+salir a la luz|phr|ans Licht kommen|show
+echar en falta|phr|vermissen|lack
+echar por tierra|phr|zunichtemachen|destroy
+quedar patente|phr|deutlich werden|clear
+quedar en evidencia|phr|bloßgestellt werden|clear
+estar en juego|phr|auf dem Spiel stehen|risk
+estar al tanto|phr|auf dem Laufenden sein|know
+estar a la altura|phr|gewachsen sein|skill
+estar en condiciones de|phr|in der Lage sein|able
+correr el riesgo|phr|Gefahr laufen|risk
+correr a cargo de|phr|übernommen werden von (Kosten)|cost
+hacer frente a|phr|die Stirn bieten, bewältigen|tackle
+hacer constar|phr|vermerken, festhalten|write
+hacer balance|phr|Bilanz ziehen|summary
+hacer las veces de|phr|fungieren als|role
+hacer mella|phr|Spuren hinterlassen|result
+llegar a un acuerdo|phr|eine Einigung erzielen|agree
+llegar a buen puerto|phr|zu einem guten Ende kommen|finish
+llevar la voz cantante|phr|den Ton angeben|manage
+traer consigo|phr|mit sich bringen|cause
+tener presente|phr|im Kopf behalten|remember
+tener constancia de|phr|Kenntnis haben von|know
+tener cabida|phr|Platz haben|fit
+cobrar fuerza|phr|an Kraft gewinnen|strong
+cobrar sentido|phr|Sinn ergeben|meaning
+ganar terreno|phr|an Boden gewinnen|rise
+perder terreno|phr|an Boden verlieren|decline
+pasar por alto|phr|übersehen|omit
+pasar página|phr|ein neues Kapitel aufschlagen|change
+restar importancia|phr|herunterspielen|reduce
+cabe destacar|phr|es ist hervorzuheben|stress
+cabe señalar|phr|es sei darauf hingewiesen|stress
+conviene recordar|phr|man sollte daran erinnern|remember
+no cabe duda|phr|es besteht kein Zweifel|certain
+a mi juicio|phr|meines Erachtens|opinion
+a mi entender|phr|meinem Verständnis nach|opinion
+huelga decir|phr|es erübrigt sich zu sagen|obvious
+ni que decir tiene|phr|es versteht sich von selbst|obvious
+sin ir más lejos|phr|um ein naheliegendes Beispiel zu nennen|example
+a modo de ejemplo|phr|beispielsweise|example
+pongamos por caso|phr|nehmen wir an|example
+caso práctico|phr|Fallbeispiel|example
+por así decirlo|phr|sozusagen|clarify
+dicho esto|phr|das gesagt|contrast
+volviendo a lo que decía|phr|um auf das Gesagte zurückzukommen|back
+en este sentido|phr|in diesem Sinne|topic
+a este respecto|phr|diesbezüglich|topic
+en última instancia|phr|letztlich|summary
+punto de partida|phr|Ausgangspunkt|start
+punto de inflexión|phr|Wendepunkt|change
+punto débil|phr|Schwachstelle|weak
+punto fuerte|phr|Stärke|strong
+valor añadido|phr|Mehrwert|profit
+ventaja competitiva|phr|Wettbewerbsvorteil|profit
+cuota de mercado|phr|Marktanteil|market
+cuello de botella|phr|Engpass|problem
+hoja de ruta|phr|Fahrplan|plan
+plan de acción|phr|Aktionsplan|plan
+orden del día|phr|Tagesordnung|meet
+lluvia de ideas|phr|Brainstorming|meet
+mesa redonda|phr|Podiumsdiskussion|meet
+toma de decisiones|phr|Entscheidungsfindung|choose
+rendición de cuentas|phr|Rechenschaftspflicht|role
+puesta en marcha|phr|Inbetriebnahme, Start|start
+recursos humanos|phr|Personalwesen|group
+capital humano|phr|Humankapital|group
+mando intermedio|phr|mittlere Führungsebene|role
+clima laboral|phr|Betriebsklima|work
+cultura empresarial|phr|Unternehmenskultur|work
+imagen de marca|phr|Markenimage|market
+embudo de ventas|phr|Verkaufstrichter|market
+cadena de suministro|phr|Lieferkette|deliver
+estudio de mercado|phr|Marktstudie|market
+relación calidad-precio|phr|Preis-Leistungs-Verhältnis|cost
+gastos generales|phr|Gemeinkosten|cost
+cuenta de resultados|phr|Gewinn- und Verlustrechnung|money
+flujo de caja|phr|Cashflow|money
+punto de equilibrio|phr|Gewinnschwelle|money
+a contrarreloj|phr|gegen die Uhr|time
+sobre la marcha|phr|spontan, nebenher|time
+de buenas a primeras|phr|auf Anhieb|time
+a la larga|phr|auf Dauer|time
+a duras penas|phr|mit Mühe und Not|hard
+a trancas y barrancas|phr|mit Ach und Krach|hard
+en un abrir y cerrar de ojos|phr|im Handumdrehen|fast
+la punta del iceberg|phr|die Spitze des Eisbergs|picture
+un arma de doble filo|phr|ein zweischneidiges Schwert|picture
+la gota que colma el vaso|phr|der Tropfen, der das Fass zum Überlaufen bringt|picture
+matar dos pájaros de un tiro|phr|zwei Fliegen mit einer Klappe schlagen|picture
+el talón de Aquiles|phr|die Achillesferse|weak
+poner el listón alto|phr|die Messlatte hoch legen|picture
+nadar contra corriente|phr|gegen den Strom schwimmen|picture
+ver la luz al final del túnel|phr|Licht am Ende des Tunnels sehen|picture
+estar entre la espada y la pared|phr|in der Zwickmühle stecken|picture
+ponerse en la piel de|phr|sich in jemanden hineinversetzen|picture
+coger el toro por los cuernos|phr|den Stier bei den Hörnern packen|tackle
+los árboles no dejan ver el bosque|phr|den Wald vor lauter Bäumen nicht sehen|picture
+tirar la toalla|phr|das Handtuch werfen|quit
+volver a la casilla de salida|phr|zurück auf Los|picture
+ir viento en popa|phr|bestens laufen|good
+hacer agua|phr|Schwächen zeigen, leckschlagen|bad
+estar en el aire|phr|in der Schwebe sein|unclear
+quedarse en agua de borrajas|phr|im Sande verlaufen|fail
+irse por las ramas|phr|vom Thema abschweifen|avoid
+andarse con rodeos|phr|um den heißen Brei herumreden|avoid
+poner los puntos sobre las íes|phr|Klartext reden|clarify
+llamar a las cosas por su nombre|phr|das Kind beim Namen nennen|clarify
+dar gato por liebre|phr|jemanden übers Ohr hauen|cheat
+meter la pata|phr|ins Fettnäpfchen treten|wrong
+salirse con la suya|phr|seinen Willen durchsetzen|win
+tener la sartén por el mango|phr|das Heft in der Hand haben|manage
+ponerse manos a la obra|phr|sich an die Arbeit machen|start
+quemar las naves|phr|alle Brücken hinter sich abbrechen|risk
+hacer de tripas corazón|phr|sich überwinden|effort
+a ciencia cierta|phr|mit Sicherheit|certain
+de cabo a rabo|phr|von A bis Z|whole
+en tiempo y forma|phr|frist- und formgerecht|time
+de primera mano|phr|aus erster Hand|know
+en el fondo|phr|im Grunde|core
+a fondo|phr|gründlich|thorough
+sin más preámbulos|phr|ohne lange Vorrede|direct
+cerrar filas|phr|die Reihen schließen|together
+remar en la misma dirección|phr|an einem Strang ziehen|together
+tender puentes|phr|Brücken bauen|together
+limar asperezas|phr|Unstimmigkeiten ausräumen|agree
+ceder terreno|phr|nachgeben|agree
+mantenerse en sus trece|phr|stur bleiben|insist
+dar marcha atrás|phr|einen Rückzieher machen|back
+dar la vuelta a la tortilla|phr|den Spieß umdrehen|change
+cambiar las tornas|phr|das Blatt wenden|change
+estar en la cuerda floja|phr|auf der Kippe stehen|risk
+tener visión de futuro|phr|weitsichtig sein|foresee
+a pie de calle|phr|auf der Straße, bürgernah|common
+salvando las distancias|phr|bei allen Unterschieden|compare
+por partida doble|phr|doppelt|repeat
+a la par|phr|gleichzeitig; ebenbürtig|same
+de peso|phr|gewichtig|important
+pasar desapercibido|phr|unbemerkt bleiben|hidden
+salta a la vista|phr|es springt ins Auge|clear
+venir al caso|phr|zur Sache gehören|fit
+dar que pensar|phr|zu denken geben|think
+en vías de|phr|auf dem Weg zu|path
+a la espera de|phr|in Erwartung von|wait
+fuera de lugar|phr|fehl am Platz|unfit
+a la orden del día|phr|an der Tagesordnung|common
+sacar de quicio|phr|auf die Palme bringen|angry
+hacer la vista gorda|phr|ein Auge zudrücken|ignore
+hacer oídos sordos|phr|sich taub stellen|ignore
+lavarse las manos|phr|seine Hände in Unschuld waschen|ignore
+cargar con el muerto|phr|den Schwarzen Peter haben|blame
+echar balones fuera|phr|sich herausreden|blame
+estar al pie del cañón|phr|unermüdlich im Einsatz sein|effort
+no dar abasto|phr|nicht nachkommen|tired
+ir sobre ruedas|phr|wie geschmiert laufen|good
+ser pan comido|phr|ein Kinderspiel sein|easy
+costar un ojo de la cara|phr|ein Vermögen kosten|cost

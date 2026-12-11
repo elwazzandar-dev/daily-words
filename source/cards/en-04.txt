@@ -1,0 +1,351 @@
+#817 bear in mind
+f: bear, bore, borne (irregular); "bear something in mind" or "bear in mind that"
+m: to remember and consider something when you decide or act.
+t: bedenken, im Hinterkopf behalten
+c: bear in mind that — bedenken, dass | worth bearing in mind — sollte man bedenken | bear this in mind — denk daran
+e: Bear in mind that the office is closed on Friday.
+x: Denk daran, dass das Büro am Freitag geschlossen ist.
+a: Bear in mind
+u: Neutral, very common in emails. Softer than "remember"; "keep in mind" is the same, slightly more informal.
+p: Bear in mind who will read your message. | The same words land differently with different people. | A technical summary for the CEO needs the cost, not the code. | Write with the reader in mind.
+
+#818 shed light on
+f: shed, shed, shed (irregular, same in all forms)
+m: to help explain something or make it clearer.
+t: Licht bringen in, aufklären
+c: shed light on the cause — die Ursache aufklären | shed new light on — neues Licht werfen auf | help shed light on — zur Klärung beitragen
+e: The exit interviews shed light on why people were leaving.
+x: Die Austrittsgespräche brachten Licht in die Frage, warum Leute gingen.
+a: shed light on
+u: Neutral to formal. Same idea as "illuminate", but more common in everyday writing.
+p: Ask the people closest to a problem to shed light on it. | They see details managers miss. | The warehouse team explained the delays in five minutes. | Ask those who know.
+
+#819 get to the bottom of
+f: get, got, got (UK) / gotten (US) (irregular)
+m: to find the real cause of a problem or mystery.
+t: einer Sache auf den Grund gehen
+c: get to the bottom of the problem — dem Problem auf den Grund gehen | determined to get to the bottom of — entschlossen, aufzuklären | get to the bottom of it — der Sache auf den Grund gehen
+e: We need to get to the bottom of these payment errors before month end.
+x: Wir müssen diesen Zahlungsfehlern vor Monatsende auf den Grund gehen.
+a: get to the bottom of
+u: Neutral, spoken and written. Stresses persistence until you find the true cause.
+p: Get to the bottom of recurring problems. | Quick fixes make them return. | Five "random" crashes all came from one old plugin. | Dig to the bottom.
+
+#820 get the hang of
+f: get, got, got/gotten (irregular); informal
+m: to learn how to do something, especially after some practice.
+t: den Dreh raushaben, kapieren
+c: get the hang of it — den Dreh raushaben | soon get the hang of — schnell kapieren | getting the hang of — langsam reinkommen
+e: The new system is confusing at first, but you'll get the hang of it.
+x: Das neue System ist anfangs verwirrend, aber du kriegst den Dreh schnell raus.
+a: get the hang of
+u: Informal, friendly. Great for encouraging new colleagues.
+p: Everyone gets the hang of new tools with practice. | Discomfort is part of learning. | After a week, the team that complained most was faster than ever. | Give it time.
+
+#821 get across
+f: get, got, got/gotten; separable (get your point across)
+m: to make people understand an idea or message.
+t: rüberbringen, verständlich machen
+c: get a message across — eine Botschaft rüberbringen | get your point across — seinen Standpunkt verständlich machen | hard to get across — schwer zu vermitteln
+e: I struggled to get my point across in such a short meeting.
+x: Es fiel mir schwer, meinen Standpunkt in so einem kurzen Meeting rüberzubringen.
+a: get my point across
+u: Neutral, spoken. Separable: the object often goes in the middle ("get it across").
+p: Get your point across with one picture. | Images stick faster than words. | A graph of rising costs got the message across in seconds. | Show to get it across.
+
+#822 put across
+f: put, put, put; separable (put an idea across)
+m: to explain an idea clearly so that others understand it.
+t: vermitteln, darstellen
+c: put an idea across — eine Idee vermitteln | put across clearly — klar darstellen | put oneself across well — sich gut verkaufen
+e: She puts complex ideas across in a very simple way.
+x: Sie vermittelt komplexe Ideen auf sehr einfache Weise.
+a: puts complex ideas across
+u: Neutral. Very close to "get across"; "put across" focuses on the skill of the speaker.
+p: Put ideas across in your listener's language. | Jargon builds walls. | The engineer who said "it's like a traffic jam" was understood by everyone. | Translate as you put it across.
+
+#823 spell out
+f: spell, spelt/spelled, spelt/spelled; separable (spell it out)
+m: to explain something very clearly and in detail.
+t: klar darlegen, genau erklären
+c: spell out the details — die Details genau darlegen | spell it out — es deutlich sagen | clearly spelled out — klar formuliert
+e: Let me spell out exactly what we need from you by Friday.
+x: Lass mich genau darlegen, was wir bis Freitag von dir brauchen.
+a: spell out
+u: Neutral. Can sound slightly impatient: "Do I have to spell it out?" means "It's obvious".
+p: Spell out expectations at the start. | Unclear tasks lead to wrong work. | Listing the three deliverables saved a week of rework. | Spell it out early.
+
+#824 boil down to
+f: boil, boiled, boiled; not separable
+m: to have as the most basic or important point.
+t: hinauslaufen auf, sich reduzieren auf
+c: it boils down to — es läuft darauf hinaus | boil down to trust — auf Vertrauen hinauslaufen | it all boils down to — letzten Endes geht es um
+e: In the end, it boils down to whether we trust the supplier.
+x: Am Ende läuft es darauf hinaus, ob wir dem Lieferanten vertrauen.
+a: boils down to
+u: Neutral, spoken. Like cooking a sauce down to its essence. "Come down to" is similar.
+p: Most debates boil down to one question. | Find it, and the rest gets easy. | Two hours on tools boiled down to: do we want speed or control? | Boil it down.
+
+#825 come down to
+f: come, came, come (irregular); not separable
+m: to depend on one deciding factor.
+t: ankommen auf
+c: it comes down to — es kommt darauf an | comes down to money — eine Frage des Geldes | when it comes down to it — wenn es darauf ankommt
+e: Choosing between the two candidates comes down to experience.
+x: Die Wahl zwischen den beiden Kandidaten hängt von der Erfahrung ab.
+a: comes down to
+u: Neutral, spoken. "When it comes down to it" = in the end, really.
+p: Decisions often come down to one factor. | Weighing ten factors hides the key one. | We picked the agency because they answered within an hour. | Know what it comes down to.
+
+#826 the bottom line
+f: singular noun phrase
+m: the most important fact or final result; in finance, the profit or loss.
+t: das Fazit, unterm Strich
+c: the bottom line is — unterm Strich | affect the bottom line — das Ergebnis beeinflussen | improve the bottom line — den Gewinn verbessern
+e: The bottom line is that we can't afford another delay.
+x: Unterm Strich können wir uns keine weitere Verzögerung leisten.
+a: The bottom line
+u: Neutral, business. From the last line of a financial statement. Often "The bottom line is…".
+p: Lead with the bottom line. | Busy people want the conclusion first. | "Bottom line: we'll be a week late, here's why" kept the client calm. | Start at the bottom line.
+
+#827 the crux of the matter
+f: singular noun phrase
+m: the most important and central point of a problem.
+t: der Kern der Sache
+c: get to the crux of the matter — zum Kern der Sache kommen | that's the crux of the matter — das ist der springende Punkt | the real crux of the matter — der eigentliche Kern
+e: The crux of the matter is that nobody checks the orders before they ship.
+x: Der Kern der Sache ist, dass niemand die Bestellungen vor dem Versand prüft.
+a: The crux of the matter
+u: Formal, set phrase. Same as "the crux", a little more emphatic.
+p: Name the crux of the matter early. | Side issues eat time. | Once we said "no one checks orders", the fix was obvious. | Go to the crux.
+
+#828 to put it bluntly
+f: fixed phrase; usually at the start, followed by a comma
+m: used before saying something honest and direct that might sound harsh.
+t: unverblümt gesagt
+c: to put it bluntly, — offen gesagt | put bluntly — unverblümt | to be blunt — um ehrlich zu sein
+e: To put it bluntly, the campaign didn't work.
+x: Unverblümt gesagt, hat die Kampagne nicht funktioniert.
+a: To put it bluntly
+u: Neutral; warns the listener that directness is coming. Use sparingly, with respect.
+p: Sometimes you must put it bluntly. | Soft language can hide urgent problems. | "To put it bluntly, we'll lose the client" finally got the attention needed. | Be blunt when it matters.
+
+#829 to put it simply
+f: fixed phrase; usually at the start, followed by a comma
+m: used before explaining something in a clear, easy way.
+t: einfach gesagt
+c: to put it simply, — einfach ausgedrückt | put simply — kurz gesagt | to put it another way — anders gesagt
+e: To put it simply, we spend more than we earn.
+x: Einfach gesagt, geben wir mehr aus, als wir einnehmen.
+a: To put it simply
+u: Neutral. Perfect bridge from complex detail to a clear point.
+p: After complex detail, put it simply. | Listeners need a takeaway. | "To put it simply: fix the website first" was what the board remembered. | Always simplify at the end.
+
+#830 to put it another way
+f: fixed phrase; also "put another way"
+m: used before saying the same thing differently, to make it clearer.
+t: anders ausgedrückt
+c: to put it another way, — anders ausgedrückt | put another way — mit anderen Worten | in other words — mit anderen Worten
+e: We lose one client a week. To put it another way, fifty a year.
+x: Wir verlieren einen Kunden pro Woche. Anders ausgedrückt: fünfzig pro Jahr.
+a: To put it another way
+u: Neutral. Useful when the first explanation didn't land; reframes numbers or ideas.
+p: If people don't react, put it another way. | A different frame can change everything. | "One a week" sounded small; "fifty a year" caused action. | Reframe to be understood.
+
+#831 by the same token
+f: fixed phrase; usually at the start
+m: for the same reason; in the same way.
+t: aus demselben Grund, gleichermaßen
+c: by the same token, — gleichermaßen | and by the same token — und ebenso | by the same token, we — ebenso sollten wir
+e: We praise good work publicly; by the same token, we should discuss mistakes openly.
+x: Wir loben gute Arbeit öffentlich; ebenso sollten wir Fehler offen besprechen.
+a: by the same token
+u: Formal. Applies the same logic to a second case; good for fair arguments.
+p: Apply rules by the same token to everyone. | Fairness builds respect. | If juniors must report hours, by the same token so should managers. | Same logic, same rule.
+
+#832 on the flip side
+f: fixed phrase; informal
+m: used to introduce the opposite or negative side of something.
+t: auf der Kehrseite, andererseits
+c: on the flip side, — andererseits | the flip side of — die Kehrseite von | but on the flip side — aber auf der anderen Seite
+e: Remote work saves time; on the flip side, it can feel lonely.
+x: Homeoffice spart Zeit; andererseits kann es einsam sein.
+a: on the flip side
+u: Informal, spoken. Like "on the other hand", but more casual.
+p: Every benefit has a flip side. | Ignoring it creates surprises. | Flexible hours were great until nobody was free for a meeting. | Plan for the flip side.
+
+#833 on the face of it
+f: fixed phrase
+m: judging by how something first appears, though it may be different.
+t: auf den ersten Blick
+c: on the face of it, — auf den ersten Blick | on the face of it, it seems — es scheint zunächst | looks good on the face of it — sieht erst mal gut aus
+e: On the face of it, the offer looks generous, but read the small print.
+x: Auf den ersten Blick wirkt das Angebot großzügig, aber lies das Kleingedruckte.
+a: On the face of it
+u: Neutral. Suggests that the truth may be different; often followed by "but".
+p: Don't judge deals on the face of it. | Details hide the real price. | The "free" software needed paid support for every change. | Look beneath the face.
+
+#834 at face value
+f: fixed phrase; usually "take something at face value"
+m: accepting something as it appears, without questioning it.
+t: für bare Münze
+c: take at face value — für bare Münze nehmen | accept at face value — unbesehen akzeptieren | not at face value — nicht wörtlich nehmen
+e: Don't take every sales forecast at face value.
+x: Nimm nicht jede Umsatzprognose für bare Münze.
+a: at face value
+u: Neutral. Often negative: "don't take it at face value" = check it.
+p: Not everything should be taken at face value. | People present things favourably. | The "ninety percent satisfaction" survey only asked happy customers. | Question face value.
+
+#835 a case in point
+f: noun phrase; usually "X is a case in point"
+m: a good example of what you have just said.
+t: ein typisches Beispiel
+c: a case in point is — ein Beispiel dafür ist | a perfect case in point — ein Paradebeispiel | another case in point — ein weiteres Beispiel
+e: Small delays add up; last month's late launch is a case in point.
+x: Kleine Verzögerungen summieren sich; der verspätete Start letzten Monat ist ein typisches Beispiel.
+a: a case in point
+u: Neutral to formal. Perfect for the Example step: Point, then "X is a case in point".
+p: Support every point with a case in point. | Examples make abstract ideas real. | "Good support keeps clients; Müller GmbH is a case in point." | Always give a case in point.
+
+#836 lay the groundwork
+f: lay, laid, laid (irregular)
+m: to do the basic early work that makes later success possible.
+t: den Grundstein legen, die Grundlage schaffen
+c: lay the groundwork for — den Grundstein legen für | careful groundwork — sorgfältige Vorarbeit | help lay the groundwork — zur Grundlage beitragen
+e: This year we're laying the groundwork for expansion into Austria.
+x: Dieses Jahr legen wir den Grundstein für die Expansion nach Österreich.
+a: laying the groundwork
+u: Neutral. Don't confuse "lay" (put, transitive) with "lie" (be in a position).
+p: Lay the groundwork before the big move. | Rushed starts collapse. | Six months of building local contacts made the Austrian launch easy. | Groundwork first.
+
+#837 pave the way for
+f: pave, paved, paved (regular)
+m: to make it possible or easier for something to happen later.
+t: den Weg ebnen für
+c: pave the way for growth — den Weg für Wachstum ebnen | pave the way for change — Veränderung ermöglichen | help pave the way — den Weg bereiten
+e: The pilot project paved the way for a company-wide rollout.
+x: Das Pilotprojekt ebnete den Weg für die Einführung im ganzen Unternehmen.
+a: paved the way for
+u: Neutral. Very common; like building a road for others to follow.
+p: Small wins pave the way for big changes. | Proof reduces fear. | One successful team made the others ask for the new tool. | Pave the way with proof.
+
+#838 set the stage for
+f: set, set, set (irregular)
+m: to create the conditions for something to happen.
+t: die Bühne bereiten für, den Boden bereiten
+c: set the stage for success — den Boden für Erfolg bereiten | set the stage for growth — die Voraussetzungen für Wachstum schaffen | set the stage for talks — Gespräche vorbereiten
+e: A friendly first call sets the stage for a good negotiation.
+x: Ein freundliches erstes Gespräch bereitet den Boden für eine gute Verhandlung.
+a: sets the stage for
+u: Neutral, from theatre. Similar to "pave the way for", but stresses atmosphere and conditions.
+p: The first five minutes set the stage for a meeting. | Mood shapes outcomes. | Starting with thanks made a tough budget talk calm and constructive. | Set the stage well.
+
+#839 pull one's weight
+f: pull, pulled, pulled; "pull your/his/her weight"
+m: to do your fair share of the work.
+t: seinen Teil beitragen
+c: pull your weight — seinen Teil leisten | not pulling their weight — nicht genug beitragen | everyone pulls their weight — alle ziehen mit
+e: In a small team, everyone has to pull their weight.
+x: In einem kleinen Team muss jeder seinen Teil beitragen.
+a: pull their weight
+u: Informal to neutral. Often negative: "He's not pulling his weight".
+p: When someone isn't pulling their weight, talk early. | Others start resenting both of you. | A private chat revealed a family problem, and we adjusted his workload. | Ask before you judge.
+
+#840 go the extra mile
+f: go, went, gone (irregular)
+m: to make more effort than is expected.
+t: die Extrameile gehen, mehr tun als nötig
+c: go the extra mile for — sich besonders einsetzen für | willing to go the extra mile — bereit, mehr zu tun | always goes the extra mile — tut immer mehr als nötig
+e: Our support team goes the extra mile to solve problems on the first call.
+x: Unser Support-Team gibt alles, um Probleme beim ersten Anruf zu lösen.
+a: goes the extra mile
+u: Neutral, positive. Common in job ads and praise; don't expect it every day, or it becomes normal.
+p: Customers remember who went the extra mile. | Small extras feel personal. | A handwritten note in the parcel brought more reviews than any campaign. | Go the extra mile, sometimes.
+
+#841 cut corners
+f: cut, cut, cut (irregular)
+m: to do something badly or cheaply to save time or money.
+t: pfuschen, Abkürzungen nehmen
+c: cut corners on safety — bei der Sicherheit sparen | refuse to cut corners — keine Abstriche machen | cutting corners — Pfusch
+e: We can't cut corners on testing just to meet the deadline.
+x: Wir dürfen beim Testen nicht pfuschen, nur um die Frist einzuhalten.
+a: cut corners
+u: Neutral to informal, negative. Always suggests lower quality or risk.
+p: Cutting corners costs more later. | Shortcuts create rework. | The skipped test led to a weekend of emergency fixes. | Don't cut corners.
+
+#842 drop the ball
+f: drop, dropped, dropped (regular); informal
+m: to make a mistake by forgetting or failing to do something you were responsible for.
+t: etwas verbocken, etwas versäumen
+c: drop the ball on — etwas verbocken bei | I dropped the ball — ich habe es versäumt | someone dropped the ball — jemand hat Mist gebaut
+e: I dropped the ball on the client follow-up; I'll call them today.
+x: Ich habe das Nachfassen beim Kunden versäumt; ich rufe sie heute an.
+a: dropped the ball
+u: Informal, common at work. Admitting "I dropped the ball" sounds honest, not weak.
+p: When you drop the ball, say so fast. | Owning a mistake limits the damage. | "I dropped the ball, here's the fix" kept the client's trust. | Own it and pick it up.
+
+#843 miss the mark
+f: miss, missed, missed (regular)
+m: to fail to achieve the intended result or effect.
+t: das Ziel verfehlen, danebenliegen
+c: miss the mark completely — völlig danebenliegen | the ad missed the mark — die Werbung kam nicht an | slightly miss the mark — leicht danebenliegen
+e: The new slogan missed the mark with younger customers.
+x: Der neue Slogan kam bei jüngeren Kunden nicht an.
+a: missed the mark
+u: Neutral. Softer and less personal than "fail"; good for diplomatic feedback.
+p: Test messages before they miss the mark. | Your audience isn't you. | Five minutes with real customers showed the joke confused everyone. | Test to hit the mark.
+
+#844 hit the nail on the head
+f: hit, hit, hit (irregular)
+m: to describe a problem or situation exactly right.
+t: den Nagel auf den Kopf treffen
+c: you hit the nail on the head — du hast den Nagel auf den Kopf getroffen | really hit the nail on the head — genau ins Schwarze treffen | hit the nail on the head with — genau richtig liegen mit
+e: You hit the nail on the head: the problem isn't price, it's trust.
+x: Du hast den Nagel auf den Kopf getroffen: Das Problem ist nicht der Preis, sondern Vertrauen.
+a: hit the nail on the head
+u: Informal to neutral, same image as the German. Good for praising a precise point in meetings.
+p: Tell people when they hit the nail on the head. | It encourages clear thinking. | The intern's precise remark, praised openly, made her speak up more. | Praise precision.
+
+#845 on the right track
+f: prepositional phrase; "be/stay on the right track"
+m: doing something in a way that will probably lead to success.
+t: auf dem richtigen Weg
+c: be on the right track — auf dem richtigen Weg sein | keep on the right track — auf Kurs bleiben | definitely on the right track — eindeutig auf dem richtigen Weg
+e: The first results show we're on the right track.
+x: Die ersten Ergebnisse zeigen, dass wir auf dem richtigen Weg sind.
+a: on the right track
+u: Neutral. Encouraging feedback; opposite "on the wrong track".
+p: Tell teams early when they're on the right track. | Confirmation keeps energy high. | A quick "this is good, continue" saved days of second-guessing. | Confirm the right track.
+
+#846 back to square one
+f: fixed phrase; informal
+m: back at the start, because an attempt failed.
+t: zurück auf Los, wieder am Anfang
+c: be back to square one — wieder bei null anfangen | go back to square one — von vorn beginnen | not back to square one — nicht ganz von vorn
+e: The supplier cancelled, so we're back to square one.
+x: Der Lieferant hat abgesagt, also fangen wir wieder bei null an.
+a: back to square one
+u: Informal. Expresses frustration about losing progress; "back to the drawing board" focuses on rethinking a plan.
+p: You're rarely truly back to square one. | You keep what you've learned. | After the first supplier failed, finding the second took a week, not a month. | Square one, but wiser.
+
+#847 back to the drawing board
+f: fixed phrase; informal
+m: an idea or plan has failed, so you must start planning again.
+t: zurück ans Reißbrett, noch mal von vorn
+c: go back to the drawing board — wieder von vorn planen | it's back to the drawing board — wir müssen neu planen | send back to the drawing board — zurück in die Planung schicken
+e: The client rejected all three designs, so it's back to the drawing board.
+x: Der Kunde hat alle drei Entwürfe abgelehnt, also geht es zurück ans Reißbrett.
+a: back to the drawing board
+u: Informal. Focus on redesign; "back to square one" focuses on lost progress.
+p: Going back to the drawing board isn't failure. | Better plans beat stubborn ones. | The fourth design, made after listening, was approved in one meeting. | Redraw with what you learned.
+
+#848 the tip of the iceberg
+f: singular noun phrase
+m: a small, visible part of a much larger problem.
+t: die Spitze des Eisbergs
+c: only the tip of the iceberg — nur die Spitze des Eisbergs | just the tip of the iceberg — erst die Spitze des Eisbergs | the tip of the iceberg of — die Spitze des Eisbergs von
+e: These three complaints are only the tip of the iceberg.
+x: Diese drei Beschwerden sind nur die Spitze des Eisbergs.
+a: the tip of the iceberg
+u: Neutral, same image as the German. Warns that the real problem is much bigger.
+p: Treat visible problems as the tip of the iceberg. | Most people never complain. | For every customer who wrote, twenty left without a word. | Look under the surface.
